@@ -1,0 +1,35 @@
+HU1501|2|1|Formació bàsica|Llengua Catalana
+HU1502|2|1|Formació bàsica|Llengua Espanyola
+HU1503|2|2|Formació bàsica|Lingüística
+HU1507|2|1|Formació bàsica|Pensament Contemporani i Interculturalitat
+HU1515|2|2|Formació bàsica|Llengua Anglesa
+HU1516|2|2|Formació bàsica|Ètica
+HU1520|2|1|Obligatòria|Estètica, Gust i Patrimoni
+HU1521|2|1|Obligatòria|Història Medieval d'Europa
+HU1522|2|2|Obligatòria|El Paisatge com a Patrimoni: Geografia General Humana
+HU1524|2|2|Obligatòria|Història Contemporània
+HU1525|2|1|Obligatòria|Història Moderna
+HU1517|3|2|Obligatòria|Llengua i Cultura Alemanyes
+HU1518|3|2|Obligatòria|Llengua i Cultura Franceses
+HU1519|3|1|Obligatòria|Fonts Grecollatines en la Literatura
+HU1526|3|1|Obligatòria|Literatura Comparada
+HU1527|3|1|Obligatòria|Filosofia Política: Teoria de la Democràcia
+HU1528|3|1|Obligatòria|Patrimoni i Història de les Arts Visuals
+HU1530|3|2|Obligatòria|Història Contemporània d'Espanya
+HU1531|3|2|Obligatòria|Filosofia Moderna i Contemporània
+HU1532|3|2|Obligatòria|Literatura Espanyola
+HU1538|3|1|Obligatòria|Ètica de les Organitzacions
+HU1546|3|2|Obligatòria|Filosofies del Gènere
+HU1533|4|1|Obligatòria|Discurs i Societat
+HU1534|4|1|Obligatòria|Ciutadania Intercultural
+HU1535|4|2|Pràctiques|Pràctiques Externes
+HU1536|4|Anual|Projecte final|Treball de Final de Grau
+HU1537|4|1|Obligatòria|Literatura Catalana
+HU1539|4|1|Optativa|Filosofia de la Pau i de la Cooperació Intercultural
+HU1540|4|1|Optativa|Alemany Acadèmic i de la Comunicació
+HU1542|4|1|Optativa|Filosofia de la Religió en la Societat Global
+HU1543|4|2|Optativa|Norma i Ús de l'Espanyol Oral i Escrit
+HU1545|4|2|Optativa|Literatura Espanyola Contemporània
+HU1547|4|2|Optativa|Gestió de la Societat Intercultural
+HU1548|4|2|Optativa|Filosofia de la Ciència i la Cultura
+HU1553|4|1|Optativa|Pragmàtica Intercultural

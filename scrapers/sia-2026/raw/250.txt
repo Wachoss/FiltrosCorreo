@@ -1,0 +1,30 @@
+AE2401|1|1|Formació bàsica|Introducció a la Comptabilitat
+AE2402|1|1|Formació bàsica|Fonaments de Direcció d'Empreses
+AE2403|1|1|Formació bàsica|Introducció a les Operacions Financeres
+AE2404|1|1|Formació bàsica|Introducció a la Microeconomia
+AE2405|1|1|Formació bàsica|Matemàtiques
+AE2406|1|2|Formació bàsica|Fonaments de Màrqueting
+AE2407|1|2|Formació bàsica|Introducció a la Macroeconomia
+AE2408|1|2|Formació bàsica|Mètodes Quantitatius
+AE2409|1|2|Formació bàsica|Introducció a les Finances Corporatives
+AE2410|1|2|Formació bàsica|Creativitat i Iniciativa Emprenedora
+AE2411|2|1|Obligatòria|Introducció al Dret Civil i Mercantil
+AE2412|2|1|Obligatòria|Comptabilitat Financera
+AE2413|2|1|Obligatòria|Introducció a la Teoria de Jocs
+AE2414|2|1|Obligatòria|Direcció d'Operacions
+AE2415|2|1|Obligatòria|Sistemes d'Informació per a les Organitzacions
+AE2416|2|2|Obligatòria|Direcció de Recursos Humans
+AE2417|2|2|Obligatòria|Comptabilitat Financera Avançada
+AE2418|2|2|Obligatòria|Anàlisi i Formulació d'Estratègies Empresarials
+AE2419|2|2|Obligatòria|Economia Mundial
+AE2420|2|2|Obligatòria|Introducció al Màrqueting Digital
+AE2421|3|1|Obligatòria|Comptabilitat de Costos
+AE2422|3|1|Obligatòria|Implantació d'Estratègies Empresarials
+AE2423|3|1|Obligatòria|Anàlisi de Big Data per a l'Empresa
+AE2424|3|1|Obligatòria|Dret Tributari i Laboral
+AE2425|3|1|Obligatòria|Finançament Empresarial
+AE2426|3|2|Obligatòria|Management and Planning of Information Systems
+AE2427|3|2|Obligatòria|Anàlisi d'Estats Financers
+AE2428|3|2|Obligatòria|Comportament Organitzatiu
+AE2429|3|2|Obligatòria|Política Industrial i de la Competència
+AE2451|3|2|Obligatòria|Sostenibilitat: Govern Corporatiu i Responsabilitat Social Corporativa

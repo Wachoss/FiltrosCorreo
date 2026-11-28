@@ -1,0 +1,4 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/237/itinerarios, 2026-11-05)
+mencio|Música|MP1816,MP1822,MP1857,MP1865,MP1869,MP1876
+mencio|Anglès|MP1805,MP1859,MP1863,MP1867,MP1871,MP1875
+mencio|Educació Física|MP1810,MP1849,MP1858,MP1866,MP1870,MP1872

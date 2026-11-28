@@ -1,0 +1,47 @@
+PS1001|1|2|Formació bàsica|Anàlisi de Dades en Psicologia (Estadística)
+PS1002|1|1|Formació bàsica|Tecnologies de la Informació i Fonts Documentals en Psicologia (Informàtica)
+PS1004|1|2|Formació bàsica|Fonaments de Neurociència I: Aspectes Cel·lulars (Biologia)
+PS1006|1|2|Formació bàsica|Anglès per a Psicòlegs (Idioma Modern)
+PS1007|1|1|Formació bàsica|Psicologia Evolutiva I (Psicologia)
+PS1008|1|1|Obligatòria|Mètodes i Tècniques d'Investigació
+PS1009|1|1|Obligatòria|Percepció i Atenció
+PS1010|1|1|Formació bàsica|Història de la Psicologia (Psicologia)
+PS1011|1|2|Obligatòria|Psicologia de la Personalitat
+PS1012|1|2|Obligatòria|Psicologia de l'Aprenentatge
+PS1003|2|1|Formació bàsica|Fonaments de Neurociència II: Filogènia i Ontogènia del Sistema Nerviós (Anatomia Humana)
+PS1005|2|2|Formació bàsica|Neurobiologia de la Conducta (Fisiologia)
+PS1013|2|1|Formació bàsica|Psicologia Social (Psicologia)
+PS1014|2|1|Formació bàsica|Psicologia de les Diferències Humanes (Psicologia)
+PS1015|2|1|Obligatòria|Motivació i Emoció
+PS1016|2|1|Obligatòria|Psicologia Evolutiva II
+PS1017|2|2|Obligatòria|Memòria i Llenguatge
+PS1018|2|2|Obligatòria|Avaluació i Diagnosi Psicològic
+PS1019|2|2|Obligatòria|Psicologia dels Grups
+PS1020|2|2|Obligatòria|Psicometria
+PS1021|3|1|Obligatòria|Dissenys d'Investigació
+PS1022|3|1|Obligatòria|Psicologia Educativa
+PS1023|3|1|Obligatòria|Psicopatologia
+PS1024|3|1|Obligatòria|Psicologia del Treball i de les Organitzacions
+PS1025|3|1|Obligatòria|Tècniques d'Intervenció i Tractament Psicològic
+PS1026|3|2|Obligatòria|Intervenció Psicosocial
+PS1027|3|2|Obligatòria|Intervenció Psicoeducativa
+PS1028|3|2|Obligatòria|Neuropsicologia
+PS1029|3|2|Obligatòria|Psicopatologia Experimental
+PS1030|3|2|Obligatòria|Psicologia Clínica de la Salut
+PS1031|4|1|Obligatòria|Neurofarmacologia de la Conducta
+PS1032|4|1|Obligatòria|Assessorament Vocacional i Desenvolupament de Carrera
+PS1033|4|1|Obligatòria|Funcions Cognitives Superiors
+PS1034|4|1|Obligatòria|Avaluació i Intervenció Clínica
+PS1035|4|2|Optativa|Psicologia dels Recursos Humans
+PS1036|4|2|Optativa|Psicologia Positiva i Salut
+PS1037|4|2|Optativa|Neurociència Afectiva i Social
+PS1038|4|2|Optativa|Avaluació de Programes
+PS1039|4|2|Optativa|Psicobiologia del Desenvolupament i la Conducta Sexual
+PS1040|4|2|Optativa|Psicogerontologia
+PS1041|4|2|Optativa|Psicologia Comunitària
+PS1042|4|2|Optativa|Personalitat, Avaluació i Intervenció en la Infància
+PS1043|4|2|Optativa|Convivència i Situacions de Risc en Contextos Familiars i Escolars
+PS1044|4|2|Optativa|Drogodependències
+PS1045|4|2|Optativa|Psicologia de l'Estrès i l'Adaptació
+PS1047|4|Anual|Pràctiques|Pràctiques Externes
+PS1048|4|2|Projecte final|Treball de Final de Grau

@@ -1,0 +1,2 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/245/itinerarios, 2026-11-05)
+mencio|Bioquímica Agroalimentària|BI2215,BI2226,BI2236,BI2238,BI2239

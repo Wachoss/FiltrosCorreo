@@ -1,0 +1,42 @@
+MT1001|1|1|Formació bàsica|Matemàtiques I
+MT1002|1|1|Formació bàsica|Informàtica Bàsica
+MT1003|1|1|Formació bàsica|Programació I
+MT1005|1|1|Formació bàsica|Anglès
+MT1006|1|2|Formació bàsica|Matemàtiques II
+MT1007|1|2|Formació bàsica|Física
+MT1008|1|2|Formació bàsica|Programació II
+MT1016|1|2|Obligatòria|Fonaments del Càlcul Diferencial
+MT1017|1|2|Obligatòria|Àlgebra Lineal
+MT1050|1|1|Formació bàsica|Estructura de Computadors
+MT1009|2|2|Formació bàsica|Organització i Gestió d'Empreses
+MT1011|2|1|Formació bàsica|Ampliació de Matemàtiques
+MT1012|2|1|Formació bàsica|Estadística i Optimització
+MT1013|2|1|Obligatòria|Estructures de Dades
+MT1014|2|1|Obligatòria|Sistemes Operatius
+MT1015|2|1|Obligatòria|Introducció a Xarxes
+MT1018|2|2|Obligatòria|Fonaments de Geometria
+MT1019|2|2|Obligatòria|Administració i Configuració de Xarxes
+MT1021|2|2|Obligatòria|Ampliació d'Estadística i Investigació Operativa
+MT1023|2|2|Obligatòria|Fonaments del Càlcul Integral
+MT1010|3|2|Obligatòria|Arquitectura de Computadors
+MT1020|3|2|Obligatòria|Bases de Dades
+MT1022|3|1|Obligatòria|Algorítmia
+MT1025|3|1|Obligatòria|Àlgebra Abstracta
+MT1028|3|2|Optativa|Sistemes Intel·ligents
+MT1029|3|1|Obligatòria|Probabilitat
+MT1034|3|2|Obligatòria|Seguretat Informàtica
+MT1051|3|Anual|Obligatòria|Equacions Diferencials
+MT1052|3|Anual|Obligatòria|Geometria Diferencial i Topologia
+MT1024|4|1|Obligatòria|Programació Concurrent i Paral·lela
+MT1032|4|1|Obligatòria|Anàlisi Complexa i de Fourier
+MT1033|4|1|Optativa|Fonaments Estadístics de la Mineria de Dades
+MT1035|4|1|Obligatòria|Iniciativa Empresarial
+MT1036|4|2|Optativa|Àlgebra Aplicada
+MT1037|4|2|Optativa|Aplicacions de la Geometria Diferencial i Topologia
+MT1045|4|2|Optativa|Sistemes de Suport a la Decisió
+MT1046|4|1|Optativa|Sistemes d'Informació Integrats
+MT1047|4|2|Optativa|Tecnologies per a la Integració d'Informació
+MT1048|4|2|Optativa|Modelització Matemàtica
+MT1049|4|1|Obligatòria|Càlcul Numèric Avançat
+MT1053|4|2|Pràctiques|Pràctiques Externes
+MT1054|4|2|Projecte final|Treball Final de Grau

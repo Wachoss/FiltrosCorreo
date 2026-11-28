@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/205/itinerarios, 2026-11-05)
+itinerari|Cultures i literatures en llengua anglesa|EA0935,EA0945,EA0946,EA0947,EA0957,EA0958,EA0959,EA0960
+itinerari|Llengua anglesa i lingüística aplicada|EA0936,EA0948,EA0949,EA0950,EA0961,EA0962,EA0963,EA0964

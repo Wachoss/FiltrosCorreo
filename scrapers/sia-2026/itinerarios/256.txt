@@ -1,0 +1,4 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/256/itinerarios, 2026-11-05)
+itinerari|Artístic Tècnic|VJ2520,VJ2529,VJ2537,VJ2538,VJ2540,VJ2541
+itinerari|Desenvolupament de Videojocs|VJ2524,VJ2531,VJ2533,VJ2534,VJ2540,VJ2542
+itinerari|Disseny de Videojocs|VJ2519,VJ2529,VJ2532,VJ2535,VJ2536,VJ2541

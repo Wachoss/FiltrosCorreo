@@ -1,0 +1,14 @@
+SBI001|1|1|Optativa|Ètica Empresarial: Comunicació i Societat Civil
+SBI002|1|2|Optativa|RSE en Perspectiva Ètica
+SBI003|1|1|Optativa|Teories de la Ciutadania i de la Democràcia
+SBI004|1|2|Optativa|Ètica, Retòrica i Política
+SBI005|1|1|Optativa|Hermenèutica Crítica: de Nietzsche a Ortega i Gasset
+SBI007|1|1|Optativa|Ciències del Món Contemporani en Perspectiva Ètica
+SBI008|1|1|Optativa|Bioètica i Biopolítica
+SBI009|1|1|Optativa|Teoria Crítica i Habermas: Ètica, Política i Economia
+SBI013|1|2|Optativa|Ciutadania Cosmopolita i Desenvolupament Humà
+SBI014|1|1|Optativa|Raó d'Estat i Democràcia
+SBI015|1|2|Optativa|Filosofies de la Solidaritat i Drets Humans
+SBI016|1|2|Optativa|Educació per a una Ciutadania Activa
+SBI018|1|1|Optativa|Educació i Mitjans de Comunicació
+SBI019|1|2|Projecte final|Treball de Final de Màster

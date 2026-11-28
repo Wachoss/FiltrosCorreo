@@ -1,0 +1,47 @@
+RL0901|1|1|Formació bàsica|Introducció a la Comptabilitat (Empresa)
+RL0902|1|1|Formació bàsica|Introducció a la Sociologia (Sociologia)
+RL0903|1|1|Formació bàsica|Introducció al Dret (Dret)
+RL0904|1|1|Formació bàsica|Organització d'Empreses (Empresa)
+RL0905|1|1|Formació bàsica|Principis d'Economia (Economia)
+RL0906|1|2|Formació bàsica|Introducció a l'Estadística (Estadística)
+RL0907|1|2|Formació bàsica|Els Reptes de la Globalització (Filosofia)
+RL0908|1|2|Formació bàsica|Noves Tecnologies de la Informació i la Comunicació (Informàtica)
+RL0909|1|2|Obligatòria|Introducció al Dret Públic
+RL0910|1|2|Obligatòria|Tècniques d'Investigació Social
+RL0911|2|1|Formació bàsica|Història Econòmica i Social (Història)
+RL0912|2|1|Formació bàsica|Introducció a la Psicologia Social (Psicologia)
+RL0913|2|1|Obligatòria|Dret del Treball I
+RL0914|2|1|Obligatòria|Dret Sindical
+RL0915|2|1|Obligatòria|Organització i Mètodes de Treball
+RL0916|2|2|Obligatòria|Dret del Treball II
+RL0917|2|2|Obligatòria|Direcció i Gestió de Recursos Humans I
+RL0918|2|2|Obligatòria|Dret de la Seguretat Social I
+RL0919|2|2|Obligatòria|Psicologia del Treball i dels Recursos Humans
+RL0920|2|2|Obligatòria|Sociologia del Treball i de les Relacions Laborals
+RL0921|3|1|Obligatòria|Conflicte i Estructura de la Negociació
+RL0922|3|1|Obligatòria|Dret de la Prevenció de Riscos Laborals I
+RL0923|3|1|Obligatòria|Dret de la Seguretat Social II
+RL0924|3|1|Obligatòria|Dret del Treball III
+RL0925|3|1|Obligatòria|Economia del Treball
+RL0926|3|2|Obligatòria|Dret de la Prevenció de Riscos Laborals II
+RL0927|3|2|Obligatòria|Dret Jurisdiccional Laboral I
+RL0928|3|2|Obligatòria|Canvi Organitzatiu i Desenvolupament de Recursos Humans
+RL0929|3|2|Obligatòria|Direcció i Gestió de Recursos Humans II
+RL0930|3|2|Obligatòria|Economia dels Recursos Humans
+RL0931|4|1|Obligatòria|Dret Jurisdiccional Laboral II
+RL0932|4|1|Optativa|Drets Fonamentals Inespecífics i Relació Laboral
+RL0933|4|1|Optativa|Sistemes Extrajudicials de Solució de Conflictes Laborals
+RL0934|4|1|Optativa|Anàlisi del Mercat de Treball
+RL0935|4|1|Optativa|Règim Jurídic dels Treballadors Estrangers a Espanya
+RL0936|4|1|Optativa|Règim Fiscal de les Relacions Laborals
+RL0937|4|1|Optativa|Anàlisi i Promoció de la Igualtat de Gènere en l'Àmbit Laboral
+RL0938|4|1|Optativa|Habilitats de Negociació i Mediació
+RL0939|4|1|Optativa|Sociologia de les Organitzacions
+RL0940|4|1|Optativa|Habilitats de Direcció i Coordinació
+RL0941|4|1|Optativa|Psicologia de la Prevenció de Riscos Laborals
+RL0942|4|2|Optativa|Polítiques Actives d'Ocupació
+RL0943|4|2|Optativa|Règim Jurídic de la Descentralització Productiva
+RL0944|4|2|Optativa|Gestió de Qualitat i Recursos Humans
+RL0945|4|2|Optativa|Gestió del Coneixement i TIC en l'Empresa
+RL0946|4|2|Pràctiques|Pràctiques Externes
+RL0947|4|2|Projecte final|Treball de Final de Grau

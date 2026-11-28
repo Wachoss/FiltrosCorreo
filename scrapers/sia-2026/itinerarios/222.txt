@@ -1,0 +1,5 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/222/itinerarios, 2026-11-05)
+itinerari|Màquines|EM1035,EM1036,EM1037
+itinerari|Fabricació|EM1038,EM1039,EM1040
+itinerari|Estructures|EM1041,EM1042,EM1043
+itinerari|Instal·lacions|EM1044,EM1045,EM1046

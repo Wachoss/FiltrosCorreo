@@ -1,0 +1,5 @@
+SRY002|1|1|Obligatòria|Introducció a la Sostenibilitat i la RSC
+SRY003|1|1|Optativa|Relacions amb la Societat
+SRY004|1|1|Optativa|Informació i Comunicació
+SRY009|1|2|Projecte final|Treball Final de Màster
+SRY013|1|2|Optativa|Drets Humans i Gestió Sostenible de les Persones

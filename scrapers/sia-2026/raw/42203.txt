@@ -1,0 +1,25 @@
+SJJ001|1|Anual|Obligatòria|Fonaments Matemàtics de la Mecànica Quàntica
+SJJ004|1|Anual|Obligatòria|Tècniques Computacionals i Càlcul Numèric
+SJJ009|2|Anual|Optativa|Tècniques Computacionals Avançades
+SJJ013|2|Anual|Projecte final|Treball de Final de Màster
+SJJ014|1|Anual|Obligatòria|Mecànica Estadística i Aplicacions en Simulació
+SJJ015|1|Anual|Obligatòria|Mètodes de la Química Teòrica I
+SJJ016|1|Anual|Obligatòria|Simetria en Àtoms, Molècules i Sòlids
+SJJ017|1|Anual|Obligatòria|Mètodes de la Química Teòrica II
+SJJ060|1|Anual|Optativa|Dinàmica de les Reaccions Químiques
+SJJ061|1|Anual|Optativa|Estats Excitats
+SJJ063|1|Anual|Optativa|Sòlids
+SJJ064|1|Anual|Optativa|Aprofundiment en els Mètodes de la Química Teòrica
+SJJ065|1|Anual|Optativa|Linux i Linux de Gestió
+SJJ066|1|Anual|Optativa|Laboratori de Química Teòrica Aplicada
+SJJ067|1|Anual|Optativa|Làsers
+SJJ068|1|Anual|Optativa|Bioquímica Computacional
+SJJ069|1|Anual|Obligatòria|Competència Científica i Lingüística Transversal
+SJJ070|2|Anual|Obligatòria|Mètodes Avançats en Estructura Electrònica, Dinàmica i Modelització Molecular
+SJJ071|2|Anual|Optativa|Multiescala, Machine Learning i Mètodes QSAR Aplicats a Biomolècules
+SJJ072|2|Anual|Optativa|Mètodes Teòrics per a la Simulació de Materials
+SJJ073|2|Anual|Optativa|Projecte de Programació de Química Computacional
+SJJ074|2|Anual|Optativa|De la Teoria a la Implementació: Tutorials en Química Teòrica
+SJJ075|2|Anual|Optativa|Modelització d'Estructura Electrònica
+SJJ076|2|Anual|Optativa|Modelització Multiescala de Sistemes Moleculars Complexos
+SJJ077|2|Anual|Optativa|Química de Superfícies i Interfases: Experimentació i Modelització

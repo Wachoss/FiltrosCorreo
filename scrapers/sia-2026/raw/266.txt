@@ -1,0 +1,10 @@
+RL2601|1|1|Formació bàsica|Introducció a la Psicologia Social
+RL2602|1|1|Formació bàsica|Introducció al Dret Privat
+RL2603|1|1|Formació bàsica|Introducció a l'Economia
+RL2604|1|1|Formació bàsica|Introducció a la Direcció d'Empreses
+RL2605|1|1|Formació bàsica|Introducció a la Comptabilitat Empresarial
+RL2606|1|2|Formació bàsica|Introducció al Dret Públic
+RL2607|1|2|Formació bàsica|Introducció a la Sociologia
+RL2608|1|2|Formació bàsica|Economia del Treball
+RL2609|1|2|Formació bàsica|Introducció a l'Estadística
+RL2610|1|2|Formació bàsica|Història Econòmica i Social de les Relacions Laborals Contemporànies

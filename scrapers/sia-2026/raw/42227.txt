@@ -1,0 +1,12 @@
+SRW001|1|Anual|Obligatòria|Experiències Professionals en Finances i Comptabilitat
+SRW002|1|1|Obligatòria|Gestió Financera Avançada de l'Empresa
+SRW003|1|2|Obligatòria|Gestió de Carteres
+SRW004|1|1|Obligatòria|Comptabilitat Financera Avançada
+SRW005|1|2|Obligatòria|Anàlisi Comptable Superior
+SRW006|1|1|Obligatòria|Ecosistema Financer
+SRW007|1|1|Obligatòria|Comptabilitat Analítica i Control de Gestió
+SRW008|1|1|Obligatòria|Fiscalitat i Comptabilitat Empresarial
+SRW012|1|2|Obligatòria|Actius Derivats
+SRW017|1|2|Obligatòria|Auditoria Comptable, Econòmica i Financera
+SRW018|1|2|Obligatòria|Consolidació d'Estats Financers
+SRW031|1|Anual|Projecte final|Treball de Final de Màster

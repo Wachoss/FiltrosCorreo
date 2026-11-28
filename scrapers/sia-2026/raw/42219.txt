@@ -1,0 +1,25 @@
+SBY001|1|1|Obligatòria|Metodologies d'Investigació en Comunicació
+SBY002|1|1|Obligatòria|Anàlisi i Investigació de la Informació Periodística
+SBY003|1|1|Obligatòria|Tècniques Avançades de Creació Narrativa Audiovisual
+SBY004|1|1|Obligatòria|Sostenibilitat i Gestió Responsable
+SBY005|1|1|Optativa|Comunicació Transmèdia en les Organitzacions
+SBY006|1|1|Optativa|Gabinets de Comunicació Política
+SBY007|1|1|Optativa|Periodisme Polític
+SBY008|1|1|Optativa|Comunicació Política, Democràcia i Formes d'Activisme en la Xarxa
+SBY009|1|1|Optativa|Habilitats Directives, Management i Lideratge
+SBY010|1|1|Optativa|Comunicació Corporativa: el Pla de Comunicació i la Gestió d'Intangibles
+SBY011|1|1|Optativa|Videojocs i Ludificació
+SBY012|1|1|Optativa|Anàlisi de Discursos Transmèdia
+SBY013|1|1|Optativa|Disseny de Projectes i Guions Transmèdia
+SBY014|1|2|Obligatòria|Emprenedoria i Models de Negoci en les Indústries de la Comunicació
+SBY015|1|2|Obligatòria|Comunicació, Educació i Noves Tecnologies
+SBY016|1|2|Optativa|Creació de Projectes Fotogràfics
+SBY017|1|2|Optativa|Creació de Projectes de Ficció
+SBY018|1|2|Optativa|Gestió Visual de la Comunicació Política
+SBY019|1|2|Optativa|Gestió de Mitjans Socials i Comunitats en Línia
+SBY020|1|2|Optativa|Disseny i Gestió de Campanyes Electorals
+SBY021|1|2|Optativa|Comunicació Política i Xarxes Socials
+SBY022|1|2|Optativa|Creació de Projectes Documentals
+SBY023|1|2|Optativa|Branding i Estratègia cap al Nou Consumidor
+SBY024|1|2|Optativa|Mètriques i Investigació en la Gestió d'Intangibles Corporatius
+SBY025|1|2|Projecte final|Treball de Final de Màster

@@ -1,0 +1,13 @@
+CH0101|1|1|Formació bàsica|Comunicació Oral i Escrita (Espanyol)
+CH0102|1|1|Formació bàsica|Comunicació Oral i Escrita (Català)
+CH0103|1|1|Formació bàsica|Teoria de la Imatge
+CH0106|1|1|Obligatòria|Teoria i Tècnica de la Fotografia
+CH0107|1|2|Formació bàsica|Teories de la Comunicació i la Cultura Digital
+CH0110|1|2|Formació bàsica|Tecnologia Audiovisual
+CH0111|1|2|Obligatòria|Models Cinematogràfics des dels Orígens fins als Nous Cines
+CH0112|1|1|Formació bàsica|Ètica de la Comunicació Audiovisual
+CH0201|1|1|Formació bàsica|Filosofia Antiga i Medieval
+CH0207|1|2|Obligatòria|Llengua i Comunicació Digital
+CH0209|1|2|Obligatòria|Cànon Literari i Història de la Cultura
+CH0210|1|2|Obligatòria|Antropologia Social i Tècniques d'Investigació Social
+CH0211|1|1|Formació bàsica|Pensament Feminista

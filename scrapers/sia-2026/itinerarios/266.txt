@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/266/itinerarios, 2026-11-05)
+mencio|Assessoria Laboral i d'Empresa|RL2633,RL2638,RL2639,RL2640,RL2641,RL2644,RL2645,RL2646
+mencio|Direcció i Gestió de Recursos Humans|RL2632,RL2634,RL2635,RL2636,RL2637,RL2642,RL2643,RL2646

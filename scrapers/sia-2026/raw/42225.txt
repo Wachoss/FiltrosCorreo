@@ -1,0 +1,13 @@
+SCD001|1|Anual|Pràctiques|El Factor Humà: Les Persones, els Equips i la Comunitat
+SCD002|1|Anual|Pràctiques|Els Contextos de la Intervenció
+SCD003|1|Anual|Pràctiques|Habilitats Bàsiques Metodològiques (1): Tècniques d'Avaluació/Planificació de la Intervenció i de la Motivació
+SCD004|1|Anual|Pràctiques|Avaluació Funcional i Disseny de Plans Individualitzats de Rehabilitació Psicosocial (2)
+SCD005|1|Anual|Pràctiques|Programes d'Intervenció (3): Psicofarmacologia i Tractaments Psicosocials amb Evidència Empírica
+SCD006|1|Anual|Pràctiques|Programes d'Intervenció (4): Programes d'Afrontament, Maneig de la Malaltia
+SCD007|1|Anual|Pràctiques|Programes d'Intervenció (5): Programes de Rehabilitació amb Grups Especials: Pacients amb Recuperació Incompleta, Trastorns de la Personalitat i Patologia Dual
+SCD008|1|Anual|Pràctiques|Programes d'Intervenció (6): Tractaments Psicològics de la Psicosi. Intervenció Primerenca amb Pacients Psicòtics
+SCD009|1|Anual|Pràctiques|Definició, Estructura i Funcions dels Dispositius Específics
+SCD010|1|Anual|Pràctiques|Intervencions en Entorns Naturals
+SCD011|1|Anual|Pràctiques|Avaluació de Programes i Serveis de Rehabilitació Psicosocial
+SCD012|1|Anual|Pràctiques|Metodologia de la Investigació i Lectura Crítica
+SCD013|1|Anual|Projecte final|Treball de Final de Màster

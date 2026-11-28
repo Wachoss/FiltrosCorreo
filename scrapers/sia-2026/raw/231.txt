@@ -1,0 +1,41 @@
+VJ1201|1|2|Formació bàsica|Física
+VJ1202|1|1|Formació bàsica|Informàtica Bàsica (Informàtica)
+VJ1203|1|1|Formació bàsica|Programació I (Informàtica)
+VJ1204|1|1|Formació bàsica|Expressió Artística
+VJ1205|1|1|Formació bàsica|Anglès (Idioma Modern)
+VJ1206|1|1|Formació bàsica|Matemàtiques I (Matemàtiques)
+VJ1207|1|2|Obligatòria|Cultura Visual i Mitjans de Masses
+VJ1208|1|2|Formació bàsica|Programació II (Informàtica)
+VJ1209|1|2|Obligatòria|Disseny 2D
+VJ1210|1|2|Obligatòria|Tecnologia de Computadors
+VJ1211|2|1|Formació bàsica|Matemàtiques II (Matemàtiques)
+VJ1212|2|1|Formació bàsica|Expressió Gràfica
+VJ1213|2|1|Formació bàsica|Empreses de Videojocs
+VJ1214|2|1|Obligatòria|Consoles i Dispositius de Videojocs
+VJ1215|2|1|Obligatòria|Algoritmes i Estructures de Dades
+VJ1216|2|2|Obligatòria|Disseny 3D
+VJ1217|2|2|Obligatòria|Disseny i Desenvolupament de Jocs Web
+VJ1218|2|2|Obligatòria|Narrativa Hipermèdia i Anàlisi de Videojocs
+VJ1219|2|2|Obligatòria|Estadística i Optimització
+VJ1220|2|2|Obligatòria|Bases de Dades
+VJ1221|3|1|Obligatòria|Informàtica Gràfica
+VJ1222|3|1|Obligatòria|Disseny Conceptual de Videojocs
+VJ1223|3|1|Obligatòria|Art del Videojoc
+VJ1224|3|1|Obligatòria|Enginyeria del Programari
+VJ1225|3|1|Obligatòria|Sistemes Operatius
+VJ1226|3|2|Obligatòria|Disseny de Personatges i Animació
+VJ1227|3|2|Obligatòria|Motors de Jocs
+VJ1228|3|2|Obligatòria|Xarxes i Sistemes Multijugador
+VJ1229|3|2|Obligatòria|Aplicacions per a Dispositius Mòbils
+VJ1230|3|2|Obligatòria|Teoria i Pràctica de la Producció Audiovisual
+VJ1231|4|1|Obligatòria|Intel·ligència Artificial
+VJ1232|4|2|Obligatòria|Aspectes Legals dels Videojocs
+VJ1233|4|1|Optativa|Models Audiovisuals Contemporanis
+VJ1234|4|1|Optativa|Tècniques d'Interacció Avançada
+VJ1235|4|1|Obligatòria|Iniciativa Empresarial
+VJ1236|4|1|Optativa|Tècniques de Producció i Realització Sonora
+VJ1237|4|1|Optativa|Localització de Videojocs
+VJ1238|4|1|Optativa|Fonaments per al Disseny de Videojocs Didàctics
+VJ1239|4|1|Optativa|Estructura de la Comunicació i Indústries Culturals
+VJ1240|4|2|Pràctiques|Pràctiques Externes
+VJ1241|4|2|Projecte final|Treball de Final de Grau

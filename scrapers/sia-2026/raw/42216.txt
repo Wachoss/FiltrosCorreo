@@ -1,0 +1,14 @@
+SBW001|1|1|Obligatòria|Theories in the Acquisition of English as a Second Language
+SBW002|1|1|Obligatòria|Multilingual Education
+SBW003|1|1|Obligatòria|Research Methods in Second Language Acquisition
+SBW004|1|1|Obligatòria|Introductory Guidelines for Research Projects
+SBW005|1|1|Obligatòria|Intercultural Education
+SBW006|1|1|Obligatòria|Communicative Approaches in Teaching and Learning English
+SBW007|1|2|Optativa|Affective Factors
+SBW008|1|2|Optativa|CLIL: Development and Design of Materials
+SBW009|1|2|Optativa|Language Attitudes
+SBW010|1|2|Optativa|Curriculum Design
+SBW011|1|2|Optativa|Pragmatic Competence
+SBW012|1|2|Optativa|Latest Trends in Multilingualism Research
+SBW013|1|2|Pràctiques|External Work Placement
+SBW014|1|2|Projecte final|Master's Thesis

@@ -1,0 +1,10 @@
+EQ2601|1|1|Formació bàsica|Àlgebra
+EQ2602|1|1|Formació bàsica|Càlcul I
+EQ2603|1|1|Formació bàsica|Informàtica
+EQ2604|1|1|Formació bàsica|Física I
+EQ2606|1|1|Formació bàsica|Química
+EQ2607|1|2|Formació bàsica|Càlcul II
+EQ2608|1|2|Formació bàsica|Física II
+EQ2609|1|2|Formació bàsica|Expressió Gràfica
+EQ2611|1|2|Formació bàsica|Estadística i Optimització
+EQ2617|1|2|Formació bàsica|Empresa

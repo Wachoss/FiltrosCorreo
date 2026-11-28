@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/274/itinerarios, 2026-11-05)
+itinerari|Automatització i Digitalització Industrial|EE2634,EE2642,EE2643,EE2647,EE2649,EE2652
+itinerari|Energia i Electrificació|EE2634,EE2644,EE2646,EE2648,EE2650,EE2651

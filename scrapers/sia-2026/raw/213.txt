@@ -1,0 +1,34 @@
+DR1010|2|Anual|Formació bàsica|Dret Administratiu. Part General (Dret)
+DR1011|2|Anual|Obligatòria|Dret Penal I: Part General
+DR1012|2|Anual|Obligatòria|Obligacions i Contractes
+DR1013|2|Anual|Obligatòria|Organització Constitucional de l'Estat
+DR1014|2|1|Obligatòria|Dret Internacional Públic
+DR1015|2|1|Obligatòria|Institucions i Dret de la Unió Europea
+DR1016|2|2|Obligatòria|Introducció al Dret Processal
+DR1017|2|2|Obligatòria|Dret Mercantil I
+DR1018|3|Anual|Obligatòria|Dret Penal II: Part Especial
+DR1019|3|Anual|Obligatòria|Dret Administratiu. Part Especial
+DR1020|3|1|Obligatòria|Drets Reals
+DR1021|3|1|Obligatòria|Dret Processal Civil
+DR1022|3|1|Obligatòria|Dret Mercantil II
+DR1023|3|2|Obligatòria|Dret Processal Penal
+DR1024|3|2|Obligatòria|Dret de Família i Successions
+DR1025|3|2|Obligatòria|Dret Financer I
+DR1026|3|2|Obligatòria|Dret Internacional Privat
+DR1027|4|Anual|Obligatòria|Dret Financer II
+DR1028|4|Anual|Obligatòria|Dret del Treball i de la Seguretat Social
+DR1029|4|2|Obligatòria|Dret Mercantil III
+DR1030|4|1|Optativa|Dret de la Navegació i del Transport
+DR1031|4|1|Optativa|Dret Probatori
+DR1032|4|1|Optativa|Dret Penal Econòmic
+DR1034|4|1|Optativa|Història del Dret Foral Valencià
+DR1035|4|1|Optativa|Organitzacions Internacionals
+DR1036|4|1|Optativa|Dret del Comerç Internacional
+DR1037|4|1|Optativa|Fonaments Romanístics del Dret de Successions
+DR1038|4|1|Optativa|Sociologia Jurídica
+DR1039|4|1|Optativa|Dret Urbanístic
+DR1040|4|1|Optativa|Dret de Danys
+DR1041|4|1|Optativa|Noves Tecnologies i Drets Fonamentals
+DR1045|4|1|Optativa|Dret Tributari Internacional
+DR1051|4|2|Pràctiques|Pràctiques Externes
+DR1052|4|2|Projecte final|Treball de Final de Grau

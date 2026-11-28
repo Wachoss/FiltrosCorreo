@@ -1,0 +1,30 @@
+MK2401|1|1|Formació bàsica|Introducció a la Comptabilitat
+MK2402|1|1|Formació bàsica|Fonaments de Direcció d'Empreses
+MK2403|1|1|Formació bàsica|Introducció a les Operacions Financeres
+MK2404|1|1|Formació bàsica|Introducció a la Microeconomia
+MK2405|1|1|Formació bàsica|Matemàtiques
+MK2406|1|2|Formació bàsica|Fonaments de Màrqueting
+MK2407|1|2|Formació bàsica|Introducció a la Macroeconomia
+MK2408|1|2|Formació bàsica|Mètodes Quantitatius
+MK2409|1|2|Formació bàsica|Introducció a les Finances Corporatives
+MK2410|1|2|Formació bàsica|Creativitat i Iniciativa Emprenedora
+MK2411|2|1|Obligatòria|Introducció al Dret Civil i Mercantil
+MK2412|2|1|Obligatòria|Disseny i Programació Web
+MK2413|2|1|Obligatòria|Web Search Engine Marketing
+MK2414|2|2|Obligatòria|Comportament del Consumidor
+MK2415|2|2|Obligatòria|Sistemes d'Informació per a les Organitzacions
+MK2417|2|1|Obligatòria|Història Econòmica
+MK2418|2|2|Obligatòria|Anàlisi Bàsica d'Estats Financers
+MK2419|2|2|Obligatòria|Economia Mundial
+MK2420|2|1|Obligatòria|Introducció al Màrqueting Digital
+MK2422|2|2|Obligatòria|Investigació de Mercats
+MK2416|3|1|Obligatòria|Direcció de Recursos Humans
+MK2421|3|1|Obligatòria|Comptabilitat de Costos
+MK2423|3|1|Obligatòria|Product and Price
+MK2424|3|1|Obligatòria|Canals de Distribució i Logística
+MK2425|3|1|Obligatòria|Comunicació Corporativa
+MK2426|3|2|Obligatòria|Inbound Marketing
+MK2427|3|2|Obligatòria|Producció de Continguts Multimèdia
+MK2428|3|2|Obligatòria|Experiments i Teoria de Jocs
+MK2429|3|2|Obligatòria|Mineria de Dades i Big Data en Màrqueting
+MK2430|3|2|Obligatòria|Anàlisi Avançada de Dades

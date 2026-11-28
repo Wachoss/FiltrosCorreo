@@ -1,0 +1,32 @@
+SJO001|1|1|Obligatòria|UTLN - Transversal Skills 1
+SJO002|1|1|Obligatòria|UTLN - Marine Environment
+SJO003|1|1|Obligatòria|UTLN - Robotics and Control
+SJO004|1|1|Obligatòria|UTLN - Artificial Intelligence
+SJO005|1|2|Obligatòria|UTLN - Transversal Skills 2
+SJO006|1|2|Obligatòria|UTLN - Advanced Marine Control and Mechatronics
+SJO007|1|2|Obligatòria|UTLN - Specialisations - Joint Marine Intelligent Robotics Study Track Courses
+SJO008|1|2|Obligatòria|UTLN - Applied Marine Intelligent Robotics & Industry Seminars
+SJO009|1|2|Obligatòria|UTLN - Advanced Artificial Intelligence For Marine Robotics
+SJO031|2|1|Obligatòria|UJI - Perception and Manipulation
+SJO032|2|1|Obligatòria|UJI - Spanish as a Foreign Language
+SJO033|2|1|Obligatòria|UJI - Multi-Robot Systems
+SJO034|2|1|Obligatòria|UJI - Cognitive Processes
+SJO035|2|1|Obligatòria|UJI - Wireless Comunication
+SJO036|2|1|Obligatòria|UJI - Telerobotics and HRI
+SJO037|2|1|Obligatòria|UJI - Robotic Intelligence
+SJO038|2|1|Obligatòria|UJI - Simulation, Middleware and Benchmarking
+SJO039|2|1|Obligatòria|NTNU - Marine Control Systems, Specialization Course
+SJO040|2|1|Obligatòria|NTNU - Marine Control Systems, Specialization Project
+SJO041|2|1|Obligatòria|NTNU - Decision Making under Uncertainty for Autonomous Systems
+SJO042|2|1|Obligatòria|NTNU - Research-based Innovation Methodologies in Computer and Information Science
+SJO043|2|1|Optativa|NTNU - Safety and Asset Management, Specialization Course
+SJO044|2|1|Optativa|NTNU - Norwegian as a Foreign Language
+SJO045|2|1|Optativa|IST-UL - Performance Evaluation and Dimensioning of Networks and Systems
+SJO046|2|1|Obligatòria|IST-UL - Artificial Intelligence and Decision Systems
+SJO047|2|1|Obligatòria|IST-UL - 2nd Cycle Integrated Project in Electrical and Computer Engineering
+SJO048|2|1|Obligatòria|IST-UL - Control of Cyber-Physical Systems
+SJO049|2|1|Obligatòria|IST-UL - Image Processing and Vision
+SJO050|2|1|Optativa|IST-UL - Real-Time Systems
+SJO051|2|1|Optativa|IST-UL - Portuguese as a Foreign Language
+SJO052|2|1|Optativa|IST-UL - High Speed Networks
+SJO053|2|2|Projecte final|Master's Thesis

@@ -1,0 +1,15 @@
+SBA001|1|1|Obligatòria|Enfocaments Teòrics en els Estudis de Traducció
+SBA002|1|1|Obligatòria|Anàlisi Discursiva Aplicada a la Traducció
+SBA003|1|1|Obligatòria|Metodologia, Correcció i Edició
+SBA004|1|1|Obligatòria|Pràctica Professional, Terminologia i Fonts d'Informació
+SBA010|1|1|Obligatòria|Introducció a la Medicina
+SBA011|1|1|Obligatòria|Pretraducció
+SBA012|1|2|Obligatòria|Traducció en el Sector Editorial
+SBA013|1|2|Obligatòria|Traducció en el Sector Farmacèutic
+SBA015|1|2|Optativa|Tècniques d'Interpretació en els Serveis Públics Sanitaris
+SBA017|1|2|Optativa|Traducció en Institucions Medicosanitàries
+SBA019|1|2|Optativa|Traducció de Gèneres Medicojurídics
+SBA031|1|Anual|Projecte final|Treball de Final de Màster Professional
+SBA032|1|Anual|Projecte final|Treball de Final de Màster Investigador
+SBA033|1|Anual|Pràctiques|Pràctiques Professionals
+SBA034|1|Anual|Optativa|Metodologia de la Investigació en Traducció Medicosanitària

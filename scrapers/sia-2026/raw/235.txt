@@ -1,0 +1,54 @@
+MD1702|1|1|Formació bàsica|Bioquímica
+MD1703|1|1|Formació bàsica|Anatomia General, Embriologia i Histologia General (Anatomia Humana)
+MD1704|1|1|Formació bàsica|Biologia
+MD1705|1|1|Formació bàsica|Fisiologia General (Fisiologia)
+MD1706|1|1|Formació bàsica|Anglès per a Metges (Idioma Modern)
+MD1707|1|2|Obligatòria|Aparell Locomotor
+MD1711|1|2|Obligatòria|Genètica Humana
+MD1712|1|2|Formació bàsica|Recursos Informàtics i Documentació (Informàtica)
+MD1759|1|2|Obligatòria|Aparell Digestiu i Nutrició
+MD1701|2|2|Formació bàsica|Bioestadística (Estadística)
+MD1709|2|1|Formació bàsica|Bioètica i Professionalisme (Ètica)
+MD1710|2|1|Formació bàsica|Psicologia Mèdica (Psicologia)
+MD1713|2|1|Obligatòria|Sistema Nerviós i Òrgans dels Sentits
+MD1714|2|2|Formació bàsica|Antropologia i Evolució. Història de la Medicina (Antropologia)
+MD1717|2|Anual|Obligatòria|Pràctiques en Centre de Salut. Integració Bàsica/Clínica
+MD1761|2|2|Obligatòria|Aparell Genitourinari i Renal
+MD1762|2|1|Obligatòria|Aparell Cardiorespiratori
+MD1763|2|2|Obligatòria|Endocrinologia i Sistema Immune
+MD1718|3|2|Obligatòria|Farmacologia General
+MD1719|3|1|Obligatòria|Microbiologia i Parasitologia General
+MD1720|3|1|Obligatòria|Anatomia Patològica
+MD1721|3|1|Obligatòria|Estudi per la Imatge
+MD1722|3|2|Obligatòria|Introducció a la Cirurgia
+MD1723|3|2|Obligatòria|Medicina Familiar i Comunitària
+MD1724|3|1|Obligatòria|Patologia General
+MD1727|3|2|Optativa|Investigació de Resultats en Salut i Farmacoeconomia
+MD1728|3|2|Optativa|Fonaments Físics de les Tecnologies Mèdiques Actuals
+MD1760|3|Anual|Obligatòria|Epidemiologia i Salut Pública
+MD1765|3|2|Optativa|Medicina Regenerativa i Teràpia Gènica
+MD1730|4|1|Obligatòria|Malalties Infeccioses
+MD1731|4|1|Obligatòria|Toxicologia i Medicina Legal
+MD1732|4|1|Obligatòria|Malalties Respiratòries i Otorinolaringologia
+MD1734|4|2|Obligatòria|Medicina Obstètrica i Ginecològica
+MD1735|4|Anual|Obligatòria|Malalties Cardiocirculatòries i Nefrourològiques
+MD1736|4|Anual|Obligatòria|Pràctiques de Clínica Medicoquirúrgica I
+MD1737|4|2|Optativa|Anestesiologia i Terapèutica del Dolor
+MD1738|4|2|Optativa|Cures Pal·liatives
+MD1764|4|2|Obligatòria|Malalties Hematològiques i Oncològiques
+MD1741|5|1|Obligatòria|Medicina d'Urgències, Emergències i Malalt Crític
+MD1742|5|1|Obligatòria|Psiquiatria
+MD1743|5|1|Obligatòria|Malalties de l'Aparell Digestiu i Endocrinològiques
+MD1744|5|2|Obligatòria|Malalties Neurològiques i Oftalmològiques
+MD1745|5|2|Obligatòria|Malalties de l'Aparell Locomotor, del Sistema Immune i de la Pell
+MD1746|5|2|Obligatòria|Pediatria i Neonatologia
+MD1747|5|Anual|Obligatòria|Pràctiques de Clínica Medicoquirúrgica II
+MD1748|5|1|Optativa|Medicina Esportiva
+MD1749|5|1|Optativa|Medicina Física i Rehabilitació
+MD1766|5|1|Optativa|Perspectiva Multidisciplinària de les Malalties Atòpiques
+MD1753|6|2|Pràctiques|Pràctiques en Unitats de Salut Mental i Psiquiatria
+MD1754|6|Anual|Pràctiques|Pràctiques Integrades de Clínica Mèdica i Medicoquirúrgica
+MD1755|6|1|Pràctiques|Pràctiques Integrades de Clínica Obstètrica i Ginecològica
+MD1756|6|1|Pràctiques|Pràctiques Integrades d'Atenció Primària
+MD1757|6|Anual|Pràctiques|Pràctiques Integrades de Pediatria Hospitalària i Atenció Primària
+MD1758|6|Anual|Projecte final|Treball de Final de Grau

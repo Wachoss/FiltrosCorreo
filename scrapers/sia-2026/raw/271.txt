@@ -1,0 +1,13 @@
+VC0101|1|1|Formació bàsica|Programació I
+VC0103|1|1|Formació bàsica|Fonaments del Dibuix Artístic Digital
+VC0105|1|1|Obligatòria|Matemàtica Discreta i Càlcul
+VC0106|1|2|Formació bàsica|Programació II
+VC0107|1|2|Formació bàsica|Art 2D
+VC0108|1|2|Formació bàsica|Disseny Conceptual de Videojocs I
+VC0201|1|1|Formació bàsica|Comunicació Oral i Escrita (Espanyol)
+VC0202|1|1|Formació bàsica|Comunicació Oral i Escrita (Català)
+VC0204|1|1|Formació bàsica|Història dels Moviments Artístics i del Disseny Gràfic
+VC0206|1|1|Obligatòria|Teoria i Tècnica de la Fotografia
+VC0209|1|2|Formació bàsica|Documentació Audiovisual
+VC0210|1|2|Formació bàsica|Tecnologia Audiovisual
+VC0211|1|2|Obligatòria|Models Cinematogràfics des dels Orígens fins als Nous Cines

@@ -1,0 +1,20 @@
+PU2501|1|1|Formació bàsica|Teoria de la Comunicació i Cultura Digital
+PU2502|1|1|Formació bàsica|English Skills for Communication Professionals
+PU2503|1|1|Formació bàsica|Teoria de la Publicitat i la Comunicació Corporativa
+PU2504|1|1|Formació bàsica|Comunicació Oral i Escrita
+PU2505|1|1|Obligatòria|Disseny Digital i Edició
+PU2506|1|2|Formació bàsica|Fonaments del Màrqueting i Investigació de Mercats
+PU2507|1|2|Formació bàsica|Teoria de la Imatge
+PU2508|1|2|Formació bàsica|Teoria del Periodisme
+PU2509|1|2|Formació bàsica|Investigació i Recerca de Tendències
+PU2510|1|2|Obligatòria|Redacció Publicitària i Corporativa
+PU2511|2|1|Formació bàsica|Ètica Professional i Autoregulació de la Comunicació
+PU2512|2|1|Formació bàsica|Teoria del Pensament Estratègic
+PU2513|2|1|Obligatòria|Nous Formats Informatius en l'Entorn Digital
+PU2514|2|1|Obligatòria|Narrativa Transmèdia i Storytelling
+PU2515|2|1|Obligatòria|Crítica Publicitària
+PU2516|2|2|Obligatòria|Producció i Realització Audiovisual
+PU2517|2|2|Obligatòria|Gestió de Stakeholders
+PU2518|2|2|Obligatòria|Influència Social de la Comunicació
+PU2519|2|2|Obligatòria|Comunicació Corporativa i Gestió d'Intangibles
+PU2520|2|2|Obligatòria|Màrqueting Digital

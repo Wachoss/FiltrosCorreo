@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filtros de correo UJI</title>
+<!--__FUENTES__-->
+<style>
+/* Estructura común a todos los estilos. Lo que cambia está en el .css de cada uno. */
+* { box-sizing: border-box; }
+.desplegable__nativo { display: none !important; }
+.desplegable { position: relative; }
+.desplegable__boton { width: 100%; text-align: left; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.desplegable__valor { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.desplegable__lista { position: absolute; z-index: 10; left: 0; right: 0; margin: 0; padding: 0; list-style: none; max-height: min(360px, 60vh); overflow: auto; }
+.desplegable__opcion { cursor: pointer; }
+.asig { cursor: pointer; }
+.tema { font: inherit; color: inherit; background: none; border: 1px solid currentColor; padding: 1px 8px; cursor: pointer; }
+.itinerario[hidden] { display: none; }
+.itinerario { margin-bottom: 16px; }
+.itinerario__etiqueta { display: block; margin-bottom: 6px; }
+.arbol, .arbol ul { list-style: none; margin: 0; padding: 0; }
+.paso { margin: 0; border: 0; min-width: 0; }
+.paso legend { float: left; width: 100%; padding: 0; }
+.paso legend ~ * { clear: both; }
+
+/*__CSS__*/
+</style>
+<script>
+  // Tema: si el usuario eligió claro u oscuro antes, se aplica antes de pintar.
+  try { const t = localStorage.getItem("tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<div class="hoja">
+  <header class="cabecera">
+    <div class="cabecera__titulo">
+      <span class="cabecera__antetitulo">Proyecto no oficial de estudiantes</span>
+      <h1>Filtros de correo para tus asignaturas</h1>
+      <p class="cabecera__texto">Elige tu estudio y tu curso, marca tus asignaturas y descarga el archivo. Gmail pondrá cada correo que lleve el código en el asunto (<code>EI2603</code>) en su etiqueta.</p>
+    </div>
+    <div class="cabecera__datos">
+      <div><span>Universidad</span><b>UJI</b></div>
+      <div><span>Para</span><b>Gmail</b></div>
+      <div class="cabecera__tema"><span>Tema</span><button type="button" class="tema" id="btn-tema">Oscuro</button></div>
+    </div>
+  </header>
+
+  <div class="cuerpo">
+    <form class="formulario" id="formulario" autocomplete="off">
+      <fieldset class="paso paso--categoria">
+        <legend><span class="paso__num">1</span><span class="paso__titulo">Tipo de estudio</span></legend>
+        <div class="pastillas" id="opciones-categoria" role="radiogroup"></div>
+      </fieldset>
+      <fieldset class="paso paso--estudio">
+        <legend><span class="paso__num">2</span><span class="paso__titulo">Estudio</span></legend>
+        <select id="sel-estudio"></select>
+        <p class="paso__nota" id="nota-plan"></p>
+      </fieldset>
+      <fieldset class="paso paso--curso">
+        <legend><span class="paso__num">3</span><span class="paso__titulo">Curso</span></legend>
+        <div class="pastillas" id="opciones-curso" role="radiogroup"></div>
+      </fieldset>
+      <fieldset class="paso paso--idioma">
+        <legend><span class="paso__num">4</span><span class="paso__titulo">Idioma de las etiquetas</span></legend>
+        <div class="pastillas" id="opciones-idioma" role="radiogroup"></div>
+      </fieldset>
+      <fieldset class="paso paso--asignaturas">
+        <legend><span class="paso__num">5</span><span class="paso__titulo">Asignaturas</span><span class="contador" id="contador"></span></legend>
+        <div class="itinerario" id="paso-itinerario" hidden>
+          <label class="itinerario__etiqueta" for="sel-itinerario">¿Sigues un itinerario o mención?</label>
+          <select id="sel-itinerario" class="campo"></select>
+          <p class="paso__nota">Si eliges uno, solo se marcan las optativas que le corresponden.</p>
+        </div>
+        <div class="acciones-lista">
+          <button type="button" class="enlace" id="btn-todas">Marcar todas</button>
+          <button type="button" class="enlace" id="btn-ninguna">Desmarcar todas</button>
+        </div>
+        <div id="lista-asignaturas"></div>
+      </fieldset>
+    </form>
+
+    <aside class="resultado">
+      <h2 class="resultado__titulo">Así quedará en Gmail</h2>
+      <ul class="arbol" id="arbol"></ul>
+      <button type="button" class="boton" id="btn-descargar">Descargar filtros</button>
+      <p class="resultado__archivo" id="nombre-archivo"></p>
+    </aside>
+  </div>
+
+  <section class="guia">
+    <h2 class="guia__titulo">Cómo importarlo</h2>
+    <ol class="guia__pasos">
+      <li><strong>Abre los ajustes.</strong> En Gmail desde el ordenador, la rueda dentada y luego <em>Ver todos los ajustes</em>.</li>
+      <li><strong>Ve a filtros.</strong> Pestaña <em>Filtros y direcciones bloqueadas</em>. Si ya tenías filtros de estas asignaturas, bórralos.</li>
+      <li><strong>Importa el archivo.</strong> Abajo del todo, <em>Importar filtros</em>, elige el <code>.xml</code> y pulsa <em>Abrir archivo</em>.</li>
+      <li><strong>Crea los filtros.</strong> Para ordenar también el correo antiguo, marca <em>Aplicar los filtros nuevos a los correos existentes</em>. Después, <em>Crear filtros</em>.</li>
+    </ol>
+  </section>
+
+  <footer class="pie">
+    <p id="pie-datos"></p>
+    <p>Sin vínculo con ninguna universidad. Los nombres en castellano e inglés son traducciones propias.</p>
+  </footer>
+</div>
+<script>
+  // Botón de tema: cambia entre claro y oscuro y lo recuerda.
+  (() => {
+    const raiz = document.documentElement, boton = document.getElementById("btn-tema");
+    const actual = () => raiz.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches && getComputedStyle(raiz).colorScheme.includes("dark") ? "dark" : "light");
+    const pintar = () => { const o = actual() === "dark"; boton.textContent = o ? "Claro" : "Oscuro"; boton.setAttribute("aria-label", o ? "Cambiar a tema claro" : "Cambiar a tema oscuro"); };
+    boton.addEventListener("click", () => {
+      raiz.dataset.theme = actual() === "dark" ? "light" : "dark";
+      try { localStorage.setItem("tema", raiz.dataset.theme); } catch (e) {}
+      pintar();
+    });
+    pintar();
+  })();
+</script>
+<script>/*__JS__*/</script>
+</body>
+</html>

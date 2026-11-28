@@ -1,0 +1,30 @@
+DR2401|1|1|Formació bàsica|Història del Dret
+DR2402|1|1|Formació bàsica|Dret Romà
+DR2403|1|1|Formació bàsica|Teoria i Pràctica del Dret
+DR2404|1|1|Formació bàsica|Dret Civil I (Part General i Persona)
+DR2405|1|1|Formació bàsica|Dret Constitucional I
+DR2406|1|2|Formació bàsica|Principis d'Economia
+DR2407|1|2|Formació bàsica|Dret Constitucional II
+DR2408|1|2|Formació bàsica|Dret Administratiu I
+DR2409|1|2|Formació bàsica|Dret i Factor Religiós
+DR2410|1|2|Formació bàsica|Dret Civil II (Obligacions)
+DR2411|2|1|Obligatòria|Dret Internacional Públic
+DR2412|2|1|Obligatòria|Dret Civil III (Contractes)
+DR2413|2|1|Obligatòria|Dret Administratiu II
+DR2414|2|1|Obligatòria|Dret Penal I
+DR2415|2|1|Obligatòria|Dret Constitucional III
+DR2416|2|2|Obligatòria|Institucions i Dret de la Unió Europea
+DR2417|2|2|Obligatòria|Introducció al Dret Processal
+DR2418|2|2|Obligatòria|Dret Civil IV (Drets Reals)
+DR2419|2|2|Obligatòria|Dret Administratiu III
+DR2420|2|2|Obligatòria|Dret Penal II
+DR2421|3|1|Obligatòria|Dret Mercantil I
+DR2422|3|1|Obligatòria|Dret Civil V (Família i Successions)
+DR2423|3|1|Obligatòria|Dret Processal Civil
+DR2424|3|1|Obligatòria|Dret Penal III
+DR2425|3|1|Obligatòria|Dret del Treball i de la Seguretat Social I
+DR2426|3|2|Obligatòria|Sostenibilitat: Objectius del Dret (Justícia i Institucions Sòlides)
+DR2427|3|2|Obligatòria|Dret Financer I
+DR2428|3|2|Obligatòria|Dret Processal Penal
+DR2429|3|2|Obligatòria|Dret Mercantil II
+DR2430|3|2|Obligatòria|Dret del Treball i de la Seguretat Social II

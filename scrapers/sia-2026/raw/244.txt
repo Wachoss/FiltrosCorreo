@@ -1,0 +1,40 @@
+IR2102|1|1|Obligatòria|Introducció a la Intel·ligència Robòtica
+IR2107|1|2|Formació bàsica|Física
+IR2113|1|1|Obligatòria|Laboratori de Sistemes Operatius
+IR2601|1|1|Formació bàsica|Matemàtiques I
+IR2603|1|1|Formació bàsica|Programació I
+IR2604|1|2|Formació bàsica|Estructura de Computadors
+IR2605|1|1|Formació bàsica|Anglès
+IR2606|1|2|Formació bàsica|Matemàtiques II
+IR2608|1|2|Formació bàsica|Mecànica i Òptica
+IR2610|1|2|Formació bàsica|Programació II
+IR2114|2|1|Obligatòria|Programació Avançada
+IR2115|2|1|Obligatòria|Introducció a Xarxes
+IR2116|2|1|Obligatòria|Electrònica
+IR2117|2|2|Obligatòria|Programació i Simulació de Robots
+IR2118|2|2|Obligatòria|Sensors i Actuadors
+IR2119|2|2|Obligatòria|Fonaments de la Intel·ligència Artificial
+IR2609|2|2|Formació bàsica|Organització i Gestió d'Empreses
+IR2611|2|1|Formació bàsica|Ampliació de Matemàtiques
+IR2612|2|2|Formació bàsica|Estadística i Optimització
+IR2640|2|1|Obligatòria|Sostenibilitat: Ètica de la Intel·ligència Robòtica
+IR2120|3|1|Obligatòria|Manipulació Robòtica
+IR2121|3|1|Obligatòria|Robòtica Mòbil
+IR2122|3|1|Obligatòria|Reconeixement de Patrons
+IR2123|3|1|Obligatòria|Sistemes Automàtics
+IR2124|3|2|Obligatòria|Sistemes Automàtics Avançats
+IR2126|3|2|Obligatòria|Visió Artificial
+IR2127|3|2|Obligatòria|Telerobòtica
+IR2128|3|2|Obligatòria|Sistemes Intel·ligents
+IR2160|3|1|Obligatòria|Disseny de Sistemes Digitals
+IR2162|3|2|Obligatòria|Disseny de Sistemes Encastats i de Temps Real
+IR2125|4|1|Obligatòria|Interfícies Humà-Màquina
+IR2130|4|1|Obligatòria|Aprenentatge Automàtic
+IR2131|4|1|Obligatòria|Big Data i Internet de les Coses
+IR2132|4|1|Obligatòria|Robòtica Industrial
+IR2134|4|2|Obligatòria|Robots Cooperatius
+IR2135|4|1|Optativa|Iniciativa Empresarial
+IR2136|4|2|Obligatòria|Robots Aeris i Submarins
+IR2138|4|2|Projecte final|Treball de Final de Grau
+IR2157|4|1|Optativa|Xarxes i Dispositius Mòbils
+IR2637|4|2|Pràctiques|Pràctiques Acadèmiques Externes

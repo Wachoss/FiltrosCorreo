@@ -1,0 +1,31 @@
+SBX001|1|1|Obligatòria|Peace and Gender
+SBX002|1|1|Obligatòria|Introduction to Peace and Culture Studies
+SBX003|1|1|Obligatòria|Seminari Intercultural I/Intercultural Seminar I
+SBX004|1|1|Obligatòria|Communication for Peace
+SBX005|1|1|Obligatòria|Introducció als Estudis de Pau i Cultura
+SBX006|1|1|Obligatòria|Pau i Gènere
+SBX007|1|1|Obligatòria|Educació per a la Pau
+SBX008|1|1|Obligatòria|Comunicació per a la Pau
+SBX009|1|1|Obligatòria|Peace Education
+SBX010|1|2|Obligatòria|Conflict Mediation and Negotiation
+SBX011|1|2|Obligatòria|Introducció als Estudis de Pau i Conflictes
+SBX012|1|2|Obligatòria|New Tendencies in Peace and Conflict Studies
+SBX013|1|2|Obligatòria|Armed Conflicts
+SBX014|1|2|Obligatòria|Seminari Intercultural II/Intercultural Seminar II
+SBX015|1|2|Obligatòria|Introduction to Peace and Conflict Studies
+SBX016|1|2|Obligatòria|Últimes Tendències en Estudis de Pau i Conflictes
+SBX017|1|2|Obligatòria|Mediació i Negociació de Conflictes
+SBX018|1|2|Obligatòria|Conflictes Armats
+SBX019|2|1|Obligatòria|Últimes Tendències en Estudis de Pau i Desenvolupament
+SBX020|2|1|Obligatòria|Introduction to Peace and Development Studies
+SBX021|2|1|Obligatòria|Migracions i Codesenvolupament
+SBX022|2|1|Obligatòria|Desenvolupament Sostenible i Medi Ambient
+SBX023|2|1|Obligatòria|New Tendencies in Peace and Development Studies
+SBX024|2|1|Obligatòria|Seminari Intercultural III/Intercultural Seminar III
+SBX025|2|1|Obligatòria|Introducció als Estudis per a la Pau i el Desenvolupament
+SBX026|2|1|Obligatòria|Migrations and Codevelopment
+SBX027|2|1|Obligatòria|Sustainable Development and Environment
+SBX028|2|2|Obligatòria|Metodologies d'Estudi i Tècniques d'Elaboració de Projectes
+SBX029|2|2|Obligatòria|Study Methodologies and Techniques for Project Management
+SBX030|2|2|Pràctiques|Pràctiques Acadèmiques Externes/Internship
+SBX031|2|2|Projecte final|Treball de Final de Màster/Master's Thesis

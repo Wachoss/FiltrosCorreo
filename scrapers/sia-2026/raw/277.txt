@@ -1,0 +1,10 @@
+ET2601|1|1|Formació bàsica|Àlgebra
+ET2602|1|1|Formació bàsica|Càlcul I
+ET2603|1|2|Formació bàsica|Programació
+ET2604|1|1|Formació bàsica|Física I
+ET2606|1|1|Formació bàsica|Química
+ET2607|1|2|Formació bàsica|Càlcul II
+ET2608|1|2|Formació bàsica|Física II
+ET2609|1|1|Formació bàsica|Expressió Gràfica
+ET2610|1|2|Formació bàsica|Empresa
+ET2611|1|2|Formació bàsica|Estadística i Optimització

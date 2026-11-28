@@ -1,0 +1,23 @@
+IP0102|1|2|Obligatòria|Llengua Espanyola
+IP0104|1|2|Formació bàsica|Psicologia del Desenvolupament (0-6 anys)
+IP0105|1|1|Formació bàsica|Educació per a la Salut
+IP0107|1|1|Formació bàsica|Teoria de l'Educació (Educació)
+IP0109|1|2|Formació bàsica|Història de l'Educació (Història)
+IP0110|1|2|Formació bàsica|El Desenvolupament Motriu. Salut i Creixement
+IP0116|1|1|Obligatòria|Llengua Anglesa
+IP0143|1|1|Obligatòria|Estratègies d'Aprenentatge de la Llengua Catalana I
+IP0146|1|2|Formació bàsica|Didàctica General
+IP0161|1|1|Formació bàsica|Organització Educativa
+IP0208|1|2|Formació bàsica|Sociologia de l'Educació (Sociologia)
+IP0249|1|1|Obligatòria|Fonaments de la Motricitat i les seues Implicacions Educatives en Educació Primària
+IP0115|2|2|Obligatòria|El Medi Natural en l'Educació Infantil
+IP0118|2|1|Obligatòria|El Medi Social i Cultural en Educació Infantil
+IP0119|2|1|Obligatòria|Fonaments de l'Expressió Corporal; Jocs Motrius en Educació Infantil
+IP0123|2|2|Obligatòria|Didàctica de la Llengua Anglesa
+IP0148|2|1|Obligatòria|Didàctica de la Llengua Espanyola
+IP0149|2|2|Formació bàsica|Psicologia de l'Educació (0-6 anys) (Psicologia)
+IP0150|2|2|Formació bàsica|Educació i Comunicació
+IP0206|2|2|Obligatòria|Didàctica de les Matemàtiques I
+IP0247|2|Anual|Pràctiques|Pràcticum I
+IP0260|2|1|Formació bàsica|Dificultats d'Aprenentatge en Educació Primària
+IP0263|2|1|Obligatòria|Introducció a la Didàctica de la Llengua Anglesa

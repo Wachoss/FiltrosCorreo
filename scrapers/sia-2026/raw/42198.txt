@@ -1,0 +1,14 @@
+SBS001|1|1|Obligatòria|Monitoratge Respiratori
+SBS002|1|1|Obligatòria|Pacient Neurotraumàtic
+SBS003|1|1|Obligatòria|Monitoratge Cardiovascular
+SBS004|1|1|Obligatòria|Disseny i Preparació de Projectes d'Investigació en Infermeria de Pràctica Avançada
+SBS005|1|1|Obligatòria|Comunicació i Difusió en Infermeria de Pràctica Avançada
+SBS006|1|1|Obligatòria|Anglès Aplicat a la Infermeria de Pràctica Avançada
+SBS007|1|1|Obligatòria|Pràctica Basada en l'Evidència en Infermeria de Pràctica Avançada
+SBS008|1|1|Obligatòria|Mètodes i Instruments d'Anàlisi en Infermeria de Pràctica Avançada
+SBS009|1|1|Obligatòria|Monitoratge Renal, Endocrina i Digestiva
+SBS010|1|2|Obligatòria|Atenció Sanitària en Accidents de Trànsit i de Múltiples Víctimes, Catàstrofes i Incidents Nuclears, Radioactius, Biològics, Químics i Terroristes
+SBS011|1|2|Obligatòria|Atenció Sanitària, Estabilització, Transport i Intervenció al Medi Aquàtic, Muntanya i Medi Agrest
+SBS012|1|2|Obligatòria|Suport Vital Avançat en el Pacient Adult i Pediàtric
+SBS013|1|2|Pràctiques|Pràctiques Clíniques Externes
+SBS014|1|2|Projecte final|Treball de Final de Màster

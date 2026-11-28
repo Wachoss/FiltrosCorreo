@@ -1,0 +1,12 @@
+SCE001|1|1|Obligatòria|Aspectes Jurídicosocials de la Intervenció i Mediació Familiar
+SCE003|1|1|Obligatòria|Mediació Familiar: Concepte, Evolució i Models
+SCE004|1|1|Obligatòria|Anàlisi dels Contextos Familiars
+SCE008|1|2|Obligatòria|Desenvolupament Personal i Sentit Vital en Projectes d'Intervenció Familiar
+SCE009|1|2|Optativa|Menors en Risc: Protecció i Reforma
+SCE010|1|2|Optativa|Suport a Famílies amb Membres en Situacions de Vulnerabilitat
+SCE011|1|1|Optativa|Suport a Famílies en Situació de Transició o d'Estrès
+SCE012|1|Anual|Pràctiques|Pràctiques Acadèmiques Externes
+SCE014|1|2|Optativa|Mediacions Familiars
+SCE015|1|2|Optativa|Maltractament i Família
+SCE016|1|Anual|Projecte final|Treball de Final de Màster
+SCE017|1|1|Obligatòria|Formació i Suport a Pares i Mares i Cooperació amb l'Escola i altres Contextos

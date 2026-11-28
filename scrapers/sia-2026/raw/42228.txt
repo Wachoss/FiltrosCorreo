@@ -1,0 +1,20 @@
+SRX001|1|1|Obligatòria|Fonaments de la Teoria Feminista
+SRX002|1|1|Obligatòria|Paradigmes Interpretatius del Gènere
+SRX003|1|1|Obligatòria|Desigualtats Socials, Treball i Economia
+SRX004|1|1|Obligatòria|Estat Social, Dret i Polítiques Públiques
+SRX005|1|1|Obligatòria|Educació i Comunicació per al Canvi Social
+SRX006|1|1|Obligatòria|El Contínuum de les Violències com una Expressió del Poder
+SRX007|1|2|Optativa|Fonaments de la Intervenció Social. Projectes d'Intervenció en Polítiques d'Igualtat
+SRX008|1|2|Optativa|Fonaments de la Investigació Social. Projectes d'Investigació en Polítiques d'Igualtat
+SRX009|1|2|Pràctiques|Pràctiques Acadèmiques Externes - Agent d'Igualtat
+SRX010|1|2|Optativa|El Cicle de la Transversalitat de Gènere
+SRX011|1|2|Optativa|Mètodes i Ferramentes de la Transversalitat de Gènere
+SRX012|1|2|Optativa|Igualtat en les Organitzacions: Plans d'Igualtat i Auditories Retributives
+SRX013|1|2|Optativa|Fonaments de la Intervenció Social. Projectes d'Intervenció en Prevenció de les Violències de Gènere
+SRX014|1|2|Optativa|Fonaments de la Investigació Social. Projectes d'Investigació en Prevenció de les Violències de Gènere
+SRX015|1|2|Pràctiques|Pràctiques Acadèmiques Externes - Prevenció de les Violències de Gènere
+SRX016|1|2|Optativa|L'Experiència de les Violències i la seua Complexitat
+SRX017|1|2|Optativa|Polítiques Públiques davant de les Violències de Gènere
+SRX018|1|2|Optativa|L'Enjudiciament de les Violències de Gènere
+SRX019|1|2|Optativa|Plans, Programes i Projectes de Prevenció de les Violències de Gènere
+SRX020|1|2|Projecte final|Treball de Final de Màster

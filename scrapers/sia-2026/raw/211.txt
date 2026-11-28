@@ -1,0 +1,34 @@
+EC1011|2|1|Formació bàsica|Estadística
+EC1012|2|1|Obligatòria|Comptabilitat Financera
+EC1013|2|1|Obligatòria|Direcció Financera
+EC1014|2|1|Obligatòria|Direcció d'Empreses
+EC1015|2|1|Obligatòria|Macroeconomia
+EC1016|2|2|Obligatòria|Anàlisi d'Estats Financers
+EC1017|2|2|Obligatòria|Economia Espanyola i Mundial
+EC1018|2|2|Obligatòria|Fonaments de Màrqueting
+EC1019|2|2|Obligatòria|Mètodes Quantitatius
+EC1020|2|2|Obligatòria|Microeconomia
+EC1021|3|1|Obligatòria|Fonaments d'Econometria
+EC1022|3|1|Obligatòria|Anglès per a Economistes
+EC1023|3|1|Obligatòria|Sistema Financer i Bancari
+EC1024|3|1|Obligatòria|Teoria Microeconòmica
+EC1025|3|1|Obligatòria|Teoria de Jocs
+EC1026|3|2|Obligatòria|Dret Mercantil i Tributari de Societats
+EC1027|3|2|Obligatòria|Econometria I
+EC1028|3|2|Obligatòria|Macroeconomia Internacional
+EC1029|3|2|Obligatòria|Teoria Macroeconòmica
+EC1030|3|2|Obligatòria|Comerç Internacional
+EC1031|4|1|Obligatòria|Economia Industrial
+EC1032|4|1|Obligatòria|Econometria II
+EC1033|4|1|Optativa|Economia de la Innovació i el Canvi Tecnològic
+EC1035|4|1|Optativa|Economia Regional i Urbana
+EC1036|4|1|Optativa|Economia Europea
+EC1037|4|1|Optativa|Macroeconomia Dinàmica
+EC1038|4|1|Optativa|Economia Ambiental
+EC1040|4|1|Optativa|Sistema Fiscal
+EC1041|4|1|Optativa|Economia Experimental
+EC1042|4|1|Optativa|Tècniques de Predicció
+EC1046|4|2|Obligatòria|Migracions i Globalització
+EC1047|4|2|Obligatòria|Economia del Sector Públic
+EC1048|4|2|Pràctiques|Pràctiques Externes
+EC1049|4|2|Projecte final|Treball de Final de Grau

@@ -1,0 +1,14 @@
+TI2601|1|Anual|Formació bàsica|Traducció Anglès-Català I
+TI2602|1|Anual|Formació bàsica|Traducció Anglès-Espanyol I
+TI2603|1|Anual|Formació bàsica|Cultura i Societat dels Països de Parla Anglesa
+TI2604|1|Anual|Formació bàsica|Llengua Catalana per a la Traducció i la Interpretació I
+TI2605|1|Anual|Formació bàsica|Llengua Espanyola per a la Traducció i la Interpretació I
+TI2606|1|Anual|Obligatòria|Lingüística i Metodologia de la Traducció i la Interpretació
+TI2607|1|1|Formació bàsica|Llengua Anglesa per a la Traducció i la Interpretació I
+TI2608|1|1|Formació bàsica|Edició i Processament Digital de Textos
+TI2609|1|1|Obligatòria|Llengua Alemanya per a la Traducció i la Interpretació I
+TI2610|1|1|Obligatòria|Llengua Francesa per a la Traducció i la Interpretació I
+TI2611|1|2|Formació bàsica|Documentació Aplicada a la Traducció i la Interpretació
+TI2612|1|2|Formació bàsica|Llengua Anglesa per a la Traducció i la Interpretació II
+TI2613|1|2|Obligatòria|Llengua Alemanya per a la Traducció i la Interpretació II
+TI2614|1|2|Obligatòria|Llengua Francesa per a la Traducció i la Interpretació II

@@ -1,0 +1,76 @@
+SAP001|1|1|Obligatòria|Aprenentatge i Desenvolupament de la Personalitat
+SAP002|1|1|Obligatòria|Societat, Família i Educació
+SAP003|1|1|Obligatòria|Processos i Contextos Educatius
+SAP007|1|1|Obligatòria|SIM-Institut
+SAP104|1|1|Optativa|Aprenentatge i Ensenyament de les Ciències Experimentals i la Tecnologia
+SAP105|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Ciències Experimentals i Tecnologia)
+SAP106|1|Anual|Optativa|Complements per a la Formació Disciplinar de les Ciències Experimentals i la Tecnologia
+SAP114|1|1|Optativa|Aprenentatge i Ensenyament de la Física i Química
+SAP115|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Física i Química)
+SAP116|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Física i Química
+SAP118|1|2|Pràctiques|Pràcticum (Ciències Experimentals i Tecnologia. Física i Química)
+SAP119|1|2|Projecte final|Treball de Final de Màster (Ciències Experimentals i Tecnologia. Física i Química)
+SAP124|1|1|Optativa|Aprenentatge i Ensenyament de la Tecnologia i Informàtica
+SAP125|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Tecnologia i Informàtica)
+SAP126|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Tecnologia i Informàtica
+SAP128|1|2|Pràctiques|Pràcticum (Ciències Experimentals i Tecnologia. Tecnologia i Informàtica)
+SAP129|1|2|Projecte final|Treball de Final de Màster (Ciències Experimentals i Tecnologia. Tecnologia i Informàtica)
+SAP134|1|1|Optativa|Aprenentatge i Ensenyament de les Ciències Naturals
+SAP135|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Ciències Naturals)
+SAP136|1|Anual|Optativa|Complements per a la Formació Disciplinar de les Ciències Naturals
+SAP138|1|2|Pràctiques|Pràcticum (Ciències Experimentals i Tecnologia. Ciències Naturals)
+SAP139|1|2|Projecte final|Treball de Final de Màster (Ciències Experimentals i Tecnologia. Ciències Naturals)
+SAP204|1|1|Optativa|Aprenentatge i Ensenyament de la Formació Professional
+SAP205|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Formació Professional)
+SAP206|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Formació Professional
+SAP224|1|1|Optativa|Aprenentatge i Ensenyament de la Formació Professional (Branca Administrativa)
+SAP225|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Formació Professional. Branca Administrativa)
+SAP226|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Formació Professional (Branca Administrativa)
+SAP228|1|2|Pràctiques|Pràcticum (Formació Professional. Branca Administrativa)
+SAP229|1|2|Projecte final|Treball de Final de Màster (Formació Professional. Branca Administrativa)
+SAP304|1|1|Optativa|Aprenentatge i Ensenyament de les Ciències Socials i Humanitats
+SAP305|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Ciències Socials i Humanitats)
+SAP306|1|Anual|Optativa|Complements per a la Formació Disciplinar de les Ciències Socials i Humanitats
+SAP314|1|1|Optativa|Aprenentatge i Ensenyament de la Geografia i Història
+SAP315|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Geografia i Història)
+SAP316|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Geografia i Història
+SAP318|1|2|Pràctiques|Pràcticum (Ciències Socials i Humanitats. Geografia i Història)
+SAP319|1|2|Projecte final|Treball de Final de Màster (Ciències Socials i Humanitats. Geografia i Història)
+SAP404|1|1|Optativa|Aprenentatge i Ensenyament de la Llengua i la Literatura i Ensenyament d'Idiomes
+SAP405|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Llengua i Literatura i Ensenyament d'Idiomes)
+SAP406|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Llengua i la Literatura i Ensenyament d'Idiomes
+SAP414|1|1|Optativa|Aprenentatge i Ensenyament de la Llengua i la Literatura i Ensenyament de l'Anglès
+SAP415|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Llengua i Literatura i Ensenyament de l'Anglès)
+SAP416|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Llengua i la Literatura i Ensenyament de l'Anglès
+SAP418|1|2|Pràctiques|Pràcticum (Llengua i Literatura i Ensenyament de l'Anglès)
+SAP419|1|2|Projecte final|Treball de Final de Màster (Llengua i Literatura i Ensenyament de l'Anglès)
+SAP424|1|1|Optativa|Aprenentatge i Ensenyament de la Llengua i la Literatura i Ensenyament de l'Espanyol
+SAP425|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Llengua i Literatura i Ensenyament de l'Espanyol)
+SAP426|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Llengua i la Literatura i Ensenyament de l'Espanyol
+SAP428|1|2|Pràctiques|Pràcticum (Llengua i Literatura i Ensenyament de l'Espanyol)
+SAP429|1|2|Projecte final|Treball de Final de Màster (Llengua i Literatura i Ensenyament de l'Espanyol)
+SAP434|1|1|Optativa|Aprenentatge i Ensenyament de la Llengua i la Literatura i Ensenyament del Català
+SAP435|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Llengua i Literatura i Ensenyament del Català)
+SAP436|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Llengua i la Literatura i Ensenyament del Català
+SAP438|1|2|Pràctiques|Pràcticum (Llengua i Literatura i Ensenyament del Català)
+SAP439|1|2|Projecte final|Treball de Final de Màster (Llengua i Literatura i Ensenyament del Català)
+SAP504|1|1|Optativa|Aprenentatge i Ensenyament de la Matemàtica
+SAP505|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Matemàtica)
+SAP506|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Matemàtica
+SAP508|1|2|Pràctiques|Pràcticum (Matemàtiques)
+SAP509|1|2|Projecte final|Treball de Final de Màster (Matemàtiques)
+SAP704|1|1|Optativa|Aprenentatge i Ensenyament de la Música
+SAP705|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Música)
+SAP706|1|Anual|Optativa|Complements per a la Formació Disciplinar de la Música
+SAP708|1|2|Pràctiques|Pràcticum (Música)
+SAP709|1|2|Projecte final|Treball de Final de Màster (Música)
+SAP804|1|1|Optativa|Aprenentatge i Ensenyament de les Arts Plàstiques
+SAP805|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Arts Plàstiques)
+SAP806|1|Anual|Optativa|Complements per a la Formació Disciplinar de les Arts Plàstiques
+SAP808|1|2|Pràctiques|Pràcticum (Arts Plàstiques)
+SAP809|1|2|Projecte final|Treball de Final de Màster (Arts Plàstiques)
+SAP904|1|1|Optativa|Aprenentatge i Ensenyament de l'Educació Física
+SAP905|1|2|Optativa|Innovació Docent i Iniciació a la Investigació Educativa (Educació Física)
+SAP906|1|Anual|Optativa|Complements per a la Formació Disciplinar de l'Educació Física
+SAP908|1|2|Pràctiques|Pràcticum (Educació Física)
+SAP909|1|2|Projecte final|Treball de Final de Màster (Educació Física)

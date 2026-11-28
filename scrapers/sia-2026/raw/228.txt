@@ -1,0 +1,45 @@
+EE1001|1|2|Formació bàsica|Àlgebra (Matemàtiques)
+EE1002|1|1|Formació bàsica|Càlcul I (Matemàtiques)
+EE1003|1|1|Formació bàsica|Informàtica
+EE1004|1|1|Formació bàsica|Física I
+EE1005|1|1|Formació bàsica|Anglès Cientificotècnic (Idioma Modern)
+EE1006|1|1|Formació bàsica|Química
+EE1007|1|2|Formació bàsica|Càlcul II (Matemàtiques)
+EE1008|1|2|Formació bàsica|Física II
+EE1009|1|2|Formació bàsica|Expressió Gràfica
+EE1010|1|2|Formació bàsica|Història de la Ciència i la Tecnologia (Història)
+EE1011|2|1|Formació bàsica|Estadística i Optimització
+EE1012|2|1|Obligatòria|Mecànica de Màquines i Estructures
+EE1013|2|1|Obligatòria|Electrotècnia
+EE1014|2|1|Obligatòria|Enginyeria Tèrmica
+EE1015|2|1|Obligatòria|Ciència i Tecnologia de Materials
+EE1016|2|2|Obligatòria|Mecànica de Fluids
+EE1017|2|2|Formació bàsica|Empresa
+EE1018|2|2|Obligatòria|Electrònica
+EE1019|2|2|Obligatòria|Elasticitat i Resistència de Materials
+EE1020|2|2|Obligatòria|Teoria de Màquines i Mecanismes
+EE1021|3|1|Obligatòria|Instal·lacions Elèctriques de Baixa i Mitjana Tensió
+EE1022|3|1|Obligatòria|Ampliació de Teoria de Circuits
+EE1023|3|1|Obligatòria|Sistemes Automàtics
+EE1024|3|1|Obligatòria|Sistemes de Producció Industrial
+EE1025|3|1|Obligatòria|Màquines Elèctriques
+EE1026|3|2|Obligatòria|Ampliació de Màquines Elèctriques
+EE1027|3|2|Obligatòria|Línies i Instal·lacions Elèctriques d'Alta Tensió
+EE1028|3|2|Obligatòria|Instal·lacions d'Energies Renovables
+EE1029|3|2|Obligatòria|Electrònica de Potència
+EE1030|3|2|Obligatòria|Automatització Industrial
+EE1031|4|1|Obligatòria|Projectes d'Enginyeria
+EE1032|4|1|Obligatòria|Sistemes Elèctrics de Potència i Centrals Elèctriques
+EE1033|4|1|Obligatòria|Tecnologies del Medi Ambient
+EE1034|4|2|Pràctiques|Pràctiques Externes
+EE1035|4|1|Optativa|Instrumentació, Mesurament i Tractament del Senyal
+EE1036|4|1|Optativa|Programació de Sistemes
+EE1037|4|2|Optativa|Electrònica Digital i Microcontroladors
+EE1038|4|2|Optativa|Regulació Automàtica
+EE1039|4|2|Optativa|Sistemes Informàtics Industrials
+EE1040|4|1|Optativa|Centrals Hidroelèctriques
+EE1041|4|1|Optativa|Noves Tecnologies Energètiques
+EE1042|4|2|Optativa|Centrals Termoelèctriques
+EE1043|4|2|Optativa|Gestió Energètica en Plantes Industrials
+EE1044|4|2|Optativa|Ampliació d'Energies Renovables
+EE1045|4|2|Projecte final|Treball de Final de Grau

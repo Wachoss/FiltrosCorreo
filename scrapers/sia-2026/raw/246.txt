@@ -1,0 +1,44 @@
+TU2305|1|1|Obligatòria|Recursos Territorials Turístics
+TU2308|1|2|Formació bàsica|Introducció a l'Anglès per a Turisme
+TU2345|1|1|Formació bàsica|Introducció al Dret Empresarial
+TU2346|1|1|Formació bàsica|Introducció a la Comptabilitat per a l'Empresa Turística
+TU2347|1|1|Formació bàsica|Organització d'Empreses Turístiques
+TU2348|1|1|Obligatòria|Història Econòmica del Turisme
+TU2349|1|2|Formació bàsica|Patrimoni Cultural i Turisme
+TU2350|1|2|Formació bàsica|Introducció a l'Economia per al Turisme
+TU2351|1|2|Formació bàsica|Màrqueting Turístic
+TU2352|1|2|Obligatòria|Informàtica per a Turisme
+TU2307|2|1|Formació bàsica|Introducció a l'Estadística
+TU2313|2|1|Formació bàsica|Direcció Estratègica d'Organitzacions Turístiques
+TU2314|2|1|Obligatòria|Geografia de les Destinacions Turístiques i de l'Oci
+TU2315|2|1|Obligatòria|Sociologia de l'Oci i del Turisme
+TU2318|2|2|Obligatòria|Anglès per a Turisme
+TU2321|2|2|Obligatòria|Gestió d'Allotjaments, de Restauració i d'Agències de Viatges
+TU2353|2|1|Formació bàsica|Ètica per al Turisme
+TU2354|2|2|Obligatòria|Comptabilitat de Gestió per al Sector Turístic
+TU2355|2|2|Obligatòria|Turisme Cultural i Patrimoni Artístic Espanyol
+TU2356|2|2|Obligatòria|Màrqueting Digital
+TU2323|3|1|Obligatòria|Metodologia d'Elaboració i Avaluació de Programes Turístics
+TU2324|3|1|Obligatòria|Règim Jurídic del Turisme
+TU2325|3|1|Obligatòria|Segon Idioma per a Turisme I (Alemany)
+TU2326|3|1|Obligatòria|Segon Idioma per a Turisme I (Francés)
+TU2327|3|2|Obligatòria|Dret del Treball
+TU2329|3|2|Obligatòria|Geografia del Turisme a Espanya
+TU2330|3|1|Obligatòria|Gestió de Sistemes d'Informació en Organitzacions Turístiques
+TU2331|3|2|Obligatòria|Segon Idioma per a Turisme II (Alemany)
+TU2332|3|2|Obligatòria|Segon Idioma per a Turisme II (Francés)
+TU2357|3|1|Obligatòria|Investigació Turística
+TU2358|3|2|Obligatòria|Gestió de Recursos Humans en el Sector Turístic
+TU2359|3|2|Obligatòria|Sostenibilitat i Canvi Climàtic en l'Activitat Turística
+TU2337|4|1|Optativa|Dinamització Turística i Canvi Social
+TU2338|4|1|Optativa|Comercialització de Productes Turístics
+TU2339|4|1|Optativa|Gestió de Qualitat en Empreses Turístiques
+TU2343|4|2|Optativa|Pràctiques Externes
+TU2360|4|1|Optativa|Gestió de Recursos Turístics i Disseny de Productes
+TU2361|4|1|Optativa|Planificació Turística Integrada
+TU2362|4|1|Optativa|Cultural Routes about the Valencian Art
+TU2363|4|1|Optativa|Mercats Turístics
+TU2364|4|1|Optativa|Gestió Financera per a l'Empresa Turística
+TU2365|4|1|Optativa|Customer Relationship Marketing in Tourism
+TU2366|4|1|Optativa|Règim Jurídic del Transport de Passatgers
+TU2367|4|2|Projecte final|Treball de Final de Grau

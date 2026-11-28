@@ -1,0 +1,21 @@
+PE2501|1|1|Formació bàsica|Comunicació Oral i Escrita (Espanyol)
+PE2502|1|1|Formació bàsica|Comunicació Oral i Escrita (Català)
+PE2503|1|1|Formació bàsica|Teoria de la Imatge
+PE2504|1|1|Formació bàsica|Teoria de la Publicitat i la Comunicació Corporativa
+PE2505|1|1|Formació bàsica|Teoria del Periodisme
+PE2506|1|1|Formació bàsica|Documentació Informativa
+PE2507|1|2|Formació bàsica|Gestió Periodística de la Informació
+PE2508|1|2|Formació bàsica|Teoria de la Comunicació
+PE2509|1|2|Obligatòria|Fotoperiodisme
+PE2510|1|2|Obligatòria|Dret de la Comunicació
+PE2511|1|2|Obligatòria|English Skills for Journalism
+PE2512|2|1|Formació bàsica|Ètica Periodística
+PE2513|2|1|Obligatòria|Direcció Estratègica de la Comunicació
+PE2514|2|1|Obligatòria|Tecnologia del Periodisme
+PE2515|2|1|Obligatòria|Història del Periodisme
+PE2516|2|1|Obligatòria|Gèneres Periodístics
+PE2517|2|2|Formació bàsica|Introducció a la Informació en Ràdio i Televisió
+PE2518|2|2|Formació bàsica|Periodisme Digital
+PE2519|2|2|Obligatòria|Eines Informàtiques per a l'Anàlisi de Dades Periodístiques
+PE2520|2|2|Obligatòria|Estructura Social Contemporània
+PE2521|2|2|Obligatòria|Gèneres Periodístics II

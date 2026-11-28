@@ -1,0 +1,48 @@
+DI2001|1|1|Formació bàsica|Física I
+DI2002|1|1|Formació bàsica|Matemàtiques I
+DI2003|1|1|Formació bàsica|Expressió Gràfica I
+DI2004|1|1|Obligatòria|Història del Disseny Industrial
+DI2005|1|1|Formació bàsica|Anglès Cientificotècnic (Idioma Modern)
+DI2006|1|2|Formació bàsica|Física II
+DI2007|1|2|Formació bàsica|Expressió Gràfica II
+DI2008|1|2|Formació bàsica|Expressió Artística I
+DI2009|1|2|Formació bàsica|Matemàtiques II
+DI2010|1|2|Obligatòria|Materials I
+DI2011|2|1|Formació bàsica|Empresa
+DI2012|2|1|Obligatòria|Disseny Assistit per Ordinador I
+DI2013|2|1|Obligatòria|Mecànica i Resistència de Materials
+DI2014|2|1|Obligatòria|Disseny Conceptual
+DI2015|2|2|Obligatòria|Materials II
+DI2016|2|2|Obligatòria|Taller de Models
+DI2017|2|2|Obligatòria|Estètica
+DI2018|2|1|Formació bàsica|Expressió Artística II
+DI2019|2|2|Formació bàsica|Informàtica Bàsica (Informàtica)
+DI2020|2|2|Obligatòria|Disseny per a Fabricació: Processos i Tecnologies (I)
+DI2021|3|1|Obligatòria|Disseny per a Fabricació: Processos i Tecnologies (II)
+DI2022|3|2|Obligatòria|Metodologies del Disseny
+DI2023|3|1|Obligatòria|Ergonomia
+DI2024|3|2|Obligatòria|Tecnologia Elèctrica Aplicada al Producte
+DI2025|3|2|Obligatòria|Presentació de Productes
+DI2026|3|2|Obligatòria|Màrqueting
+DI2027|3|1|Obligatòria|Disseny Gràfic
+DI2028|3|1|Obligatòria|Disseny Assistit per Ordinador II
+DI2029|3|1|Obligatòria|Sistemes Mecànics
+DI2030|3|2|Obligatòria|Producte i Medi Ambient
+DI2031|4|1|Obligatòria|Taller Experimental de Prototips
+DI2032|4|1|Obligatòria|Projectes de Disseny
+DI2033|4|1|Optativa|Acabats Superficials de Productes
+DI2034|4|2|Optativa|Sistemes Mòbils i Articulats en el Producte
+DI2035|4|2|Optativa|Creativitat, Innovació i Resolució de Problemes
+DI2036|4|2|Optativa|Tecnologies del Plàstic i Disseny de Productes
+DI2037|4|2|Optativa|Desenvolupament i Prototipatge Ràpid de Productes
+DI2038|4|1|Optativa|Presentació de Dissenys Assistida per Ordinador
+DI2039|4|2|Optativa|Disseny Ceràmic
+DI2040|4|2|Optativa|Disseny d'Elements d'Il·luminació
+DI2041|4|2|Optativa|Tècniques i Conceptes de Creació Formal
+DI2042|4|2|Optativa|Expressió Objectual i Disseny
+DI2043|4|2|Optativa|Disseny Inclusiu
+DI2044|4|2|Optativa|Disseny Emocional
+DI2045|4|2|Optativa|Seguretat dels Productes
+DI2046|4|2|Optativa|Disseny per a l'Entorn i l'Hàbitat
+DI2047|4|Anual|Pràctiques|Pràctiques Externes
+DI2049|4|Anual|Projecte final|Treball de Final de Grau

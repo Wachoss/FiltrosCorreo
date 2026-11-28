@@ -1,0 +1,4 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/263/itinerarios, 2026-11-05)
+itinerari|Culture and Literature|EA2622,EA2627,EA2634,EA2636,EA2637
+itinerari|English Language in Professional Contexts|EA2610,EA2615,EA2635,EA2638,EA2639
+itinerari|Teaching and Learning English|EA2628,EA2630,EA2633,EA2640,EA2641

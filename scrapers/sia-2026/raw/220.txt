@@ -1,0 +1,44 @@
+EQ1001|1|2|Formació bàsica|Àlgebra (Matemàtiques)
+EQ1002|1|1|Formació bàsica|Càlcul I (Matemàtiques)
+EQ1003|1|1|Formació bàsica|Informàtica
+EQ1004|1|1|Formació bàsica|Física I
+EQ1005|1|1|Formació bàsica|Anglès Cientificotècnic (Idioma Modern)
+EQ1006|1|1|Formació bàsica|Química
+EQ1007|1|2|Formació bàsica|Càlcul II (Matemàtiques)
+EQ1008|1|2|Formació bàsica|Física II
+EQ1009|1|2|Formació bàsica|Expressió Gràfica
+EQ1010|1|2|Formació bàsica|Història de la Ciència i la Tecnologia (Història)
+EQ1011|2|1|Formació bàsica|Estadística i Optimització
+EQ1012|2|1|Formació bàsica|Ampliació de Química (Química)
+EQ1013|2|1|Obligatòria|Termodinàmica Aplicada
+EQ1014|2|2|Obligatòria|Fonaments d'Enginyeria i Tecnologia de Materials
+EQ1015|2|1|Obligatòria|Fonaments d'Enginyeria Química
+EQ1016|2|2|Obligatòria|Química de Materials
+EQ1017|2|2|Formació bàsica|Empresa
+EQ1018|2|1|Obligatòria|Electrotècnia i Electrònica
+EQ1019|2|2|Obligatòria|Mecànica de Fluids
+EQ1020|2|2|Obligatòria|Operacions Bàsiques de Transmissió de Calor
+EQ1021|3|1|Obligatòria|Enginyeria de la Reacció Química
+EQ1022|3|1|Obligatòria|Transferència de Matèria i Operacions de Separació I
+EQ1023|3|1|Obligatòria|Sistemes Automàtics
+EQ1024|3|1|Obligatòria|Sistemes de Producció Industrial
+EQ1025|3|1|Obligatòria|Experimentació en Enginyeria Química I
+EQ1026|3|2|Obligatòria|Fonaments de Màquines i Estructures
+EQ1027|3|2|Obligatòria|Tecnologia del Medi Ambient
+EQ1028|3|2|Obligatòria|Operacions de Separació II
+EQ1029|3|2|Obligatòria|Processos Químics Industrials
+EQ1030|3|2|Obligatòria|Reactors Químics i Bioquímics
+EQ1031|4|1|Obligatòria|Projectes d'Enginyeria
+EQ1032|4|1|Obligatòria|Experimentació en Enginyeria Química II
+EQ1033|4|1|Obligatòria|Operacions Bàsiques de Tractament de Sòlids
+EQ1034|4|2|Pràctiques|Pràctiques Externes
+EQ1035|4|2|Obligatòria|Simulació i Optimització de Processos
+EQ1036|4|1|Optativa|Gestió i Control de la Qualitat de Processos Industrials
+EQ1037|4|1|Optativa|Seguretat i Higiene Industrial
+EQ1038|4|1|Optativa|Matèries Primeres per a la Indústria Ceràmica
+EQ1039|4|1|Optativa|Operacions de Separació Especials
+EQ1040|4|1|Optativa|Tecnologia Hídrica i Energètica en la Indústria Química
+EQ1041|4|1|Optativa|Processos Biotecnològics
+EQ1042|4|2|Optativa|Processat dels Materials Ceràmics
+EQ1043|4|2|Optativa|Tecnologia del Petroli i Petroquímica
+EQ1044|4|2|Projecte final|Treball de Final de Grau

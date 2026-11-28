@@ -1,0 +1,19 @@
+QU2501|1|1|Formació bàsica|Biologia
+QU2502|1|1|Formació bàsica|Física I
+QU2503|1|Anual|Formació bàsica|Estructura i Enllaç Químic
+QU2504|1|1|Formació bàsica|Matemàtiques I
+QU2505|1|Anual|Formació bàsica|Reactivitat Química
+QU2506|1|2|Formació bàsica|Física II
+QU2507|1|2|Formació bàsica|Matemàtiques II
+QU2508|1|2|Formació bàsica|Tècniques Informàtiques Aplicades a la Química
+QU2509|1|Anual|Formació bàsica|Operacions Bàsiques de Laboratori
+QU2511|2|1|Obligatòria|Càlcul Numèric i Estadística Aplicada
+QU2512|2|1|Obligatòria|Química Analítica I
+QU2513|2|1|Obligatòria|Química Física I
+QU2514|2|1|Obligatòria|Química Inorgànica I
+QU2515|2|1|Obligatòria|Química Orgànica I
+QU2516|2|2|Obligatòria|Enginyeria Química
+QU2517|2|2|Obligatòria|Química Analítica II
+QU2518|2|2|Obligatòria|Química Física II
+QU2519|2|2|Obligatòria|Química Inorgànica II
+QU2520|2|2|Obligatòria|Química Orgànica II

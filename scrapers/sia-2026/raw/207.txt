@@ -1,0 +1,79 @@
+TI0901|1|Anual|Formació bàsica|Llengua Catalana (Llengua)
+TI0902|1|Anual|Formació bàsica|Llengua Espanyola (Llengua)
+TI0903|1|Anual|Formació bàsica|Lingüística
+TI0904|1|Anual|Formació bàsica|Traducció B (Anglès)-A1 (Català) (I)
+TI0905|1|Anual|Formació bàsica|Traducció B (Anglès)-A1 (Espanyol) (I)
+TI0906|1|1|Formació bàsica|Noves Tecnologies per a les Llengües i les Humanitats (Informàtica)
+TI0908|1|1|Formació bàsica|Llengua B (Anglès) per a Traductors i Intèrprets (I)
+TI0910|1|1|Formació bàsica|Llengua C (Alemany) per a Traductors i Intèrprets (I) (Idioma Modern)
+TI0911|1|1|Formació bàsica|Llengua C (Francès) per a Traductors i Intèrprets (I) (Idioma Modern)
+TI0912|1|2|Obligatòria|Documentació Aplicada a la Traducció i la Interpretació
+TI0913|1|2|Obligatòria|Llengua B (Anglès) per a Traductors i Intèrprets (II)
+TI0914|1|2|Obligatòria|Llengua C (Alemany) per a Traductors i Intèrprets (II)
+TI0915|1|2|Obligatòria|Llengua C (Francès) per a Traductors i Intèrprets (II)
+TI0907|2|1|Formació bàsica|Pensament Contemporani i Interculturalitat (Filosofia)
+TI0909|2|2|Formació bàsica|Història dels Països de Parla Anglesa (Història)
+TI0916|2|Anual|Obligatòria|Llengua i Cultura B (Anglès) per a Traductors i Intèrprets
+TI0919|2|Anual|Formació bàsica|Traducció B (Anglès)-A1 (Català) (II)
+TI0920|2|Anual|Formació bàsica|Traducció B (Anglès)-A1 (Espanyol) (II)
+TI0921|2|Anual|Obligatòria|Llengua A1 (Català) per a Traductors i Intèrprets
+TI0922|2|Anual|Obligatòria|Llengua A1 (Espanyol) per a Traductors i Intèrprets
+TI0923|2|1|Obligatòria|Llengua C (Alemany) per a Traductors i Intèrprets (III)
+TI0924|2|1|Obligatòria|Llengua C (Francès) per a Traductors i Intèrprets (III)
+TI0925|2|1|Obligatòria|Tecnologies de la Traducció
+TI0926|2|2|Obligatòria|Llengua C (Alemany) per a Traductors i Intèrprets (IV)
+TI0927|2|2|Obligatòria|Llengua C (Francès) per a Traductors i Intèrprets (IV)
+TI0928|2|2|Obligatòria|Terminologia per a Traductors i Intèrprets
+TI0917|3|1|Obligatòria|Llengua i Cultura C (Alemany) per a Traductors i Intèrprets
+TI0918|3|1|Obligatòria|Llengua i Cultura C (Francès) per a Traductors i Intèrprets
+TI0930|3|Anual|Obligatòria|Iniciació a la Interpretació B (Anglès)-A1 (Espanyol)
+TI0931|3|Anual|Obligatòria|Traducció A1 (Català)-B (Anglès) (I)
+TI0932|3|Anual|Obligatòria|Traducció A1 (Espanyol)-B (Anglès) (I)
+TI0933|3|Anual|Obligatòria|Traducció Audiovisual B (Anglès)-A1 (Català)
+TI0934|3|Anual|Obligatòria|Traducció Audiovisual B (Anglès)-A1 (Espanyol)
+TI0935|3|Anual|Obligatòria|Traducció C (Alemany)-A1 (Català) (I)
+TI0936|3|Anual|Obligatòria|Traducció C (Francès)-A1 (Espanyol) (I)
+TI0937|3|Anual|Obligatòria|Traducció C (Francès)-A1 (Català) (I)
+TI0938|3|Anual|Obligatòria|Traducció C (Alemany)-A1 (Espanyol) (I)
+TI0939|3|Anual|Obligatòria|Traducció Científica i Tècnica B (Anglès)-A1 (Català) (I)
+TI0940|3|Anual|Obligatòria|Traducció Científica i Tècnica B (Anglès)-A1 (Espanyol) (I)
+TI0941|3|Anual|Obligatòria|Traducció Jurídica i Econòmica B (Anglès)-A1 (Català)
+TI0942|3|Anual|Obligatòria|Traducció Jurídica i Econòmica B (Anglès)-A1 (Espanyol)
+TI0943|3|Anual|Obligatòria|Traducció Literària B (Anglès)-A1 (Català) (I)
+TI0944|3|Anual|Obligatòria|Traducció Literària B (Anglès)-A1 (Espanyol) (I)
+TI0945|3|2|Obligatòria|Traducció Especialitzada B (Anglès)-A1 (Català)
+TI0946|3|2|Obligatòria|Traducció Especialitzada B (Anglès)-A1 (Espanyol)
+TI0947|4|Anual|Obligatòria|Traducció C (Alemany)-A1 (Català) (II)
+TI0948|4|Anual|Obligatòria|Traducció C (Francès)-A1 (Espanyol) (II)
+TI0949|4|Anual|Obligatòria|Traducció C (Francès)-A1 (Català) (II)
+TI0950|4|Anual|Obligatòria|Traducció C (Alemany)-A1 (Espanyol) (II)
+TI0951|4|Anual|Optativa|Correcció i Edició de Textos
+TI0952|4|Anual|Optativa|Traducció Audiovisual i Accessibilitat
+TI0954|4|Anual|Optativa|Mediació Intercultural i Interpretació A1 (Espanyol)-B (Anglès) / B (Anglès)-A1 (Espanyol) en els Serveis Públics
+TI0955|4|Anual|Optativa|Traducció Jurídica i Econòmica B (Anglès)-A1 (Català) per als Organismes Internacionals
+TI0956|4|Anual|Optativa|Traducció Jurídica i Econòmica B (Anglès)-A1 (Espanyol) per als Organismes Internacionals
+TI0957|4|Anual|Pràctiques|Pràctiques Externes
+TI0958|4|1|Obligatòria|Traducció Especialitzada A2 (Espanyol)-A1 (Català)
+TI0959|4|1|Obligatòria|Traducció Especialitzada A2 (Català)-A1 (Espanyol)
+TI0960|4|1|Optativa|Traductologia
+TI0961|4|1|Optativa|Traducció Científica i Tècnica B (Anglès)-A1 (Català) (II)
+TI0962|4|1|Optativa|Traducció Científica i Tècnica B (Anglès)-A1 (Espanyol) (II)
+TI0963|4|1|Optativa|Traducció Literària B (Anglès)-A1 (Català) (II)
+TI0964|4|1|Optativa|Traducció Literària B (Anglès)-A1 (Espanyol) (II)
+TI0965|4|1|Optativa|Doblatge B (Anglès)-A1 (Català)
+TI0966|4|1|Optativa|Doblatge B (Anglès)-A1 (Espanyol)
+TI0968|4|1|Optativa|Interpretació Consecutiva B (Anglès)-A1 (Espanyol)
+TI0969|4|1|Optativa|Traducció Jurídica i Econòmica B (Anglès)-A1 (Català) per a l'Empresa
+TI0970|4|1|Optativa|Traducció Jurídica i Econòmica B (Anglès)-A1 (Espanyol) per a l'Empresa
+TI0971|4|2|Obligatòria|Traducció A1 (Català)-B (Anglès) (II)
+TI0972|4|2|Obligatòria|Traducció A1 (Espanyol)-B (Anglès) (II)
+TI0973|4|2|Optativa|Traducció Científica i Tècnica B (Anglès)-A1 (Català) (III)
+TI0974|4|2|Optativa|Traducció Científica i Tècnica B (Anglès)-A1 (Espanyol) (III)
+TI0975|4|2|Optativa|Traducció Literària B (Anglès)-A1 (Català) (III)
+TI0976|4|2|Optativa|Traducció Literària B (Anglès)-A1 (Espanyol) (III)
+TI0977|4|2|Optativa|Subtitulació B (Anglès)-A1 (Català)
+TI0978|4|2|Optativa|Subtitulació B (Anglès)-A1 (Espanyol)
+TI0980|4|2|Optativa|Interpretació Simultània B (Anglès)-A1 (Espanyol)
+TI0981|4|2|Optativa|Traducció Jurídica i Econòmica B (Anglès)-A1 (Català) per al Comerç Exterior
+TI0982|4|2|Optativa|Traducció Jurídica i Econòmica B (Anglès)-A1 (Espanyol) per al Comerç Exterior
+TI0983|4|2|Projecte final|Treball de Final de Grau

@@ -1,0 +1,19 @@
+SJN001|1|1|Obligatòria|Gestió i Avaluació de la Sostenibilitat
+SJN002|1|1|Obligatòria|Aprofitament i Valorització de Residus
+SJN003|1|1|Obligatòria|Viabilitat i Planificació de Projectes d'Eficiència Energètica
+SJN004|1|1|Obligatòria|Instal·lacions de Climatització
+SJN005|1|1|Obligatòria|Eficiència Energètica en Instal·lacions de Climatització i Aigua Calenta Sanitària
+SJN006|1|1|Obligatòria|Eines de Certificació Energètica
+SJN007|1|1|Obligatòria|Eficiència en el Transport de Fluids
+SJN008|1|1|Obligatòria|Eficiència en Instal·lacions Elèctriques
+SJN011|1|2|Obligatòria|Auditoria i Gestió Energètica
+SJN012|1|2|Optativa|Emmagatzemament d'Energia Mitjançant Fluids
+SJN013|1|2|Optativa|Eficiència en Xarxes de Gas i Vapor
+SJN014|1|2|Optativa|Recuperació Energètica en Indústria. Opcions i Tecnologies
+SJN015|1|2|Optativa|Eficiència Energètica en Refrigeració
+SJN016|1|2|Optativa|Arquitectura Bioclimàtica
+SJN017|1|2|Optativa|Rehabilitació Energètica
+SJN018|1|2|Optativa|Sostenibilitat Urbana
+SJN019|1|2|Projecte final|Treball de Final de Màster
+SJN030|1|2|Optativa|Construcció Sostenible
+SJN031|1|2|Pràctiques|Pràctiques Acadèmiques Externes

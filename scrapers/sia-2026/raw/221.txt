@@ -1,0 +1,40 @@
+ET1001|1|2|Formació bàsica|Àlgebra (Matemàtiques)
+ET1002|1|1|Formació bàsica|Càlcul I (Matemàtiques)
+ET1003|1|1|Formació bàsica|Informàtica
+ET1004|1|1|Formació bàsica|Física I
+ET1005|1|1|Formació bàsica|Anglès Cientificotècnic (Idioma Modern)
+ET1006|1|1|Formació bàsica|Química
+ET1007|1|2|Formació bàsica|Càlcul II (Matemàtiques)
+ET1008|1|2|Formació bàsica|Física II
+ET1009|1|2|Formació bàsica|Expressió Gràfica
+ET1010|1|2|Formació bàsica|Història de la Ciència i la Tecnologia (Història)
+ET1011|2|1|Formació bàsica|Estadística i Optimització
+ET1012|2|1|Obligatòria|Mecànica de Màquines i Estructures
+ET1013|2|1|Obligatòria|Electrotècnia
+ET1014|2|1|Obligatòria|Enginyeria Tèrmica
+ET1015|2|1|Obligatòria|Ciència i Tecnologia de Materials
+ET1016|2|2|Obligatòria|Mecànica de Fluids
+ET1017|2|2|Formació bàsica|Empresa
+ET1018|2|2|Obligatòria|Electrònica
+ET1019|2|2|Obligatòria|Elasticitat i Resistència de Materials
+ET1020|2|2|Obligatòria|Teoria de Màquines i Mecanismes
+ET1022|3|1|Obligatòria|Mètodes Matemàtics
+ET1023|3|1|Obligatòria|Sistemes Automàtics
+ET1024|3|1|Obligatòria|Sistemes de Producció Industrial
+ET1025|3|1|Obligatòria|Màquines Elèctriques
+ET1027|3|1|Obligatòria|Ampliació de Física
+ET1028|3|2|Obligatòria|Dibuix Industrial
+ET1029|3|2|Obligatòria|Tecnologies de Fabricació
+ET1030|3|2|Obligatòria|Automatització Industrial
+ET1032|3|2|Obligatòria|Informàtica Industrial
+ET1033|3|2|Obligatòria|Tecnologies del Medi Ambient i Seguretat Industrial
+ET1021|4|1|Obligatòria|Instal·lacions Elèctriques de Baixa i Mitjana Tensió
+ET1026|4|1|Obligatòria|Teoria d'Estructures
+ET1031|4|1|Obligatòria|Projectes d'Enginyeria
+ET1034|4|2|Pràctiques|Pràctiques Externes
+ET1035|4|1|Obligatòria|Enginyeria de Fluids
+ET1036|4|1|Obligatòria|Tecnologia de Materials
+ET1037|4|2|Obligatòria|Calor i Fred Industrial
+ET1038|4|2|Optativa|Computational Methods in Engineering
+ET1039|4|2|Optativa|Nanotechnology
+ET1040|4|2|Projecte final|Treball de Final de Grau

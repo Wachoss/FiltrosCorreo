@@ -1,0 +1,29 @@
+SJL001|1|1|Obligatòria|UJI - Programming
+SJL002|1|1|Obligatòria|UJI - Earth Observation and Remote Sensing
+SJL003|1|1|Obligatòria|UJI - Databases and Data Management
+SJL004|1|1|Obligatòria|UJI - Geographic Information Systems: Desktop to Web
+SJL005|1|1|Obligatòria|UJI - Artificial Intelligence and Machine Learning
+SJL006|1|1|Obligatòria|UJI - Data Science
+SJL007|1|1|Obligatòria|UJI - Development of Applications for Geographic Data Exploration and Visualization
+SJL008|1|1|Obligatòria|UJI - Spatial Data Services, Sources, Standards and Infrastructures
+SJL009|1|1|Obligatòria|UJI - Geographic Information Systems: Applications and Trends
+SJL010|1|1|Obligatòria|UNL - Geospatial Datamining
+SJL011|1|1|Obligatòria|UNL - Spatial Statistics
+SJL012|1|1|Obligatòria|UNL - Geographic Information Science
+SJL013|1|1|Obligatòria|UNL - Group Project Seminar on Programming and Analysis
+SJL014|1|1|Optativa|UNL - Remote Sensing
+SJL015|1|1|Optativa|UNL - Spatial Analysis and Visualization
+SJL020|1|2|Obligatòria|WWU - Project Management/GeoMundus Conference
+SJL021|1|2|Obligatòria|WWU - Geoinformatics Forum Discussion Group
+SJL022|1|2|Obligatòria|WWU - Core Topics in Geographic Information Science
+SJL023|1|2|Obligatòria|WWU - From Data to Knowledge
+SJL024|1|2|Obligatòria|WWU - Geoinformatics Forum
+SJL025|1|2|Obligatòria|WWU - Research Methods in Geographic Information Science
+SJL026|1|2|Obligatòria|WWU - Applied Topics
+SJL027|1|2|Optativa|WWU - Study Project
+SJL028|1|2|Optativa|WWU - Programming in Geographic Information
+SJL029|1|2|Optativa|WWU - Spatial Cognition
+SJL030|1|2|Optativa|WWU - Reference Systems
+SJL031|1|2|Optativa|WWU - Location-based Services
+SJL041|2|1|Projecte final|Master Thesis Seminar
+SJL042|2|1|Projecte final|Master Thesis with Defence

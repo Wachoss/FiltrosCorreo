@@ -1,0 +1,37 @@
+FC1011|2|1|Formació bàsica|Estadística
+FC1012|2|1|Obligatòria|Comptabilitat Financera
+FC1013|2|1|Obligatòria|Direcció Financera
+FC1014|2|1|Obligatòria|Direcció d'Empreses
+FC1015|2|1|Obligatòria|Macroeconomia
+FC1016|2|2|Obligatòria|Anàlisi d'Estats Financers
+FC1017|2|2|Obligatòria|Economia Espanyola i Mundial
+FC1018|2|2|Obligatòria|Fonaments de Màrqueting
+FC1019|2|2|Obligatòria|Mètodes Quantitatius
+FC1020|2|2|Obligatòria|Microeconomia
+FC1021|3|1|Obligatòria|Fonaments d'Econometria
+FC1022|3|1|Obligatòria|Anglès per a Finances
+FC1023|3|1|Obligatòria|Comptabilitat de Costos
+FC1024|3|1|Obligatòria|Anàlisi i Formulació d'Estratègies Empresarials
+FC1025|3|1|Obligatòria|Comptabilitat Financera Avançada
+FC1026|3|2|Obligatòria|Dret Mercantil i Tributari de Societats
+FC1027|3|2|Obligatòria|Comptabilitat de Gestió
+FC1028|3|2|Obligatòria|Direcció Financera Avançada
+FC1029|3|2|Obligatòria|Mercats i Institucions Financers
+FC1030|3|2|Obligatòria|Valoració d'Empreses
+FC1031|4|1|Obligatòria|Gestió Bancària
+FC1032|4|1|Obligatòria|Auditoria Financera
+FC1033|4|1|Optativa|Valoració d'Operacions Financeres
+FC1034|4|1|Optativa|Responsabilitat Social Corporativa
+FC1035|4|1|Optativa|Gestió de Tresoreria
+FC1036|4|1|Optativa|Gestió de Carteres
+FC1037|4|1|Optativa|Finances Internacionals
+FC1039|4|1|Optativa|Control de Gestió
+FC1040|4|1|Optativa|Comptabilitats Sectorials
+FC1041|4|1|Optativa|Comptabilitat Pública
+FC1043|4|1|Optativa|Consolidació d'Estats Financers
+FC1044|4|1|Optativa|Dret Mercantil Financer i Concursal
+FC1045|4|1|Optativa|Auditoria Operativa
+FC1046|4|2|Obligatòria|Migracions i Globalització
+FC1047|4|2|Obligatòria|Fiscalitat Empresarial
+FC1048|4|2|Pràctiques|Pràctiques Externes
+FC1049|4|2|Projecte final|Treball de Final de Grau

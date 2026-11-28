@@ -1,0 +1,13 @@
+# Versiones de diseño generadas por disenos/construir.py (se regeneran)
+disenos/*.html
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

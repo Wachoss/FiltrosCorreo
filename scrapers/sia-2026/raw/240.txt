@@ -1,0 +1,45 @@
+ES2003|1|1|Obligatòria|Esports Col·lectius I
+ES2004|1|1|Obligatòria|Esports d'Adversari
+ES2005|1|1|Obligatòria|Activitats Físiques Recreatives i Esports Alternatius
+ES2008|1|2|Obligatòria|Activitats Ritmicoexpressives
+ES2009|1|2|Obligatòria|Esports Individuals I
+ES2010|1|2|Obligatòria|Esports Col·lectius II
+ES2401|1|1|Formació bàsica|Noves Tecnologies Aplicades a l'Educació Física i l'Esport
+ES2402|1|1|Formació bàsica|Història de l'Activitat Física i de l'Esport
+ES2406|1|2|Formació bàsica|Anatomia del Moviment Humà
+ES2407|1|2|Formació bàsica|Psicologia de l'Activitat Física i de l'Esport
+ES2014|2|1|Obligatòria|Esports Individuals II
+ES2015|2|1|Obligatòria|Fonaments Tàctics en el Joc i els Esports Col·lectius
+ES2019|2|2|Obligatòria|Educació Física de Base
+ES2020|2|2|Obligatòria|Activitats i Esports en la Naturalesa
+ES2411|2|1|Formació bàsica|Fisiologia de l'Exercici I
+ES2412|2|1|Formació bàsica|Biomecànica de l'Esport
+ES2413|2|1|Formació bàsica|Anàlisi de Dades Aplicades en l'Activitat Física i de l'Esport
+ES2416|2|2|Formació bàsica|Aprenentatge i Desenvolupament Motor
+ES2417|2|2|Formació bàsica|Fisiologia de l'Exercici II
+ES2418|2|2|Formació bàsica|Sociologia de l'Activitat Física i de l'Esport
+ES2021|3|1|Obligatòria|Didàctica de l'Educació Física I
+ES2022|3|1|Obligatòria|Activitat Física per a la Salut I
+ES2023|3|1|Obligatòria|Dret de l'Activitat Física i l'Esport
+ES2024|3|1|Obligatòria|Teoria de l'Entrenament
+ES2025|3|1|Obligatòria|Equipaments i Instal·lacions Esportives
+ES2026|3|2|Obligatòria|Didàctica de l'Educació Física II
+ES2027|3|2|Obligatòria|Activitat Física per a la Salut II
+ES2028|3|2|Obligatòria|Organització i Gestió d'Entitats Esportives
+ES2029|3|2|Obligatòria|Planificació i Control de l'Entrenament
+ES2030|3|2|Obligatòria|Valoració de la Condició Física
+ES2031|4|1|Optativa|Psicologia del Rendiment Esportiu
+ES2032|4|1|Optativa|Prevenció de Lesions i Readaptació Esportiva
+ES2033|4|1|Optativa|Selecció i Desenvolupament del Talent Esportiu
+ES2034|4|2|Optativa|Organització d'Esdeveniments Esportius
+ES2035|4|1|Optativa|Activitat Física i Atenció a la Diversitat
+ES2036|4|1|Optativa|Gestió d'Activitats Esportives en l'Àmbit Turístic
+ES2037|4|2|Optativa|Alimentació i Suplementació en l'Activitat Física i l'Esport
+ES2038|4|1|Optativa|Creació d'Empreses en l'Àmbit de l'Activitat Física i l'Esport
+ES2039|4|1|Optativa|Mètodes i Tècniques d'Investigació Aplicats a l'Activitat Física i l'Esport
+ES2040|4|1|Optativa|Activitats Físiques de Sala, Fitnes i amb Suport Musical
+ES2042|4|2|Optativa|Esport, Comunicació i Xarxes Socials
+ES2043|4|2|Optativa|Noves Tendències del Fitnes i Wellness
+ES2044|4|1|Optativa|Musculació i Mètodes d'Entrenament en Sala
+ES2045|4|2|Pràctiques|Pràctiques Externes
+ES2046|4|2|Projecte final|Treball de Final de Grau

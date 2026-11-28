@@ -1,0 +1,10 @@
+EI2601|1|1|Formació bàsica|Àlgebra Lineal
+EI2602|1|1|Formació bàsica|Eines de Programació
+EI2603|1|1|Formació bàsica|Programació I
+EI2604|1|2|Formació bàsica|Fonaments de Computadors
+EI2605|1|2|Formació bàsica|Dret de les Tecnologies de la Informació i les Comunicacions
+EI2606|1|2|Formació bàsica|Matemàtica Discreta
+EI2610|1|2|Formació bàsica|Programació II
+EI2611|1|1|Formació bàsica|Càlcul
+EI2612|1|2|Formació bàsica|Estadística
+EI2616|1|1|Formació bàsica|Electrònica

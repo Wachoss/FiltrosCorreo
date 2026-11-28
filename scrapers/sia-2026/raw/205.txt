@@ -1,0 +1,49 @@
+EA0901|1|Anual|Formació bàsica|Llengua Catalana
+EA0902|1|Anual|Formació bàsica|Llengua Espanyola
+EA0903|1|Anual|Formació bàsica|Lingüística
+EA0904|1|1|Formació bàsica|Anglès Escrit: Textos Bàsics
+EA0905|1|2|Formació bàsica|Nocions Bàsiques de la Llengua Anglesa
+EA0906|1|1|Formació bàsica|Noves Tecnologies per a les Llengües i les Humanitats
+EA0907|1|1|Formació bàsica|Pensament Contemporani i Interculturalitat
+EA0908|1|2|Formació bàsica|Crítica Pràctica
+EA0909|1|2|Formació bàsica|Història dels Països de Parla Anglesa
+EA0910|1|2|Formació bàsica|Pronunciació i Comprensió de l'Anglès Oral
+EA0911|1|1|Obligatòria|Fonètica i Fonologia Angleses
+EA0912|2|1|Obligatòria|Expressió Oral en Anglès
+EA0913|2|2|Obligatòria|Anglès Acadèmic
+EA0914|2|1|Obligatòria|Introducció a la Lingüística Aplicada a la Llengua Anglesa
+EA0915|2|1|Obligatòria|Introducció a la Literatura Anglesa
+EA0916|2|1|Obligatòria|Morfosintaxi de la Llengua Anglesa
+EA0917|2|2|Formació bàsica|Llengua i Cultura Alemanyes
+EA0918|2|2|Formació bàsica|Llengua i Cultura Franceses
+EA0919|2|1|Obligatòria|Anglès Escrit: Producció de Textos Complexos
+EA0920|2|2|Obligatòria|Introducció a la Literatura dels Estats Units
+EA0921|2|2|Obligatòria|Lingüística Aplicada a la Traducció de l'Anglès
+EA0922|2|2|Obligatòria|Models Teòrics Actuals per a la Descripció de la Llengua Anglesa
+EA0923|3|1|Obligatòria|Anglès Antic
+EA0924|3|1|Obligatòria|Anglès Avançat: Registres i Estils
+EA0925|3|1|Obligatòria|Lingüística Aplicada a l'Ensenyament i Adquisició de la Llengua Anglesa
+EA0926|3|1|Obligatòria|Narrativa en Llengua Anglesa
+EA0927|3|1|Obligatòria|Semàntica de la Llengua Anglesa
+EA0928|3|2|Obligatòria|Anglès Avançat: Contextos Professionals
+EA0929|3|2|Obligatòria|Anglès Mitjà i Modern
+EA0930|3|2|Obligatòria|Sociolingüística de la Llengua Anglesa
+EA0931|3|2|Obligatòria|Teatre en Llengua Anglesa
+EA0938|4|Anual|Projecte final|Treball de Final de Grau
+EA0939|4|1|Obligatòria|Aspectes Textuals i Discursius de la Llengua Anglesa
+EA0945|4|1|Optativa|Usos de l'Anglès Escrit
+EA0946|4|1|Optativa|Literatura Anglonord-americana i la seua Relació amb altres Arts
+EA0947|4|1|Optativa|Shakespeare en el seu Context
+EA0948|4|1|Optativa|Anglès Empresarial
+EA0949|4|1|Optativa|Lingüística Diacrònica de l'Anglès
+EA0950|4|1|Optativa|Pragmàtica del Discurs en Llengua Anglesa
+EA0954|4|1|Optativa|L'Espanyol com a Llengua Estrangera
+EA0957|4|2|Optativa|La Poesia i la Música. La Música en la Poesia en Llengua Anglesa
+EA0958|4|2|Optativa|Usos de l'Anglès Oral
+EA0959|4|2|Optativa|Literatura Fronterera, Literatura entre Cultures
+EA0960|4|2|Optativa|Dialectes de l'Anglès i el seu Context Cultural
+EA0961|4|2|Optativa|Anglès de la Ciència i la Tecnologia
+EA0962|4|2|Optativa|Lexicologia i Lexicografia de la Llengua Anglesa
+EA0963|4|2|Optativa|Tecnologies de la Informació i la Comunicació Aplicades a la Llengua Anglesa
+EA0964|4|2|Optativa|Psicolingüística Aplicada a l'Aprenentatge de la Llengua Anglesa
+EA0965|4|Anual|Pràctiques|Pràctiques Externes

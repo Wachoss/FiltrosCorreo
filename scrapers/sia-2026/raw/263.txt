@@ -1,0 +1,10 @@
+EA2601|1|1|Formació bàsica|English Language I
+EA2602|1|1|Formació bàsica|Digital Tools for Language Learning and Online Text Management
+EA2603|1|1|Formació bàsica|English Usage I
+EA2604|1|1|Obligatòria|Introduction to English Language Learning
+EA2605|1|1|Obligatòria|English Phonetics and Phonology
+EA2606|1|2|Formació bàsica|Global Contemporary Literature
+EA2607|1|2|Formació bàsica|English Usage II
+EA2608|1|2|Obligatòria|Introduction to English Linguistics
+EA2609|1|2|Obligatòria|Spoken English: Comprehension and Pronunciation
+EA2610|1|2|Obligatòria|Academic and Professional English

@@ -1,0 +1,20 @@
+VJ2501|1|1|Formació bàsica|Programació I
+VJ2502|1|1|Formació bàsica|Cultura Visual
+VJ2503|1|1|Formació bàsica|Fonaments del Dibuix Artístic Digital
+VJ2504|1|1|Obligatòria|Negoci Digital
+VJ2505|1|1|Obligatòria|Matemàtica Discreta i Càlcul
+VJ2506|1|2|Formació bàsica|Programació II
+VJ2507|1|2|Formació bàsica|Art 2D
+VJ2508|1|2|Formació bàsica|Disseny Conceptual de Videojocs I
+VJ2509|1|2|Obligatòria|Projecte I
+VJ2510|1|2|Obligatòria|Àlgebra
+VJ2511|2|1|Formació bàsica|Informàtica Gràfica
+VJ2512|2|1|Formació bàsica|Xarxes de Computadors
+VJ2513|2|1|Formació bàsica|Fonament dels Computadors
+VJ2514|2|1|Obligatòria|Combinatòria i Probabilitat
+VJ2515|2|1|Obligatòria|Modelatge d'Objectes i Escenaris
+VJ2516|2|2|Formació bàsica|Estructures de Dades
+VJ2517|2|2|Obligatòria|Modelatge de Personatges
+VJ2518|2|2|Obligatòria|Projecte II
+VJ2519|2|2|Obligatòria|Disseny Conceptual de Videojocs II
+VJ2520|2|2|Obligatòria|Animació

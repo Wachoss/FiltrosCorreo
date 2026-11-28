@@ -1,0 +1,19 @@
+SIQ005|1|1|Obligatòria|Modelització de Sistemes Discrets
+SIQ006|1|1|Obligatòria|Modelització de Sistemes Continus
+SIQ007|1|1|Obligatòria|Anàlisi Estadística de Sistemes
+SIQ008|1|2|Obligatòria|Simulació de Sistemes
+SIQ012|1|2|Obligatòria|Teoria del Senyal: Anàlisi de Fourier i Ondetes
+SIQ014|1|1|Obligatòria|Geometria Computacional
+SIQ015|1|2|Obligatòria|Àlgebra Computacional
+SIQ016|1|1|Obligatòria|Mètodes Matemàtics en Equacions en Derivades Parcials
+SIQ018|1|2|Obligatòria|Criptologia. Aplicacions a la Seguretat Informàtica i Comercial
+SIQ022|1|1|Obligatòria|Mineria de Dades
+SIQ025|1|1|Obligatòria|Programari de Modelització de Sistemes Industrials
+SIQ026|1|2|Pràctiques|Pràctiques Externes (Optativa)
+SIQ027|1|2|Projecte final|Treball de Final de Màster
+SIQ028|1|2|Obligatòria|Cicle de Conferències
+SIQ029|1|1|Obligatòria|Mètodes Avançats de Programació Científica
+SIQ030|1|2|Optativa|Teoria Algebraica de la Informació
+SIQ031|1|2|Optativa|Teoria de la Mesura i la Probabilitat
+SIQ032|1|1|Obligatòria|Anàlisi Matemàtica Avançada
+SIQ033|1|1|Obligatòria|Mètodes Avançats de la Investigació Operativa

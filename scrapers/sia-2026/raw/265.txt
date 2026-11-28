@@ -1,0 +1,10 @@
+GA2601|1|1|Formació bàsica|Introducció a la Comptabilitat
+GA2602|1|1|Formació bàsica|Introducció a la Sociologia
+GA2603|1|1|Formació bàsica|Introducció al Dret
+GA2604|1|1|Obligatòria|Organització d'Empreses
+GA2605|1|1|Formació bàsica|Principis d'Economia
+GA2606|1|2|Obligatòria|Introducció a l'Estadística
+GA2607|1|2|Obligatòria|Economia Pública
+GA2608|1|2|Formació bàsica|Tecnologies de la Informació i la Comunicació en la Gestió Pública
+GA2609|1|2|Formació bàsica|Dret Constitucional I
+GA2610|1|2|Formació bàsica|Dret Administratiu I

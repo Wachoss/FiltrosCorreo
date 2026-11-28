@@ -1,0 +1,14 @@
+SCF001|1|1|Obligatòria|One Health: Reptes en Salut, Sostenibilitat i Societat
+SCF002|1|1|Obligatòria|Disseny i Models Experimentals en Biociències
+SCF003|1|1|Obligatòria|Eines Òmiques i Bioinformàtica
+SCF004|1|1|Obligatòria|Tecnologies i Aproximacions Experimentals Avançades
+SCF005|1|1|Obligatòria|Transferència, Difusió i Protecció de Resultats
+SCF006|1|1|Obligatòria|Investigació Translacional
+SCF007|1|2|Optativa|Biotecnologia Vegetal i Animal
+SCF008|1|2|Optativa|Mecanismes Moleculars de la Resposta a l'Estrès
+SCF009|1|2|Optativa|Genètica Molecular
+SCF010|1|2|Optativa|Bases Moleculars i Noves Perspectives en Càncer
+SCF011|1|2|Optativa|Neurobiologia
+SCF012|1|2|Optativa|Medicina Regenerativa
+SCF013|1|2|Optativa|Mecanismes de la Infecció, Inflamació i Immunitat
+SCF014|1|2|Projecte final|Treball de Final de Màster

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filtros de correo UJI</title>
+  <meta name="description" content="Genera un archivo de filtros de Gmail con una etiqueta por asignatura. Proyecto no oficial de estudiantes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera__marca">filtros<span>/</span>correo</div>
+    <p class="cabecera__aviso">Proyecto no oficial de estudiantes. No está vinculado a ninguna universidad.</p>
+  </header>
+
+  <main class="pagina">
+    <section class="intro">
+      <h1>Cada asignatura en <mark>su etiqueta</mark> de Gmail.</h1>
+      <p>
+        Elige tu estudio y tu curso, marca las asignaturas que haces y descarga un archivo de filtros.
+        Al importarlo en Gmail, los correos que lleven el código de la asignatura en el asunto
+        (por ejemplo <code>EI2603</code>) irán solos a su etiqueta.
+      </p>
+    </section>
+
+    <div class="rejilla">
+      <form class="formulario" id="formulario" autocomplete="off">
+        <fieldset class="paso">
+          <legend><span class="paso__num">01</span> Tipo de estudio</legend>
+          <div class="pastillas" id="opciones-categoria" role="radiogroup"></div>
+        </fieldset>
+
+        <fieldset class="paso">
+          <legend><span class="paso__num">02</span> Estudio</legend>
+          <select id="sel-estudio" class="campo"></select>
+          <p class="paso__nota" id="nota-plan"></p>
+        </fieldset>
+
+        <fieldset class="paso">
+          <legend><span class="paso__num">03</span> Curso</legend>
+          <div class="pastillas" id="opciones-curso" role="radiogroup"></div>
+        </fieldset>
+
+        <fieldset class="paso">
+          <legend><span class="paso__num">04</span> Idioma de las etiquetas</legend>
+          <div class="pastillas" id="opciones-idioma" role="radiogroup"></div>
+        </fieldset>
+
+        <fieldset class="paso">
+          <legend>
+            <span class="paso__num">05</span> Asignaturas
+            <span class="contador" id="contador"></span>
+          </legend>
+          <div class="itinerario" id="paso-itinerario" hidden>
+            <label class="itinerario__etiqueta" for="sel-itinerario">¿Sigues un itinerario o mención?</label>
+            <select id="sel-itinerario" class="campo"></select>
+            <p class="paso__nota">Si eliges uno, solo se marcan las optativas que le corresponden.</p>
+          </div>
+          <div class="acciones-lista">
+            <button type="button" class="enlace" id="btn-todas">Marcar todas</button>
+            <button type="button" class="enlace" id="btn-ninguna">Desmarcar todas</button>
+          </div>
+          <div id="lista-asignaturas"></div>
+        </fieldset>
+      </form>
+
+      <aside class="resultado">
+        <h2 class="resultado__titulo">Así quedará en Gmail</h2>
+        <ul class="arbol" id="arbol"></ul>
+        <button type="button" class="boton" id="btn-descargar">Descargar filtros</button>
+        <p class="resultado__archivo" id="nombre-archivo"></p>
+      </aside>
+    </div>
+
+    <section class="guia" id="guia">
+      <h2>Cómo importarlo</h2>
+      <ol class="guia__pasos">
+        <li>
+          <strong>Abre los ajustes.</strong>
+          En Gmail desde el ordenador, pulsa la rueda dentada y luego <em>Ver todos los ajustes</em>.
+        </li>
+        <li>
+          <strong>Ve a filtros.</strong>
+          Entra en la pestaña <em>Filtros y direcciones bloqueadas</em>. Si ya tenías filtros de estas asignaturas, bórralos para no duplicarlos.
+        </li>
+        <li>
+          <strong>Importa el archivo.</strong>
+          Abajo del todo, <em>Importar filtros</em>, elige el <code>.xml</code> descargado y pulsa <em>Abrir archivo</em>.
+        </li>
+        <li>
+          <strong>Crea los filtros.</strong>
+          Si quieres ordenar también los correos que ya tienes, marca <em>Aplicar los filtros nuevos a los correos existentes</em>. Después, <em>Crear filtros</em>.
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p id="pie-datos"></p>
+    <p>Los nombres en castellano e inglés son traducciones propias. Si ves un error, compruébalo en la web oficial de tu universidad.</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

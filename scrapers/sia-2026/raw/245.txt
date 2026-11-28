@@ -1,0 +1,43 @@
+SIA - Grau en Bioquímica i Biologia Molecular
+BI2201|1|1|Formació bàsica|Biologia
+BI2202|1|1|Formació bàsica|Física
+BI2203|1|1|Formació bàsica|Història del Pensament Científic (Història)
+BI2204|1|1|Formació bàsica|Matemàtiques
+BI2205|1|1|Formació bàsica|Química
+BI2206|1|2|Formació bàsica|Fonaments de Bioquímica (Bioquímica)
+BI2207|1|2|Formació bàsica|Evolució i Biodiversitat Biològica (Biologia)
+BI2208|1|2|Formació bàsica|Informàtica i Gestió de la Informació (Informàtica)
+BI2209|1|2|Obligatòria|Citologia i Histologia
+BI2210|1|2|Formació bàsica|Química Orgànica (Química)
+BI2211|2|1|Formació bàsica|Estadística
+BI2212|2|1|Formació bàsica|Biofísica i Membranes Biològiques (Física)
+BI2213|2|1|Formació bàsica|Microbiologia (Biologia)
+BI2214|2|1|Obligatòria|Termodinàmica i Cinètica
+BI2215|2|2|Obligatòria|Fisiologia Vegetal
+BI2216|2|1|Obligatòria|Biosíntesi de Macromolècules
+BI2217|2|2|Obligatòria|Fonaments de Genètica
+BI2218|2|2|Obligatòria|Mètodes en Biologia Molecular
+BI2219|2|2|Obligatòria|Tècniques Instrumentals d'Anàlisi
+BI2220|2|2|Obligatòria|Fisiologia Animal i Humana
+BI2221|3|1|Obligatòria|Química Bioinorgànica
+BI2222|3|1|Obligatòria|Enzimologia
+BI2223|3|1|Obligatòria|Immunologia i Mecanismes de Defensa
+BI2224|3|1|Obligatòria|Metabolisme i Regulació
+BI2225|3|1|Obligatòria|Senyalització Cel·lular
+BI2226|3|2|Obligatòria|Ampliació de Genètica
+BI2227|3|2|Obligatòria|Ciència de Dades i Tècniques Òmiques
+BI2228|3|2|Obligatòria|Bases Moleculars del Desenvolupament
+BI2229|3|2|Obligatòria|Enginyeria Genètica i Processos Biotecnològics
+BI2230|3|2|Obligatòria|Fonaments de Bioreactors
+BI2231|4|1|Obligatòria|Genètica Humana i Bioquímica Clínica
+BI2232|4|1|Obligatòria|Biotecnologia Microbiana
+BI2233|4|1|Optativa|Garantia de Qualitat i Gestió del Laboratori Químic
+BI2234|4|1|Obligatòria|Biologia de Sistemes
+BI2235|4|1|Obligatòria|Biomaterials
+BI2236|4|1|Optativa|Bioquímica Ambiental
+BI2237|4|2|Optativa|Bioprocessos Industrials
+BI2238|4|2|Optativa|Bioquímica Vegetal
+BI2239|4|2|Optativa|Bioquímica Agroalimentària
+BI2240|4|2|Optativa|Modelització en Bioquímica
+BI2242|4|2|Pràctiques|Pràctiques Externes
+BI2243|4|2|Projecte final|Treball de Final de Grau

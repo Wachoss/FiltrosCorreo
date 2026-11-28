@@ -1,0 +1,41 @@
+MI1802|1|2|Obligatòria|Llengua Espanyola
+MI1804|1|2|Formació bàsica|Psicologia del Desenvolupament (0-6 anys) (Psicologia)
+MI1805|1|1|Formació bàsica|Educació per a la Salut
+MI1807|1|1|Formació bàsica|Teoria de l'Educació (Educació)
+MI1809|1|2|Formació bàsica|Història de l'Educació (Història)
+MI1810|1|2|Formació bàsica|El Desenvolupament Motriu. Salut i Creixement
+MI1816|1|1|Obligatòria|Llengua Anglesa
+MI1843|1|1|Obligatòria|Estratègies d'Aprenentatge de la Llengua Catalana I
+MI1846|1|2|Formació bàsica|Didàctica General
+MI1861|1|1|Formació bàsica|Organització Educativa
+MI1808|2|1|Formació bàsica|Sociologia de l'Educació (Sociologia)
+MI1815|2|2|Obligatòria|El Medi Natural en l'Educació Infantil
+MI1818|2|1|Obligatòria|El Medi Social i Cultural en Educació Infantil
+MI1819|2|1|Obligatòria|Fonaments de l'Expressió Corporal; Jocs Motrius en Educació Infantil
+MI1823|2|2|Obligatòria|Didàctica de la Llengua Anglesa
+MI1847|2|Anual|Pràctiques|Pràcticum I
+MI1848|2|1|Obligatòria|Didàctica de la Llengua Espanyola
+MI1849|2|2|Formació bàsica|Psicologia de l'Educació (0-6 anys) (Psicologia)
+MI1850|2|2|Formació bàsica|Educació i Comunicació
+MI1817|3|Anual|Obligatòria|Desenvolupament del Pensament Matemàtic i la seua Didàctica
+MI1820|3|1|Formació bàsica|Dificultats d'Aprenentatge en l'Educació Infantil
+MI1822|3|Anual|Obligatòria|Fonaments i Didàctica de l'Expressió Musical en Educació Infantil
+MI1824|3|Anual|Obligatòria|Didàctica de la Percepció i de l'Expressió Plàstica
+MI1829|3|2|Optativa|El Laboratori Escolar en Ciències
+MI1830|3|2|Optativa|Formes de Vida i Paisatges Històrics
+MI1844|3|2|Optativa|Estratègies d'Aprenentatge de la Llengua Catalana II
+MI1851|3|Anual|Formació bàsica|Educació per a la Diversitat (Educació)
+MI1852|3|Anual|Pràctiques|Pràcticum II
+MI1853|3|2|Optativa|Taller de Ceràmica Artística per a Educació Infantil
+MI1854|3|2|Optativa|Religió, Cultura i Valors
+MI1826|4|2|Formació bàsica|Trastorns del Desenvolupament (0-6 anys)
+MI1832|4|1|Formació bàsica|Desenvolupament Professional del Docent
+MI1833|4|Anual|Formació bàsica|Avaluació i Innovació Educativa
+MI1834|4|1|Obligatòria|Didàctica de la Llengua i la Literatura Catalana
+MI1840|4|Anual|Projecte final|Treball de Final de Grau
+MI1855|4|Anual|Formació bàsica|Tecnologies de la Informació i la Comunicació en Educació (Educació)
+MI1856|4|Anual|Pràctiques|Pràcticum III
+MI1857|4|2|Optativa|Tècniques i Recursos de Comunicació i Llenguatge Corporal en Educació Infantil
+MI1858|4|2|Optativa|Música i Projectes en Educació Infantil
+MI1859|4|2|Optativa|Laboratori per a Pensar Matemàtiques
+MI1860|4|2|Optativa|Projectes en Arts Integrades

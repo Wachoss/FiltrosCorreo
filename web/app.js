@@ -1,0 +1,344 @@
+// app.js
+// Interfaz: lee lo que elige el usuario, pinta la página y lanza la descarga.
+// La lógica de verdad está en datos.js (cargar/consultar) y generarXML.js (el XML).
+
+import { cargarUniversidades, cargarUniversidad, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto } from "./datos.js";
+import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
+
+const IDIOMAS = [
+  { id: "es", texto: "Castellano" },
+  { id: "va", texto: "Valencià" },
+  { id: "en", texto: "English" },
+];
+
+const CATEGORIAS = [
+  { id: "grado", texto: "Grado" },
+  { id: "doble-grado", texto: "Doble grado" },
+  { id: "master", texto: "Máster" },
+];
+
+const NOMBRE_SEMESTRE = { 1: "Primer semestre", 2: "Segundo semestre" };
+
+// Atajo para buscar elementos por id.
+const $ = (id) => document.getElementById(id);
+
+// Todo lo que el usuario ha elegido vive en este objeto. Cada vez que cambia
+// algo, se actualiza aquí y se vuelve a pintar. (En React esto será un useState.)
+const estado = {
+  datos: null,          // JSON de la universidad
+  categoria: "grado",   // grado, doble-grado o master
+  estudio: null,        // estudio elegido
+  curso: null,          // número de curso elegido
+  itinerario: null,     // itinerario o mención elegido (null = ninguno)
+  idioma: "es",         // idioma de las etiquetas
+  marcadas: new Set(),  // códigos de las asignaturas marcadas
+};
+
+// ── Arranque ────────────────────────────────────────────────────────────────
+
+async function iniciar() {
+  try {
+    const [uji] = await cargarUniversidades(); // de momento solo hay una
+    estado.datos = await cargarUniversidad(uji);
+  } catch (error) {
+    $("lista-asignaturas").innerHTML =
+      `<p class="error">No se han podido cargar los datos. ${error.message}</p>`;
+    return;
+  }
+
+  pintarCategorias();
+  pintarIdiomas();
+  elegirCategoria(estado.categoria);
+  conectarEventos();
+
+  const { cursoAcademico, actualizado } = estado.datos;
+  $("pie-datos").textContent =
+    `Datos del curso ${cursoAcademico}, sacados de la web pública de la universidad el ${formatearFecha(actualizado)}.`;
+}
+
+// ── Cambios de estado ───────────────────────────────────────────────────────
+
+function elegirCategoria(categoria) {
+  estado.categoria = categoria;
+  marcarPastilla("opciones-categoria", categoria);
+  pintarEstudios();
+  elegirEstudio(estudiosDeCategoria()[0]);
+}
+
+/** Estudios del tipo elegido, ordenados por centro y luego por nombre. */
+function estudiosDeCategoria() {
+  return estado.datos.estudios
+    .filter((e) => e.tipo === estado.categoria)
+    .sort((a, b) =>
+      (a.centro ?? "").localeCompare(b.centro ?? "") ||
+      nombreEnIdioma(a.nombre, "es").localeCompare(nombreEnIdioma(b.nombre, "es"), "ca"));
+}
+
+function elegirEstudio(estudio) {
+  estado.estudio = estudio;
+  estado.itinerario = null;
+  $("nota-plan").textContent = estado.datos.centros?.[estudio.centro] ?? "";
+  pintarCursos();
+  elegirCurso(cursosDe(estudio)[0]);
+}
+
+function elegirCurso(curso) {
+  estado.curso = curso;
+  marcarPastilla("opciones-curso", String(curso));
+  pintarItinerarios();
+  // Si el itinerario elegido sigue teniendo optativas en este curso, se mantiene.
+  const disponibles = itinerariosDe(estado.estudio, curso);
+  elegirItinerario(disponibles.includes(estado.itinerario) ? estado.itinerario : null);
+}
+
+/** Marca por defecto las asignaturas del curso según el itinerario (o todas si es null). */
+function elegirItinerario(itinerario) {
+  estado.itinerario = itinerario;
+  estado.marcadas = new Set(codigosPorDefecto(estado.estudio, estado.curso, itinerario));
+  const selector = $("sel-itinerario");
+  if (selector) selector.value = itinerario ? String(estado.estudio.itinerarios.indexOf(itinerario)) : "";
+  pintarAsignaturas();
+  pintarResultado();
+}
+
+function elegirIdioma(idioma) {
+  estado.idioma = idioma;
+  marcarPastilla("opciones-idioma", idioma);
+  pintarItinerarios();
+  pintarAsignaturas();
+  pintarResultado();
+}
+
+/** Asignaturas del curso actual que están marcadas, en orden. */
+function seleccionadas() {
+  return asignaturasDe(estado.estudio, estado.curso).filter((a) => estado.marcadas.has(a.codigo));
+}
+
+// ── Pintar ──────────────────────────────────────────────────────────────────
+
+function pintarCategorias() {
+  // Solo se ofrecen las categorías que tienen algún estudio en los datos.
+  const hay = new Set(estado.datos.estudios.map((e) => e.tipo));
+  $("opciones-categoria").innerHTML = CATEGORIAS.filter((c) => hay.has(c.id))
+    .map((c) => pastilla(c.id, c.texto))
+    .join("");
+}
+
+/** Desplegable de estudios de la categoría, agrupados por centro (<optgroup>). */
+function pintarEstudios() {
+  const centros = estado.datos.centros ?? {};
+  const porCentro = new Map();
+  for (const e of estudiosDeCategoria()) {
+    if (!porCentro.has(e.centro)) porCentro.set(e.centro, []);
+    porCentro.get(e.centro).push(e);
+  }
+  $("sel-estudio").innerHTML = [...porCentro]
+    .map(([centro, estudios]) => {
+      const opciones = estudios
+        .map((e) => {
+          const texto = nombreEnIdioma(e.nombre, "es") + (e.plan ? " — " + e.plan : "");
+          return `<option value="${e.id}">${escaparHTML(texto)}</option>`;
+        })
+        .join("");
+      return `<optgroup label="${escaparHTML(centros[centro] ?? centro ?? "")}">${opciones}</optgroup>`;
+    })
+    .join("");
+}
+
+function pintarCursos() {
+  $("opciones-curso").innerHTML = cursosDe(estado.estudio)
+    .map((c) => pastilla(String(c), `${c}º`))
+    .join("");
+}
+
+/**
+ * Desplegable de itinerarios del curso. El paso entero se oculta si no hay ninguno.
+ * El value de cada opción es su posición en estudio.itinerarios ("" = ninguno).
+ */
+function pintarItinerarios() {
+  const paso = $("paso-itinerario");
+  const selector = $("sel-itinerario");
+  if (!paso || !selector) return; // la plantilla no tiene este paso
+
+  const disponibles = itinerariosDe(estado.estudio, estado.curso);
+  paso.hidden = disponibles.length === 0;
+  const opciones = disponibles.map((it) => {
+    const indice = estado.estudio.itinerarios.indexOf(it);
+    const tipo = it.tipo === "mencion" ? "Mención" : "Itinerario";
+    const texto = `${tipo}: ${nombreEnIdioma(it.nombre, estado.idioma)}`;
+    return `<option value="${indice}">${escaparHTML(texto)}</option>`;
+  });
+  selector.innerHTML =
+    `<option value="">Ninguno (marcar todas las optativas)</option>` + opciones.join("");
+  selector.value = estado.itinerario ? String(estado.estudio.itinerarios.indexOf(estado.itinerario)) : "";
+}
+
+function pintarIdiomas() {
+  $("opciones-idioma").innerHTML = IDIOMAS.map((i) => pastilla(i.id, i.texto)).join("");
+  marcarPastilla("opciones-idioma", estado.idioma);
+}
+
+function pintarAsignaturas() {
+  const asignaturas = asignaturasDe(estado.estudio, estado.curso);
+  const semestres = [...new Set(asignaturas.map((a) => a.semestre))];
+
+  $("lista-asignaturas").innerHTML = semestres
+    .map((s) => {
+      const filas = asignaturas
+        .filter((a) => a.semestre === s)
+        .map(
+          (a) => `
+          <label class="asig">
+            <input type="checkbox" value="${a.codigo}" ${estado.marcadas.has(a.codigo) ? "checked" : ""}>
+            <span class="asig__codigo">${a.codigo}</span>
+            <span class="asig__nombre">${escaparHTML(nombreEnIdioma(a.nombre, estado.idioma))}</span>
+          </label>`
+        )
+        .join("");
+      return `<div class="semestre">
+          <h3 class="semestre__titulo">${NOMBRE_SEMESTRE[s] ?? "Anuales"}</h3>
+          ${filas}
+        </div>`;
+    })
+    .join("");
+}
+
+/** Pinta el árbol de etiquetas, el contador y el estado del botón. */
+function pintarResultado() {
+  const elegidas = seleccionadas();
+  const total = asignaturasDe(estado.estudio, estado.curso).length;
+
+  $("contador").textContent = `${elegidas.length} de ${total}`;
+  $("btn-descargar").disabled = elegidas.length === 0;
+  $("nombre-archivo").textContent = elegidas.length
+    ? `${nombreArchivo()} · ${elegidas.length} filtros`
+    : "Marca al menos una asignatura.";
+
+  // El árbol se construye con las mismas etiquetas que irán en el XML,
+  // así la vista previa nunca puede ir por un lado y el archivo por otro.
+  const rutas = elegidas.map((a) => textoEtiqueta(a, estado.idioma).split("/"));
+  $("arbol").innerHTML = htmlArbol(construirArbol(rutas));
+}
+
+// ── Árbol de etiquetas ──────────────────────────────────────────────────────
+
+/** [["1º año","1º Semestre","Cálculo - 2611"], ...] → { "1º año": { "1º Semestre": { "Cálculo - 2611": {} } } } */
+function construirArbol(rutas) {
+  const raiz = {};
+  for (const ruta of rutas) {
+    let nodo = raiz;
+    for (const parte of ruta) nodo = nodo[parte] ??= {};
+  }
+  return raiz;
+}
+
+function htmlArbol(nodo) {
+  return Object.entries(nodo)
+    .map(([nombre, hijos]) => {
+      const tieneHijos = Object.keys(hijos).length > 0;
+      return `<li class="${tieneHijos ? "arbol__carpeta" : "arbol__hoja"}">
+          <span>${escaparHTML(nombre)}</span>
+          ${tieneHijos ? `<ul>${htmlArbol(hijos)}</ul>` : ""}
+        </li>`;
+    })
+    .join("");
+}
+
+// ── Descarga ────────────────────────────────────────────────────────────────
+
+function descargar() {
+  const xml = generarXML(seleccionadas(), { idioma: estado.idioma });
+
+  // Se crea un "archivo" en memoria (Blob), un enlace temporal que apunta a él
+  // y se le hace clic desde código. No hace falta ningún servidor.
+  const blob = new Blob([xml], { type: "application/xml" });
+  const url = URL.createObjectURL(blob);
+  const enlace = document.createElement("a");
+  enlace.href = url;
+  enlace.download = nombreArchivo();
+  enlace.click();
+  URL.revokeObjectURL(url);
+}
+
+function nombreArchivo() {
+  const nombre = nombreEnIdioma(estado.estudio.nombre, "es").replace(/^(Doble )?Gra(u|do) en |^Màster Universitari en /, "");
+  return `filtros-${slug(nombre)}-${estado.curso}.xml`;
+}
+
+// ── Eventos ─────────────────────────────────────────────────────────────────
+
+function conectarEventos() {
+  $("opciones-categoria").addEventListener("click", (e) => {
+    const boton = e.target.closest("button");
+    if (boton) elegirCategoria(boton.dataset.valor);
+  });
+
+  $("sel-estudio").addEventListener("change", (e) => {
+    elegirEstudio(estado.datos.estudios.find((est) => est.id === e.target.value));
+  });
+
+  $("opciones-curso").addEventListener("click", (e) => {
+    const boton = e.target.closest("button");
+    if (boton) elegirCurso(Number(boton.dataset.valor));
+  });
+
+  $("sel-itinerario")?.addEventListener("change", (e) => {
+    const valor = e.target.value;
+    elegirItinerario(valor === "" ? null : estado.estudio.itinerarios[Number(valor)]);
+  });
+
+  $("opciones-idioma").addEventListener("click", (e) => {
+    const boton = e.target.closest("button");
+    if (boton) elegirIdioma(boton.dataset.valor);
+  });
+
+  // Un solo listener para todas las casillas (delegación de eventos).
+  $("lista-asignaturas").addEventListener("change", (e) => {
+    const casilla = e.target;
+    if (casilla.checked) estado.marcadas.add(casilla.value);
+    else estado.marcadas.delete(casilla.value);
+    pintarResultado();
+  });
+
+  $("btn-todas").addEventListener("click", () => marcarTodas(true));
+  $("btn-ninguna").addEventListener("click", () => marcarTodas(false));
+  $("btn-descargar").addEventListener("click", descargar);
+}
+
+function marcarTodas(marcar) {
+  const codigos = asignaturasDe(estado.estudio, estado.curso).map((a) => a.codigo);
+  estado.marcadas = new Set(marcar ? codigos : []);
+  pintarAsignaturas();
+  pintarResultado();
+}
+
+// ── Utilidades de interfaz ──────────────────────────────────────────────────
+
+function pastilla(valor, texto) {
+  return `<button type="button" class="pastilla" role="radio" aria-checked="false" data-valor="${valor}">${texto}</button>`;
+}
+
+function marcarPastilla(contenedor, valor) {
+  for (const b of $(contenedor).querySelectorAll(".pastilla")) {
+    b.setAttribute("aria-checked", String(b.dataset.valor === valor));
+  }
+}
+
+function escaparHTML(texto) {
+  return String(texto).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+/** "Ingeniería Informática" → "ingenieria-informatica" */
+function slug(texto) {
+  return texto
+    .normalize("NFD").replace(/[̀-ͯ]/g, "") // quita tildes
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+}
+
+function formatearFecha(iso) {
+  return new Date(iso).toLocaleDateString("es-ES", { day: "numeric", month: "long", year: "numeric" });
+}
+
+iniciar();

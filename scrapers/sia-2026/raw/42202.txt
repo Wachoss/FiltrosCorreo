@@ -1,0 +1,18 @@
+SBT001|1|2|Obligatòria|Anàlisi Avançada de Dades
+SBT002|1|Anual|Obligatòria|Tècniques Experimentals Avançades en Neurociència
+SBT003|1|1|Optativa|Música, Cervell i Emoció: Neurobiologia i Aplicacions Clíniques
+SBT006|1|1|Optativa|Avanços en Neurociència Cognitiva
+SBT007|1|1|Optativa|Neurobiologia de la Motivació Normal i Patològica
+SBT008|1|1|Optativa|Neurociència de la Regulació Emocional
+SBT009|1|1|Optativa|Bases Moleculars i Genètiques de les Malalties Neurodegeneratives i Neuromusculars
+SBT014|1|2|Optativa|Psicopatia: Concepte i Bases Neurobiològiques
+SBT017|1|2|Optativa|Neurobiologia de l'Aprenentatge, la Memòria i els seus Trastorns
+SBT019|1|2|Optativa|Factors Biopsicosocials de les Conductes Addictives
+SBT020|1|2|Optativa|Neurobiologia Experimental del Comportament Maternal
+SBT021|1|2|Optativa|Neurobiotecnologia de la Memòria i l'Emoció
+SBT022|1|2|Optativa|Neurociència del Llenguatge
+SBT023|1|1|Optativa|Neurofarmacologia de l'Alcohol
+SBT024|1|Anual|Projecte final|Treball de Final de Màster
+SBT025|1|1|Obligatòria|Genètica i Epigenètica
+SBT026|1|1|Obligatòria|Metodologia de la Investigació Clínica i Epidemiològica
+SBT027|1|Anual|Obligatòria|Comunicació Científica en les Ciències del Cervell i la Conducta

@@ -1,0 +1,47 @@
+EM1001|1|2|Formació bàsica|Àlgebra (Matemàtiques)
+EM1002|1|1|Formació bàsica|Càlcul I (Matemàtiques)
+EM1003|1|1|Formació bàsica|Informàtica
+EM1004|1|1|Formació bàsica|Física I
+EM1005|1|1|Formació bàsica|Anglès Cientificotècnic (Idioma Modern)
+EM1006|1|1|Formació bàsica|Química
+EM1007|1|2|Formació bàsica|Càlcul II (Matemàtiques)
+EM1008|1|2|Formació bàsica|Física II
+EM1009|1|2|Formació bàsica|Expressió Gràfica
+EM1010|1|2|Formació bàsica|Història de la Ciència i la Tecnologia (Història)
+EM1011|2|1|Formació bàsica|Estadística i Optimització
+EM1012|2|1|Obligatòria|Mecànica de Màquines i Estructures
+EM1013|2|1|Obligatòria|Electrotècnia
+EM1014|2|1|Obligatòria|Enginyeria Tèrmica
+EM1015|2|1|Obligatòria|Ciència i Tecnologia de Materials
+EM1016|2|2|Obligatòria|Mecànica de Fluids
+EM1017|2|2|Formació bàsica|Empresa
+EM1018|2|2|Obligatòria|Electrònica
+EM1019|2|2|Obligatòria|Elasticitat i Resistència de Materials
+EM1020|2|2|Obligatòria|Teoria de Màquines i Mecanismes
+EM1021|3|Anual|Obligatòria|Disseny de Màquines
+EM1022|3|Anual|Obligatòria|Màquines i Instal·lacions Tèrmiques
+EM1023|3|1|Obligatòria|Sistemes Automàtics
+EM1024|3|1|Obligatòria|Sistemes de Producció Industrial
+EM1025|3|1|Obligatòria|Enginyeria Gràfica
+EM1026|3|1|Obligatòria|Teoria d'Estructures
+EM1027|3|2|Obligatòria|Estructures i Construccions Industrials
+EM1028|3|2|Obligatòria|Màquines i Instal·lacions de Fluids
+EM1029|3|2|Obligatòria|Tecnologies de Fabricació
+EM1030|4|1|Obligatòria|Enginyeria de Materials
+EM1031|4|1|Obligatòria|Projectes d'Enginyeria
+EM1032|4|1|Obligatòria|Màquines i Instal·lacions Elèctriques
+EM1033|4|2|Obligatòria|Tecnologies del Medi Ambient i Seguretat Industrial
+EM1034|4|2|Pràctiques|Pràctiques Externes
+EM1035|4|1|Optativa|Projecte de Màquines
+EM1036|4|1|Optativa|Dinàmica de Màquines i Vibracions
+EM1037|4|2|Optativa|Manteniment de Màquines
+EM1038|4|1|Optativa|Disseny per a Fabricació i Muntatge
+EM1039|4|1|Optativa|Planificació de Processos de Fabricació
+EM1040|4|2|Optativa|Manteniment i Operació de Sistemes de Fabricació
+EM1041|4|1|Optativa|Càlcul d'Estructures Avançat
+EM1042|4|1|Optativa|Càlcul d'Estructures de Formigó Armat. Fonamentacions
+EM1043|4|2|Optativa|Manteniment d'Estructures i Construccions
+EM1044|4|1|Optativa|Instal·lacions de Climatització i Refrigeració
+EM1045|4|1|Optativa|Instal·lacions de Transport de Fluids
+EM1046|4|2|Optativa|Revisió i Certificació d'Instal·lacions
+EM1047|4|2|Projecte final|Treball de Final de Grau

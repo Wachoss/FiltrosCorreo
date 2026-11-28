@@ -1,0 +1,62 @@
+EI1001|1|1|Formació bàsica|Matemàtiques I
+EI1002|1|1|Formació bàsica|Informàtica Bàsica
+EI1003|1|1|Formació bàsica|Programació I
+EI1004|1|1|Formació bàsica|Estructura de Computadors
+EI1005|1|1|Formació bàsica|Anglès
+EI1006|1|2|Formació bàsica|Matemàtiques II
+EI1007|1|2|Formació bàsica|Física
+EI1008|1|2|Formació bàsica|Programació II
+EI1009|1|2|Formació bàsica|Organització i Gestió d'Empreses
+EI1010|1|2|Obligatòria|Arquitectura de Computadors
+EI1011|2|1|Formació bàsica|Ampliació de Matemàtiques
+EI1012|2|1|Formació bàsica|Estadística i Optimització
+EI1013|2|1|Obligatòria|Estructures de Dades
+EI1014|2|1|Obligatòria|Sistemes Operatius
+EI1015|2|1|Obligatòria|Introducció a Xarxes
+EI1016|2|2|Formació bàsica|Electrònica
+EI1017|2|2|Obligatòria|Programació Avançada
+EI1018|2|2|Obligatòria|Administració de Sistemes Operatius
+EI1019|2|2|Obligatòria|Administració i Configuració de Xarxes
+EI1020|2|2|Obligatòria|Bases de Dades
+EI1021|3|1|Obligatòria|Sistemes Distribuïts
+EI1022|3|1|Obligatòria|Algorítmia
+EI1023|3|1|Obligatòria|Fonaments d'Enginyeria del Programari
+EI1024|3|1|Obligatòria|Programació Concurrent i Paral·lela
+EI1025|3|1|Optativa|Gràfics i Multimèdia
+EI1026|3|2|Obligatòria|Dret de les Tecnologies de la Informació i les Comunicacions
+EI1027|3|2|Obligatòria|Disseny i Implementació de Sistemes d'Informació
+EI1028|3|2|Obligatòria|Sistemes Intel·ligents
+EI1029|3|2|Optativa|Sistemes d'Informació en les Organitzacions
+EI1030|3|2|Optativa|Anàlisi de Sistemes d'Informació
+EI1031|3|2|Optativa|Verificació i Validació
+EI1032|3|2|Optativa|Anàlisi de Programari
+EI1033|3|2|Optativa|Gestió de la Informació en les Organitzacions
+EI1034|3|2|Optativa|Seguretat Informàtica
+EI1055|3|2|Optativa|Disseny i Gestió de Xarxes
+EI1056|3|2|Optativa|Seguretat Informàtica per a Enginyeria de Computadors
+EI1035|4|1|Obligatòria|Iniciativa Empresarial
+EI1036|4|1|Optativa|Tecnologies Web per als Sistemes d'Informació
+EI1037|4|1|Optativa|Gestió de Projectes de Sistemes d'Informació
+EI1038|4|1|Optativa|Disseny de Sistemes de Bases de Dades
+EI1039|4|1|Optativa|Disseny de Programari
+EI1040|4|1|Optativa|Gestió de Projectes d'Enginyeria del Programari
+EI1041|4|1|Optativa|Disseny i Implementació de Bases de Dades
+EI1042|4|1|Optativa|Tecnologies i Aplicacions web
+EI1043|4|1|Optativa|Arquitectura de Sistemes Informàtics
+EI1044|4|1|Optativa|Administració de Sistemes Informàtics
+EI1045|4|2|Optativa|Sistemes de Suport a la Decisió
+EI1046|4|1|Optativa|Sistemes d'Informació Integrats
+EI1047|4|2|Optativa|Tecnologies per a la Integració d'Informació
+EI1048|4|1|Optativa|Paradigmes de Programari
+EI1049|4|2|Optativa|Taller d'Enginyeria del Programari
+EI1050|4|2|Optativa|Mètodes Àgils
+EI1051|4|2|Optativa|Administració de Serveis de Xarxa
+EI1052|4|1|Optativa|Sistemes de Gestió de Bases de Dades
+EI1053|4|2|Optativa|Tecnologies Emergents
+EI1054|4|2|Projecte final|Pràctiques Externes i Projecte de Final de Grau
+EI1057|4|1|Optativa|Xarxes i Dispositius Mòbils
+EI1058|4|1|Optativa|Programari de Sistemes i de Comunicacions
+EI1059|4|1|Optativa|Arquitectura de Sistemes Informatitzats
+EI1060|4|1|Optativa|Disseny de Sistemes Digitals
+EI1061|4|2|Optativa|Arquitectures Avançades
+EI1062|4|2|Optativa|Disseny de Sistemes Encastats i de Temps Real

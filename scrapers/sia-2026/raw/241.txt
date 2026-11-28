@@ -1,0 +1,40 @@
+ED2004|1|1|Formació bàsica|Anglès (Idioma Modern)
+ED2005|1|1|Formació bàsica|Materials de Construcció I: Fonaments
+ED2010|1|2|Obligatòria|Construcció I: Fonaments
+ED2052|1|1|Formació bàsica|Física I
+ED2053|1|1|Formació bàsica|Geometria Descriptiva (Expressió Gràfica)
+ED2054|1|1|Formació bàsica|Matemàtiques I
+ED2055|1|2|Formació bàsica|Expressió Gràfica Arquitectònica I
+ED2056|1|2|Formació bàsica|Física II
+ED2057|1|2|Formació bàsica|Matemàtiques II
+ED2058|1|2|Formació bàsica|Informàtica Bàsica (Informàtica)
+ED2012|2|1|Obligatòria|Construcció II: Estructures de Formigó
+ED2013|2|2|Obligatòria|Estructures II: Estructures en Edificació
+ED2015|2|1|Obligatòria|Materials de Construcció II: Conglomerants i Conglomerats
+ED2016|2|2|Formació bàsica|Dret de l'Edificació (Dret)
+ED2017|2|2|Obligatòria|Construcció III: Estructures d'Acer i Fusta
+ED2019|2|2|Obligatòria|Materials de Construcció III: Metalls, Fustes i Mixtos
+ED2059|2|1|Formació bàsica|Estructures I: Elasticitat i Resistència de Materials
+ED2060|2|1|Formació bàsica|Empresa
+ED2061|2|1|Obligatòria|Expressió Gràfica Arquitectònica II
+ED2062|2|2|Obligatòria|Topografia, Replantejos i Sistemes d'Informació Geogràfica
+ED2018|3|1|Obligatòria|Estructures III: Formigó Armat i Fonamentacions
+ED2021|3|1|Obligatòria|Construcció IV: Cobertes i Murs
+ED2022|3|1|Obligatòria|Construcció V: Façanes i Particions
+ED2024|3|2|Obligatòria|Instal·lacions de Fluids
+ED2025|3|1|Obligatòria|Instal·lacions Electrotècniques
+ED2063|3|1|Obligatòria|Expressió Gràfica Arquitectònica III
+ED2064|3|2|Obligatòria|Gestió Integral del Procés i Qualitat
+ED2065|3|2|Obligatòria|Gestió Integral de Recursos i Prevenció de Riscos
+ED2066|3|2|Obligatòria|Gestió Econòmica en Obres d'Edificació
+ED2067|3|2|Obligatòria|Rehabilitació Energètica, Sostenibilitat i Climatització
+ED2031|4|1|Obligatòria|Gestió Urbanística i Financera, Valoracions i Taxacions
+ED2038|4|2|Optativa|Materials Ceràmics de Revestiment
+ED2039|4|2|Optativa|Exercici Professional
+ED2047|4|1|Pràctiques|Pràctiques Externes
+ED2048|4|1|Obligatòria|Iniciativa Empresarial
+ED2050|4|2|Optativa|Diagnosi i Intervenció en Edificis Existents
+ED2068|4|1|Obligatòria|Projectes Tècnics i Informes
+ED2069|4|2|Obligatòria|Projectes de Conservació de Manteniment
+ED2070|4|2|Obligatòria|Immòtica. Edificis Intel·ligents
+ED2071|4|2|Projecte final|Treball de Final de Grau

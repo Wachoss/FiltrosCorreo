@@ -1,0 +1,11 @@
+SRT001|1|Anual|Obligatòria|Formació per a la Pràctica Civil
+SRT002|1|1|Obligatòria|Formació per a la Pràctica Administrativa
+SRT003|1|1|Obligatòria|Formació per a la Pràctica Constitucional i Internacional Pública
+SRT004|1|1|Obligatòria|Formació per a la Pràctica Penal
+SRT005|1|1|Obligatòria|Exercici de l'Advocacia i Procura
+SRT006|1|2|Obligatòria|Formació per a la Pràctica Fiscal
+SRT007|1|2|Obligatòria|Formació per a la Pràctica Laboral
+SRT008|1|2|Obligatòria|Formació per a la Pràctica Mercantil
+SRT009|1|2|Pràctiques|Pràctiques Externes I
+SRT010|2|1|Projecte final|Treball de Final de Màster
+SRT011|2|1|Pràctiques|Pràctiques Externes II

@@ -1,0 +1,16 @@
+SBO001|1|1|Obligatòria|Historiadors i Historiografia del Mediterrani Occidental en l'Edat Moderna
+SBO002|1|1|Obligatòria|Fonts, Paleografia i Iniciació al Treball de l'Historiador
+SBO003|1|1|Obligatòria|Institucions Polítiques i Poders Territorials
+SBO004|1|1|Obligatòria|Activitats Productives i Xarxes Mercantils en el Mediterrani Occidental
+SBO005|1|1|Obligatòria|Religions i Circulació Cultural
+SBO006|1|1|Obligatòria|Jerarquies i Dinàmica Social
+SBO007|1|2|Optativa|El Mar Mediterrani: Un Espai d'Intercanvis
+SBO008|1|2|Optativa|Identitats Territorials i Nacionals en el Mediterrani Occidental
+SBO009|1|2|Optativa|Paisatge Històric, Risc i Medi Natural
+SBO010|1|2|Optativa|La Ciutat Mediterrània
+SBO012|1|2|Optativa|Sistemes de Poder i de Pensament Polític
+SBO013|1|2|Optativa|Guerra i Societat
+SBO015|1|2|Optativa|Creació i Transmissió dels Sabers
+SBO016|1|2|Optativa|Femení/Masculí: Identitats, Relacions, Funcions
+SBO017|1|2|Optativa|Minories, Dissidències i Rebel·lies
+SBO018|1|Anual|Projecte final|Treball de Final de Màster

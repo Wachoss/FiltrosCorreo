@@ -1,0 +1,10 @@
+SRS101|1|1|Obligatòria|Strategic Management: Advanced Planning and Formulation
+SRS102|1|2|Obligatòria|Strategic Management: Implementation in Specific Contexts
+SRS103|1|2|Obligatòria|Information Management
+SRS104|1|1|Obligatòria|Operations Management
+SRS105|1|1|Obligatòria|Business Environment Analysis in Innovative Organizations
+SRS106|1|1|Obligatòria|Human Resource Management and Organizational Behaviour
+SRS107|1|2|Obligatòria|Industry, Networking and Innovative Contexts
+SRS108|1|2|Obligatòria|Organizational and Human Resource Development
+SRS110|2|1|Pràctiques|In Company Placement
+SRS111|2|1|Projecte final|Management Project

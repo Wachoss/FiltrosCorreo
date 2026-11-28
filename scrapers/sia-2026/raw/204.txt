@@ -1,0 +1,46 @@
+PE0901|1|1|Formació bàsica|Llengua Espanyola per a Comunicadors (Llengua)
+PE0902|1|1|Formació bàsica|Llengua Catalana per a Comunicadors (Llengua)
+PE0903|1|1|Formació bàsica|Teoria de la Imatge (Comunicació)
+PE0904|1|1|Formació bàsica|Teoria de la Publicitat i de les Relacions Públiques (Comunicació)
+PE0905|1|1|Formació bàsica|Teoria del Periodisme (Comunicació)
+PE0906|1|1|Obligatòria|Documentació Informativa
+PE0907|1|2|Formació bàsica|Dret de la Comunicació (Dret)
+PE0908|1|2|Formació bàsica|Història del Món Actual (Història)
+PE0909|1|2|Formació bàsica|Anglès Professional per a Comunicadors (Idioma Modern)
+PE0910|1|2|Obligatòria|Fonaments de Teoria de la Comunicació
+PE0911|1|2|Obligatòria|Teoria i Tècnica de la Fotografia
+PE0912|2|1|Formació bàsica|Ètica i Deontologia Professional (Ètica)
+PE0913|2|1|Obligatòria|Empreses de Comunicació
+PE0914|2|1|Obligatòria|Gèneres Periodístics
+PE0915|2|1|Obligatòria|Història del Periodisme
+PE0916|2|1|Obligatòria|Tecnologia de la Comunicació
+PE0917|2|2|Formació bàsica|Estructura Social Contemporània (Sociologia)
+PE0918|2|2|Formació bàsica|Eines informàtiques per a Comunicadors (Informàtica)
+PE0919|2|2|Obligatòria|Gèneres Periodístics II
+PE0920|2|2|Obligatòria|Narrativa Audiovisual
+PE0921|2|2|Obligatòria|Informació Radiofònica
+PE0922|3|1|Obligatòria|Estratègies de la Comunicació
+PE0923|3|1|Obligatòria|Estructura del Sistema Comunicatiu
+PE0924|3|1|Obligatòria|Producció Audiovisual
+PE0925|3|1|Obligatòria|Disseny Periodístic
+PE0926|3|1|Obligatòria|Informació Televisiva
+PE0927|3|2|Obligatòria|Edició i Producció de Programes Informatius en Ràdio i Televisió
+PE0928|3|2|Obligatòria|Ciberperiodisme
+PE0929|3|2|Obligatòria|Empresa Periodística
+PE0930|3|2|Obligatòria|Gèneres Periodístics d'Anàlisi i Opinió
+PE0931|3|2|Obligatòria|Periodisme Especialitzat
+PE0932|4|Anual|Projecte final|Treball de Final de Grau
+PE0933|4|1|Obligatòria|Comunicació per a la Igualtat
+PE0934|4|1|Obligatòria|Direcció de Comunicació
+PE0935|4|1|Obligatòria|Edició i Producció de Programes Informatius en Ràdio i Televisió II
+PE0937|4|1|Optativa|Locució en Ràdio i Televisió
+PE0939|4|1|Optativa|Periodisme Cultural
+PE0940|4|1|Optativa|Comunicació Política
+PE0942|4|1|Optativa|Periodisme Institucional
+PE0943|4|2|Optativa|Indústries Culturals
+PE0946|4|2|Optativa|Muntatge i Postproducció d'Informació
+PE0947|4|2|Optativa|Periodisme de Successos i Tribunals
+PE0948|4|2|Optativa|Periodisme Esportiu
+PE0949|4|2|Optativa|Periodisme Local
+PE0950|4|2|Optativa|Periodisme Polític i Parlamentari
+PE0952|4|2|Pràctiques|Pràctiques Externes

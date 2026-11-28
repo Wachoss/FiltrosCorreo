@@ -1,0 +1,12 @@
+SJS001|1|Anual|Obligatòria|Mecànica Quàntica en Física i Química
+SJS002|1|Anual|Obligatòria|Mecànica Estadística en Química
+SJS003|1|Anual|Obligatòria|Programació i Tècniques Computacionals
+SJS004|1|Anual|Obligatòria|Simetria en Molècules i Sòlids
+SJS005|1|Anual|Obligatòria|Química Quàntica: Mètodes i Aplicacions
+SJS006|1|Anual|Obligatòria|Aprenentatge Automàtic Aplicat a la Modelització Computacional
+SJS007|1|Anual|Optativa|Mètodes Teòrics en Sòlids i Superfícies
+SJS008|1|Anual|Optativa|Fenòmens Ultraràpids en Química: Interaccions Làser-Molècula
+SJS009|1|Anual|Optativa|Bioquímica Computacional
+SJS010|1|Anual|Optativa|Estats Excitats
+SJS011|1|Anual|Optativa|Dinàmica de les Reaccions Químiques
+SJS012|1|Anual|Projecte final|Treball de Final de Màster

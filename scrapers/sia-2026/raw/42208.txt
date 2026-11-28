@@ -1,0 +1,14 @@
+SJK001|1|1|Obligatòria|Cyber-physical and Robotic Intelligent Systems
+SJK002|1|1|Obligatòria|Computer Vision
+SJK003|1|1|Obligatòria|Machine Learning
+SJK004|1|1|Obligatòria|Computational Intelligence
+SJK005|1|1|Obligatòria|Cloud Computing
+SJK006|1|1|Obligatòria|Big Data Analytics
+SJK007|1|2|Optativa|Internet of Things
+SJK008|1|2|Optativa|Simulation and Augmented Reality
+SJK009|1|2|Optativa|Collaborative Robots
+SJK010|1|2|Optativa|Communications and Cybersecurity
+SJK012|1|2|Optativa|High Performance Machine Learning
+SJK013|1|2|Optativa|Process Mining
+SJK015|1|2|Optativa|Intelligent Control
+SJK016|1|2|Projecte final|Master Thesis

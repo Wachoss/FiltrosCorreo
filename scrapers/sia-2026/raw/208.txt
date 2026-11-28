@@ -1,0 +1,43 @@
+QU0901|1|1|Formació bàsica|Biologia
+QU0902|1|1|Formació bàsica|Física I
+QU0903|1|1|Formació bàsica|Història del Pensament Científic (Història)
+QU0904|1|1|Formació bàsica|Matemàtiques I
+QU0905|1|1|Formació bàsica|Química I
+QU0906|1|2|Formació bàsica|Física II
+QU0907|1|2|Formació bàsica|Matemàtiques II
+QU0908|1|2|Formació bàsica|Noves Tecnologies de la Informació i Computació Aplicades a la Química (Informàtica)
+QU0909|1|2|Formació bàsica|Operacions Bàsiques de Laboratori (Química)
+QU0910|1|2|Formació bàsica|Química II
+QU0911|2|1|Obligatòria|Càlcul Numèric i Estadística Aplicada
+QU0912|2|1|Obligatòria|Química Analítica I
+QU0913|2|1|Obligatòria|Química Física I
+QU0914|2|1|Obligatòria|Química Inorgànica I
+QU0915|2|1|Obligatòria|Química Orgànica I
+QU0916|2|2|Obligatòria|Enginyeria Química
+QU0917|2|2|Obligatòria|Química Analítica II
+QU0918|2|2|Obligatòria|Química Física II
+QU0919|2|2|Obligatòria|Química Inorgànica II
+QU0920|2|2|Obligatòria|Química Orgànica II
+QU0921|3|1|Obligatòria|Bioquímica
+QU0922|3|1|Obligatòria|Química Analítica III
+QU0923|3|1|Obligatòria|Química Física III
+QU0924|3|1|Obligatòria|Química Inorgànica III
+QU0925|3|1|Obligatòria|Química Orgànica III
+QU0926|3|2|Obligatòria|Ciència dels Materials
+QU0927|3|2|Obligatòria|Química Analítica IV
+QU0928|3|2|Obligatòria|Química Física IV
+QU0929|3|2|Obligatòria|Química Inorgànica IV
+QU0930|3|2|Obligatòria|Química Orgànica IV
+QU0931|4|1|Obligatòria|Laboratori Químic I
+QU0932|4|1|Obligatòria|Laboratori Químic II
+QU0933|4|1|Optativa|Garantia de Qualitat i Gestió del Laboratori Químic
+QU0934|4|1|Optativa|Cristal·loquímica
+QU0935|4|1|Obligatòria|Redacció i Execució de Projectes en Química
+QU0936|4|1|Optativa|Elucidació Estructural de Compostos Orgànics
+QU0937|4|1|Optativa|Simetria i Estructura en Química
+QU0938|4|2|Optativa|Compostos Orgànics per a la Química Fina i Industrial
+QU0939|4|2|Optativa|Química Analítica en l'Àrea de Salut Pública
+QU0940|4|2|Optativa|Modelització en Bioquímica
+QU0941|4|2|Optativa|Síntesi i Reactivitat de Compostos Inorgànics
+QU0942|4|2|Pràctiques|Pràctiques en Empresa
+QU0943|4|2|Projecte final|Treball de Final de Grau

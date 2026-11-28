@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+  <title>Mail Filters</title>
+  <id>tag:mail.google.com,2008:filters:1</id>
+  <updated>2026-11-04T10:08:34Z</updated>
+  <author><name>Filtros de correo</name><email></email></author>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:1</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1009"/>
+    <apps:property name='label' value="2º año/2º Semestre/Organización y Gestión de Empresas (Empresa) - 1009"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:2</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1011"/>
+    <apps:property name='label' value="2º año/1º Semestre/Ampliación de Matemáticas (Matemáticas) - 1011"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:3</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1012"/>
+    <apps:property name='label' value="2º año/1º Semestre/Estadística y Optimización (Estadística) - 1012"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:4</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1013"/>
+    <apps:property name='label' value="2º año/1º Semestre/Estructuras de Datos - 1013"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:5</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1014"/>
+    <apps:property name='label' value="2º año/1º Semestre/Sistemas Operativos - 1014"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:6</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1015"/>
+    <apps:property name='label' value="2º año/1º Semestre/Introducción a Redes - 1015"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:7</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1018"/>
+    <apps:property name='label' value="2º año/2º Semestre/Fundamentos de Geometría - 1018"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:8</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1019"/>
+    <apps:property name='label' value="2º año/2º Semestre/Administración y Configuración de Redes - 1019"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:9</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1021"/>
+    <apps:property name='label' value="2º año/2º Semestre/Ampliación de Estadística e Investigación Operativa - 1021"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:10</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="MT1023"/>
+    <apps:property name='label' value="2º año/2º Semestre/Fundamentos del Cálculo Integral - 1023"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+</feed>

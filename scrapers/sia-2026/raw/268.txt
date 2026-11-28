@@ -1,0 +1,10 @@
+PS2601|1|2|Formació bàsica|Anàlisi de Dades en Psicologia
+PS2602|1|2|Obligatòria|Psicologia del Llenguatge
+PS2604|1|2|Formació bàsica|Fonaments de Neurociència I: Aspectes Cel·lulars i Moleculars
+PS2606|1|2|Obligatòria|Sostenibilitat: Salut i Benestar
+PS2607|1|1|Formació bàsica|Psicologia Evolutiva I
+PS2608|1|1|Obligatòria|Mètodes i Tècniques d'Investigació
+PS2609|1|1|Obligatòria|Percepció i Atenció
+PS2610|1|1|Formació bàsica|Història de la Psicologia, Ciència i Professió
+PS2611|1|2|Formació bàsica|Psicologia de la Personalitat
+PS2612|1|1|Formació bàsica|Aprenentatge i Condicionament

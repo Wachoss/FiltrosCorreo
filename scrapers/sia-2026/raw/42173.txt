@@ -1,0 +1,16 @@
+SBF001|1|1|Obligatòria|Avaluació Clínica
+SBF002|1|1|Obligatòria|Fonaments Científics i Professionals de la Psicologia Sanitària
+SBF003|1|1|Obligatòria|Psicopatologia Clínica
+SBF004|1|1|Obligatòria|Trastorns Neuropsicològics
+SBF005|1|1|Optativa|Avaluació i Intervenció Neuropsicològica
+SBF006|1|1|Optativa|Promoció de la Salut: Desenvolupament de Programes
+SBF007|1|1|Optativa|Psicologia Clínica Infantil
+SBF008|1|2|Obligatòria|Intervenció Psicològica en Persones amb Malalties Mèdiques
+SBF009|1|2|Obligatòria|Neurobiologia, Farmacologia i Genètica dels Trastorns Mentals
+SBF010|1|2|Obligatòria|Tractaments Psicològics Basats en l'Evidència
+SBF012|1|2|Optativa|Intervenció Clínica en Problemes Sexuals
+SBF013|1|2|Optativa|Nous Models d'Actuació en Psicologia Clínica
+SBF015|1|2|Optativa|Intervenció Psicològica en Trastorn Mental Greu
+SBF016|1|Anual|Pràctiques|Pràctiques Externes I
+SBF017|2|1|Pràctiques|Pràctiques Externes II
+SBF018|2|1|Projecte final|Treball de Final de Màster

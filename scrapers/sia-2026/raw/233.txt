@@ -1,0 +1,33 @@
+HP1501|2|1|Formació bàsica|Llengua Catalana
+HP1502|2|1|Formació bàsica|Llengua Espanyola
+HP1503|2|2|Formació bàsica|Lingüística
+HP1507|2|1|Formació bàsica|Pensament Contemporani i Interculturalitat
+HP1515|2|2|Formació bàsica|Llengua Anglesa
+HP1516|2|2|Formació bàsica|Ètica
+HP1520|2|1|Obligatòria|Estètica, Gust i Patrimoni
+HP1521|2|1|Obligatòria|Història Medieval d'Europa
+HP1522|2|2|Obligatòria|El Paisatge com a Patrimoni: Geografia General Humana
+HP1524|2|2|Obligatòria|Història Contemporània
+HP1525|2|1|Obligatòria|Història Moderna
+HP1523|3|1|Obligatòria|Patrimoni Arquitectònic i Urbanístic
+HP1528|3|1|Obligatòria|Patrimoni i Història de les Arts Visuals
+HP1529|3|1|Obligatòria|Patrimoni Geogràfic d'Espanya
+HP1530|3|2|Obligatòria|Història Contemporània d'Espanya
+HP1531|3|2|Obligatòria|Filosofia Moderna i Contemporània
+HP1532|3|2|Obligatòria|Literatura Espanyola
+HP1534|3|1|Obligatòria|Història i Patrimoni Documental
+HP1538|3|2|Obligatòria|Teoria de l'Art Contemporani
+HP1540|3|2|Obligatòria|Història d'Amèrica Llatina
+HP1545|3|1|Obligatòria|Documentació Medieval i Construcció del Coneixement Històric
+HP1533|4|1|Obligatòria|Fonaments i Teoria del Patrimoni Artístic
+HP1535|4|Anual|Pràctiques|Pràctiques Externes
+HP1536|4|Anual|Projecte final|Treball de Final de Grau
+HP1537|4|2|Optativa|Patrimoni Artístic Iberoamericà
+HP1539|4|1|Optativa|Patrimoni Medieval Cristià i Islàmic
+HP1541|4|1|Optativa|Història Política i Social de l'Espanya Moderna
+HP1542|4|1|Optativa|Gènere i Imatge en la Història
+HP1543|4|2|Optativa|Història Contemporània del País Valencià
+HP1544|4|1|Optativa|Antiguitat i Patrimoni
+HP1546|4|1|Obligatòria|Geografia i Patrimoni del País Valencià
+HP1547|4|2|Optativa|Patrimoni Geogràfic Rural i Urbà
+HP1548|4|2|Obligatòria|Patrimoni Històric de la Hispània Romana

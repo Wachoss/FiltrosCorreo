@@ -1,0 +1,46 @@
+CA0901|1|1|Formació bàsica|Llengua Espanyola per a Comunicadors (Llengua)
+CA0902|1|1|Formació bàsica|Llengua Catalana per a Comunicadors (Llengua)
+CA0903|1|1|Formació bàsica|Teoria de la Imatge (Comunicació)
+CA0904|1|1|Formació bàsica|Teoria de la Publicitat i de les Relacions Públiques (Comunicació)
+CA0905|1|1|Formació bàsica|Teoria del Periodisme (Comunicació)
+CA0906|1|1|Obligatòria|Documentació Informativa
+CA0907|1|2|Formació bàsica|Dret de la Comunicació (Dret)
+CA0908|1|2|Formació bàsica|Història del Món Actual (Història)
+CA0909|1|2|Formació bàsica|Anglès Professional per a Comunicadors (Idioma Modern)
+CA0910|1|2|Obligatòria|Fonaments de Teoria de la Comunicació
+CA0911|1|2|Obligatòria|Teoria i Tècnica de la Fotografia
+CA0912|2|1|Formació bàsica|Ètica i Deontologia Professional (Ètica)
+CA0913|2|1|Obligatòria|Empreses de Comunicació
+CA0914|2|1|Obligatòria|Gèneres Periodístics
+CA0915|2|1|Obligatòria|Models de Representació Cinematogràfica
+CA0916|2|1|Obligatòria|Tecnologia de la Comunicació
+CA0917|2|2|Formació bàsica|Estructura Social Contemporània (Sociologia)
+CA0918|2|2|Formació bàsica|Eines informàtiques per a Comunicadors (Informàtica)
+CA0919|2|2|Obligatòria|Fonaments del Màrqueting
+CA0920|2|2|Obligatòria|Narrativa Audiovisual
+CA0921|2|2|Obligatòria|Teoria i Tècnica de la Ràdio i la Televisió
+CA0922|3|1|Obligatòria|Estratègies de la Comunicació
+CA0923|3|1|Obligatòria|Estructura del Sistema Comunicatiu
+CA0924|3|1|Obligatòria|Producció Audiovisual
+CA0925|3|1|Obligatòria|Programació en Ràdio i Televisió
+CA0926|3|1|Obligatòria|Realització Audiovisual I
+CA0927|3|2|Obligatòria|Edició i Producció de Programes Informatius en Ràdio i Televisió
+CA0928|3|2|Obligatòria|Empresa Audiovisual
+CA0929|3|2|Obligatòria|Realització Audiovisual II
+CA0930|3|2|Obligatòria|Sociologia del Consum
+CA0931|3|2|Obligatòria|Tecnologia Audiovisual
+CA0932|4|Anual|Projecte final|Treball de Final de Grau
+CA0933|4|1|Obligatòria|Comunicació per a la Igualtat
+CA0934|4|1|Obligatòria|Direcció de Comunicació
+CA0935|4|1|Obligatòria|Producció i Realització Hipermèdia
+CA0938|4|1|Optativa|Psicologia de la Comunicació
+CA0940|4|1|Optativa|Tècniques de Producció de Doblatge i Subtitulació
+CA0943|4|2|Optativa|Indústries Culturals
+CA0944|4|2|Optativa|Màrqueting en el Punt de Venda
+CA0945|4|1|Optativa|Models de Representació en l'Audiovisual Contemporani
+CA0946|4|1|Optativa|Models de Representació en el Cine Espanyol
+CA0947|4|2|Optativa|Muntatge i Postproducció Audiovisual
+CA0948|4|2|Optativa|Realització Documental
+CA0950|4|2|Optativa|Teoria i Tècnica del Guió
+CA0951|4|2|Optativa|Videocreació
+CA0952|4|2|Pràctiques|Pràctiques Externes

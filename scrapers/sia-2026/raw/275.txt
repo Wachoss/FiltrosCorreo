@@ -1,0 +1,10 @@
+EM2601|1|1|Formació bàsica|Àlgebra
+EM2602|1|1|Formació bàsica|Càlcul I
+EM2603|1|2|Formació bàsica|Programació
+EM2604|1|1|Formació bàsica|Física I
+EM2606|1|1|Formació bàsica|Química
+EM2607|1|2|Formació bàsica|Càlcul II
+EM2608|1|2|Formació bàsica|Física II
+EM2609|1|2|Formació bàsica|Expressió Gràfica
+EM2610|1|1|Formació bàsica|Empresa
+EM2611|1|2|Formació bàsica|Estadística i Optimització

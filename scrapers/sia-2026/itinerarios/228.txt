@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/228/itinerarios, 2026-11-05)
+itinerari|Electrònica, Automàtica i Informàtica Industrial|EE1030,EE1035,EE1036,EE1037,EE1038,EE1039
+itinerari|Energia|EE1028,EE1040,EE1041,EE1042,EE1043,EE1044

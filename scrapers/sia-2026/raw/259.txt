@@ -1,0 +1,21 @@
+CA2501|1|1|Formació bàsica|Comunicació Oral i Escrita (Espanyol)
+CA2502|1|1|Formació bàsica|Comunicació Oral i Escrita (Català)
+CA2503|1|1|Formació bàsica|Teoria de la Imatge
+CA2504|1|1|Formació bàsica|Història dels Moviments Artístics i del Disseny Gràfic
+CA2505|1|1|Formació bàsica|Teoria de la Publicitat i la Comunicació Corporativa
+CA2506|1|1|Obligatòria|Teoria i Tècnica de la Fotografia
+CA2507|1|2|Formació bàsica|Teories de la Comunicació i la Cultura Digital
+CA2508|1|2|Formació bàsica|Teoria del Periodisme
+CA2509|1|2|Formació bàsica|Documentació Audiovisual
+CA2510|1|2|Formació bàsica|Tecnologia Audiovisual
+CA2511|1|2|Obligatòria|Models Cinematogràfics des dels Orígens fins als Nous Cines
+CA2512|2|1|Formació bàsica|Ètica de la Comunicació Audiovisual
+CA2513|2|1|Formació bàsica|Estudis Fílmics i Anàlisi Textual
+CA2514|2|1|Obligatòria|Estructura de l'Ecosistema Mediàtic
+CA2515|2|1|Obligatòria|Narrativa Audiovisual
+CA2516|2|1|Obligatòria|Gèneres Audiovisuals
+CA2517|2|2|Obligatòria|Producció Audiovisual
+CA2518|2|2|Obligatòria|Edició i Producció de la Informació en Ràdio
+CA2519|2|2|Obligatòria|Teoria i Tècnica del Guió
+CA2520|2|2|Obligatòria|Models Cinematogràfics Contemporanis
+CA2521|2|2|Obligatòria|Claus Sociològiques del Consum Cultural

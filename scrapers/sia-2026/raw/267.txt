@@ -1,0 +1,10 @@
+CS2601|1|1|Formació bàsica|Constitució, Sistema de Fonts i Drets Fonamentals
+CS2603|1|1|Formació bàsica|Criminologia I
+CS2605|1|1|Formació bàsica|Introducció a la Psicologia
+CS2606|1|1|Formació bàsica|Estadística I
+CS2608|1|1|Formació bàsica|Anglès Aplicat a la Investigació Criminològica i Policial
+CS2610|1|2|Formació bàsica|Dret Administratiu
+CS2613|1|2|Obligatòria|Psicologia de la Conducta Criminal
+CS2614|1|2|Obligatòria|Cerca i Gestió de la Informació
+CS2618|1|2|Formació bàsica|Criminologia II
+CS2621|1|2|Formació bàsica|Tècniques d'Investigació Social I

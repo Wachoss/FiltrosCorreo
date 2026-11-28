@@ -1,0 +1,30 @@
+FC2401|1|1|Formació bàsica|Introducció a la Comptabilitat
+FC2402|1|1|Formació bàsica|Fonaments de Direcció d'Empreses
+FC2403|1|1|Formació bàsica|Introducció a les Operacions Financeres
+FC2404|1|1|Formació bàsica|Introducció a la Microeconomia
+FC2405|1|1|Formació bàsica|Matemàtiques
+FC2406|1|2|Formació bàsica|Fonaments de Màrqueting
+FC2407|1|2|Formació bàsica|Introducció a la Macroeconomia
+FC2408|1|2|Formació bàsica|Mètodes Quantitatius
+FC2409|1|2|Formació bàsica|Introducció a les Finances Corporatives
+FC2410|1|2|Formació bàsica|Creativitat i Iniciativa Emprenedora
+FC2411|2|1|Obligatòria|Introducció al Dret Civil i Mercantil
+FC2412|2|1|Obligatòria|Comptabilitat Financera
+FC2413|2|1|Obligatòria|Introducció a la Teoria de la Decisió i dels Jocs
+FC2414|2|1|Obligatòria|Història Econòmica i Financera
+FC2415|2|1|Obligatòria|Finances Corporatives Avançades
+FC2416|2|2|Obligatòria|Dret Mercantil i Tributari de Societats
+FC2417|2|2|Obligatòria|Comptabilitat Financera Avançada
+FC2419|2|2|Obligatòria|World Economy
+FC2421|2|2|Obligatòria|Comptabilitat de Costos
+FC2423|2|2|Obligatòria|Anàlisi de Big Data per a l'Empresa
+FC2418|3|1|Obligatòria|Fiscalitat de l'Empresa
+FC2420|3|1|Obligatòria|Econometria per a les Finances
+FC2422|3|1|Obligatòria|Emprenedoria i Creació d'Empreses
+FC2424|3|1|Obligatòria|Comptabilitat de Societats
+FC2425|3|1|Obligatòria|Sistemes d'Informació Comptable i Financera
+FC2426|3|2|Obligatòria|Auditoria Financera
+FC2427|3|2|Obligatòria|Anàlisi d'Estats Financers
+FC2429|3|2|Obligatòria|Mercats i Actius Financers
+FC2430|3|2|Obligatòria|Comptabilitat de Gestió
+FC2431|3|2|Obligatòria|Business Valuation and Acquisitions

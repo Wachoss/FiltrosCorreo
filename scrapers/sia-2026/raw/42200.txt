@@ -1,0 +1,27 @@
+SJH001|1|Anual|Optativa|Conceptes Bàsics en Química Sostenible
+SJH003|1|Anual|Optativa|Matèries Primeres Renovables
+SJH004|1|Anual|Optativa|Energies Sostenibles
+SJH005|1|Anual|Optativa|Catàlisi Heterogènia
+SJH006|1|Anual|Optativa|Catàlisi Homogènia
+SJH007|1|Anual|Optativa|Biocatàlisi
+SJH008|1|Anual|Optativa|Biotransformacions Industrials
+SJH009|1|Anual|Optativa|Dissolvents Benignes
+SJH011|1|Anual|Optativa|Catàlisi Immobilitzada
+SJH012|1|Anual|Optativa|Reaccions Activades per Mitjans no Convencionals
+SJH013|1|Anual|Optativa|Fluids Supercrítics. Aplicacions
+SJH014|1|Anual|Optativa|Enginyeria Sostenible
+SJH015|1|Anual|Optativa|Química Supramolecular
+SJH020|1|Anual|Projecte final|Treball de Final de Màster
+SJH021|1|Anual|Optativa|Caracterització de Catalitzadors Sòlids
+SJH022|1|Anual|Optativa|Síntesi de Catalitzadors
+SJH023|1|Anual|Optativa|Processos Catalítics
+SJH024|1|Anual|Optativa|Cinètica Aplicada
+SJH025|1|Anual|Optativa|Química Fina
+SJH026|1|Anual|Optativa|Eliminació d'Agents Contaminants
+SJH042|1|Anual|Optativa|Disseny de Reactors Catalítics i Tècniques Analítiques de Laboratori
+SJH052|1|Anual|Optativa|Tècniques Avançades en Química
+SJH054|1|1|Optativa|Preparació Teòrica per a la Investigació en Química Orgànica
+SJH055|1|Anual|Optativa|Química Sostenible en la Indústria
+SJH056|1|Anual|Optativa|Electroquímica i Fotoelectroquímica
+SJH057|1|Anual|Optativa|Molècules i Nanopartícules Fotoactives: Fonaments i Aplicacions
+SJH058|1|Anual|Optativa|Dispositius Electroquímics per a Energia i Catàlisi

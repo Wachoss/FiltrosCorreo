@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/252/itinerarios, 2026-11-05)
+mencio|Assessoria Financera Europea|FC2428,FC2429,FC2432,FC2437,FC2438,FC2449,FC2452
+mencio|Comptabilitat Internacional|FC2426,FC2434,FC2435,FC2436,FC2439,FC2441,FC2452

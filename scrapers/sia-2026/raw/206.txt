@@ -1,0 +1,46 @@
+PU0901|1|1|Formació bàsica|Llengua Espanyola per a Comunicadors (Llengua)
+PU0902|1|1|Formació bàsica|Llengua Catalana per a Comunicadors (Llengua)
+PU0903|1|1|Formació bàsica|Teoria de la Imatge (Comunicació)
+PU0904|1|1|Formació bàsica|Teoria de la Publicitat i de les Relacions Públiques (Comunicació)
+PU0905|1|1|Formació bàsica|Teoria del Periodisme (Comunicació)
+PU0906|1|1|Obligatòria|Documentació Informativa
+PU0907|1|2|Formació bàsica|Dret de la Comunicació (Dret)
+PU0908|1|2|Formació bàsica|Història del Món Actual (Història)
+PU0909|1|2|Formació bàsica|Anglès Professional per a Comunicadors (Idioma Modern)
+PU0910|1|2|Obligatòria|Fonaments de Teoria de la Comunicació
+PU0911|1|2|Obligatòria|Teoria i Tècnica de la Fotografia
+PU0912|2|1|Formació bàsica|Ètica i Deontologia Professional (Ètica)
+PU0913|2|1|Obligatòria|Empreses de Comunicació
+PU0914|2|1|Obligatòria|Gèneres Periodístics
+PU0915|2|1|Obligatòria|Crítica Publicitària
+PU0916|2|1|Obligatòria|Tecnologia de la Comunicació
+PU0917|2|2|Formació bàsica|Estructura Social Contemporània (Sociologia)
+PU0918|2|2|Formació bàsica|Eines Informàtiques per a Comunicadors (Informàtica)
+PU0919|2|2|Obligatòria|Fonaments del Màrqueting
+PU0920|2|2|Obligatòria|Narrativa Audiovisual
+PU0921|2|2|Obligatòria|Redacció Publicitària
+PU0922|3|1|Obligatòria|Estratègies de la Comunicació
+PU0923|3|1|Obligatòria|Estructura del Sistema Comunicatiu
+PU0924|3|1|Obligatòria|Producció Audiovisual
+PU0925|3|1|Obligatòria|Comunicació Corporativa i Gestió de Marca
+PU0926|3|1|Obligatòria|Creativitat I
+PU0927|3|2|Obligatòria|Edició i Producció de Programes Informatius en Ràdio i Televisió
+PU0928|3|2|Obligatòria|Creativitat II
+PU0929|3|2|Obligatòria|Empreses de Publicitat i de Relacions Públiques
+PU0930|3|2|Obligatòria|Sociologia del Consum
+PU0931|3|2|Obligatòria|Estratègies de Publicitat i Relacions Públiques
+PU0932|4|Anual|Projecte final|Treball de Final de Grau
+PU0933|4|1|Obligatòria|Comunicació per a la Igualtat
+PU0934|4|1|Obligatòria|Direcció de Comunicació
+PU0935|4|1|Obligatòria|Planificació de Mitjans
+PU0937|4|1|Optativa|Comunicació Financera
+PU0939|4|1|Optativa|Tècniques d'Investigació Social Aplicada
+PU0940|4|1|Optativa|Comunicació Política
+PU0941|4|1|Optativa|Teoria i Història de l'Art Contemporani
+PU0943|4|2|Optativa|Indústries Culturals
+PU0944|4|2|Optativa|Màrqueting en el Punt de Venda
+PU0945|4|2|Optativa|Gestió de Comptes
+PU0947|4|2|Optativa|Protocol i Gestió d'Esdeveniments
+PU0950|4|2|Optativa|Publicitat Exterior
+PU0951|4|2|Optativa|Vídeo Empresarial
+PU0952|4|2|Pràctiques|Pràctiques Externes

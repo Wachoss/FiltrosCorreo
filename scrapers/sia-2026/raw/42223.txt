@@ -1,0 +1,22 @@
+SCC001|1|1|Obligatòria|Educació Inclusiva
+SCC002|1|1|Obligatòria|Atenció Psicopedagògica a les Dificultats Específiques d'Aprenentatge
+SCC003|1|1|Obligatòria|Avaluació i Diagnòstic Educatiu de Persones, Materials i Centres
+SCC004|1|1|Obligatòria|Orientació Personal, Acadèmica i Professional
+SCC005|1|1|Obligatòria|Trastorns del Desenvolupament: Prevenció i Intervenció
+SCC006|1|1|Obligatòria|Planificació i Disseny de la Investigació Educativa
+SCC007|1|1|Optativa|Avaluació Clínica i Derivació
+SCC008|1|1|Optativa|Diversitat Cultural i Ciutadania Crítica
+SCC009|1|2|Optativa|Atenció Primerenca
+SCC010|1|2|Optativa|Atenció Psicoeducativa a l'Alumnat amb Trastorns de l'Espectre Autista
+SCC011|1|2|Optativa|Trastorn per Dèficit d'Atenció amb Hiperactivitat (TDAH)
+SCC012|1|2|Optativa|Dificultats en l'Adquisició de la Comunicació i la Llengua Oral
+SCC013|1|2|Optativa|Atenció Psicoeducativa a l'Excepcionalitat Cognitiva
+SCC014|1|2|Optativa|Problemes de Conducta i Inadaptació Social en la Infància
+SCC015|1|2|Optativa|Disseny, Desenvolupament i Avaluació de Projectes Sociocomunitaris
+SCC016|1|2|Optativa|Pràctiques Inclusives a l'Aula des de la Investigació-Acció
+SCC017|1|2|Optativa|Educació Emocional a l'Escola Inclusiva
+SCC018|1|2|Optativa|Estratègies de Millora i Transformació de Centres Educatius
+SCC019|1|2|Optativa|Formació per a la Convivència Democràtica
+SCC020|1|Anual|Pràctiques|Pràctiques Acadèmiques Externes (Millora Educativa i Inclusió)
+SCC021|1|Anual|Pràctiques|Pràctiques Acadèmiques Externes (Necessitats Educatives Especials)
+SCC022|1|2|Projecte final|Treball de Final de Màster

@@ -1,0 +1,30 @@
+HU2401|1|1|Formació bàsica|Filosofia Antiga i Medieval
+HU2402|1|1|Formació bàsica|Llengua i Cultura Clàssiques
+HU2403|1|1|Formació bàsica|Fonaments Gramaticals i Pragmàtics de la Llengua Catalana
+HU2404|1|1|Formació bàsica|Història de les Grans Civilitzacions del Món Antic
+HU2405|1|1|Formació bàsica|Ètica Professional
+HU2406|1|2|Formació bàsica|Filosofia de les Ciències Humanes i Socials
+HU2407|1|2|Obligatòria|Llengua i Comunicació Digital
+HU2408|1|2|Obligatòria|Pensament Crític i Creatiu
+HU2409|1|2|Obligatòria|Cànon Literari i Història de la Cultura
+HU2410|1|2|Obligatòria|Antropologia Social i Tècniques d'Investigació Social
+HU2411|2|1|Formació bàsica|Pensament Feminista
+HU2412|2|1|Formació bàsica|Història Moderna
+HU2414|2|1|Formació bàsica|Filosofia Moderna
+HU2415|2|2|Obligatòria|Història Global Contemporània
+HU2416|2|1|Formació bàsica|Fonaments Gramaticals i Pragmàtics de la Llengua Espanyola
+HU2417|2|2|Obligatòria|Retòrica i Estratègies del Discurs
+HU2419|2|1|Obligatòria|Literatures Hispàniques I. Segles XIII-XVII
+HU2420|2|2|Obligatòria|Filosofia Contemporània
+HU2421|2|2|Obligatòria|Filosofia de la Ciència i de les Noves Tecnologies
+HU2422|2|2|Obligatòria|Llengües i Cultures Europees
+HU2413|3|1|Obligatòria|Estètica i Teoria del Gust
+HU2418|3|2|Obligatòria|Filosofia de la Globalització
+HU2423|3|1|Obligatòria|Ètica
+HU2424|3|1|Obligatòria|Els Clàssics en la Literatura Contemporània
+HU2425|3|1|Obligatòria|Sostenibilitat: Filosofia de la Pau i de la Cooperació
+HU2426|3|1|Obligatòria|Gèneres de la Comunicació Oral
+HU2427|3|2|Obligatòria|Anàlisi i Producció de Textos Escrits
+HU2428|3|2|Obligatòria|Filosofia Política: Teoria de la Democràcia
+HU2429|3|2|Obligatòria|Història d'Espanya en el segle XX
+HU2430|3|2|Obligatòria|Literatures Hispàniques II. Segles XVIII-XXI

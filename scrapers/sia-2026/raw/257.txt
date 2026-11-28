@@ -1,0 +1,20 @@
+IB2501|1|1|Formació bàsica|Introduction to Accounting
+IB2502|1|1|Formació bàsica|International Strategic Management
+IB2503|1|1|Formació bàsica|Mathematics I
+IB2504|1|1|Formació bàsica|Introduction to Microeconomics
+IB2505|1|2|Formació bàsica|Mathematics II
+IB2506|1|2|Formació bàsica|Principles of Law
+IB2507|1|1|Formació bàsica|Introduction to Macroeconomics
+IB2508|1|2|Formació bàsica|Quantitative Methods
+IB2509|1|2|Formació bàsica|Managing Information Systems
+IB2510|1|2|Formació bàsica|Introduction to Financial Mathematics
+IB2511|2|1|Obligatòria|Business Law
+IB2512|2|1|Obligatòria|Financial Accounting
+IB2513|2|2|Obligatòria|Introduction to Game Theory
+IB2514|2|1|Obligatòria|Financial Management
+IB2515|2|2|Obligatòria|Economic Integration and Globalization
+IB2516|2|1|Obligatòria|Human Resources Management
+IB2519|2|2|Obligatòria|Fundamentals of Business Taxation
+IB2520|2|1|Obligatòria|Econometrics
+IB2527|2|2|Obligatòria|Analysis of Financial Statements
+IB2532|2|2|Obligatòria|International Marketing

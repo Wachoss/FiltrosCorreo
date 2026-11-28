@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/208/itinerarios, 2026-11-05)
+itinerari|Applied Chemistry|QU0933,QU0934,QU0938,QU0939
+itinerari|Fundamental Chemistry|QU0936,QU0937,QU0940,QU0941

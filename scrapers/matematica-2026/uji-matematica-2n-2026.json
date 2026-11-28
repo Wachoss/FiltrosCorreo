@@ -1,0 +1,133 @@
+{
+  "universidad": {
+    "id": "uji",
+    "nombre": "Universitat Jaume I",
+    "dominioCorreo": "uji.es"
+  },
+  "cursoAcademico": "2026/2027",
+  "actualizado": "2026-11-04",
+  "estudios": [
+    {
+      "id": "223",
+      "tipo": "grado",
+      "nombre": {
+        "va": "Grau en Matemàtica Computacional",
+        "es": "Grado en Matemática Computacional",
+        "en": "Bachelor's Degree in Computational Mathematics"
+      },
+      "plan": "Estudiantat de 2n curs i posteriors",
+      "asignaturas": [
+        {
+          "codigo": "MT1009",
+          "nombre": {
+            "va": "Organització i Gestió d'Empreses (Empresa)",
+            "es": "Organización y Gestión de Empresas (Empresa)",
+            "en": "Business Organisation and Management (Business)"
+          },
+          "curso": 2,
+          "semestre": "2",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "MT1011",
+          "nombre": {
+            "va": "Ampliació de Matemàtiques (Matemàtiques)",
+            "es": "Ampliación de Matemáticas (Matemáticas)",
+            "en": "Advanced Mathematics (Mathematics)"
+          },
+          "curso": 2,
+          "semestre": "1",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "MT1012",
+          "nombre": {
+            "va": "Estadística i Optimització (Estadística)",
+            "es": "Estadística y Optimización (Estadística)",
+            "en": "Statistics and Optimisation (Statistics)"
+          },
+          "curso": 2,
+          "semestre": "1",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "MT1013",
+          "nombre": {
+            "va": "Estructures de Dades",
+            "es": "Estructuras de Datos",
+            "en": "Data Structures"
+          },
+          "curso": 2,
+          "semestre": "1",
+          "tipo": "obligatoria"
+        },
+        {
+          "codigo": "MT1014",
+          "nombre": {
+            "va": "Sistemes Operatius",
+            "es": "Sistemas Operativos",
+            "en": "Operating Systems"
+          },
+          "curso": 2,
+          "semestre": "1",
+          "tipo": "obligatoria"
+        },
+        {
+          "codigo": "MT1015",
+          "nombre": {
+            "va": "Introducció a Xarxes",
+            "es": "Introducción a Redes",
+            "en": "Introduction to Networks"
+          },
+          "curso": 2,
+          "semestre": "1",
+          "tipo": "obligatoria"
+        },
+        {
+          "codigo": "MT1018",
+          "nombre": {
+            "va": "Fonaments de Geometria",
+            "es": "Fundamentos de Geometría",
+            "en": "Fundamentals of Geometry"
+          },
+          "curso": 2,
+          "semestre": "2",
+          "tipo": "obligatoria"
+        },
+        {
+          "codigo": "MT1019",
+          "nombre": {
+            "va": "Administració i Configuració de Xarxes",
+            "es": "Administración y Configuración de Redes",
+            "en": "Network Administration and Configuration"
+          },
+          "curso": 2,
+          "semestre": "2",
+          "tipo": "obligatoria"
+        },
+        {
+          "codigo": "MT1021",
+          "nombre": {
+            "va": "Ampliació d'Estadística i Investigació Operativa",
+            "es": "Ampliación de Estadística e Investigación Operativa",
+            "en": "Advanced Statistics and Operations Research"
+          },
+          "curso": 2,
+          "semestre": "2",
+          "tipo": "obligatoria"
+        },
+        {
+          "codigo": "MT1023",
+          "nombre": {
+            "va": "Fonaments del Càlcul Integral",
+            "es": "Fundamentos del Cálculo Integral",
+            "en": "Fundamentals of Integral Calculus"
+          },
+          "curso": 2,
+          "semestre": "2",
+          "tipo": "obligatoria"
+        }
+      ]
+    }
+  ]
+}

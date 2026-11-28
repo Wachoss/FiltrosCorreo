@@ -1,0 +1,39 @@
+CS2001|1|Anual|Formació bàsica|Constitució, Sistema de Fonts i Drets Fonamentals (Dret)
+CS2003|1|Anual|Formació bàsica|Criminologia
+CS2005|1|1|Formació bàsica|Introducció a la Psicologia (Psicologia)
+CS2006|1|2|Formació bàsica|Introducció a l'Estadística (Estadística)
+CS2007|1|2|Formació bàsica|Conflicte, Negociació i Mediació (Psicologia)
+CS2008|1|1|Formació bàsica|Anglès Aplicat a la Investigació Criminològica i Policial (Idioma Modern)
+CS2009|1|Anual|Obligatòria|Prevenció i Intervenció Psicosocial amb Delinqüents
+CS2010|1|Anual|Formació bàsica|Dret Administratiu. Part General (Dret)
+CS2002|2|Anual|Formació bàsica|Introducció a la Sociologia i Mètodes d'Investigació en Ciències Socials (Sociologia)
+CS2004|2|Anual|Obligatòria|Règim i Organització de la Seguretat
+CS2011|2|Anual|Obligatòria|Dret Penal I: Part General
+CS2012|2|Anual|Obligatòria|Gestió de les Emergències i Protecció Civil
+CS2013|2|1|Obligatòria|Psicologia de la Conducta Criminal
+CS2014|2|1|Obligatòria|Cerca i Gestió de la Informació
+CS2015|2|2|Obligatòria|Mètodes i Tècniques d'Intervenció Policial
+CS2016|2|2|Obligatòria|Introducció al Dret Processal
+CS2017|3|Anual|Obligatòria|Policia Científica
+CS2018|3|Anual|Obligatòria|Dret Penal II: Part Especial
+CS2019|3|1|Obligatòria|Avaluació Psicològica Forense i Psicologia del Testimoni
+CS2020|3|1|Obligatòria|Medicina Legal
+CS2022|3|2|Obligatòria|Psiquiatria Forense
+CS2023|3|1|Obligatòria|Dret Processal Penal
+CS2024|3|2|Obligatòria|Mètodes de Control i Sanció
+CS2045|3|1|Obligatòria|Polítiques Públiques de Seguretat i la Seua Evaluació
+CS2046|3|2|Obligatòria|Investigació Criminal: Perfil i Informe Criminològic
+CS2026|4|1|Obligatòria|Investigació Processal del Crim
+CS2027|4|1|Obligatòria|Formes Específiques de Criminalitat
+CS2028|4|2|Obligatòria|Víctima i Sistema de Justícia
+CS2029|4|2|Obligatòria|Teoria i Execució de la Pena
+CS2030|4|1|Optativa|Dret Penal de Menors
+CS2031|4|1|Optativa|Ètica i Deontologia Professional
+CS2032|4|1|Optativa|Cooperació Judicial i Policial Internacional
+CS2035|4|1|Optativa|Política Criminal
+CS2036|4|1|Optativa|Mobilitat i Seguretat Viària
+CS2037|4|1|Optativa|Gènere i Violència
+CS2039|4|1|Optativa|Seguretat i Criminalitat Informàtica
+CS2040|4|1|Optativa|Gestió Privada de la Seguretat
+CS2043|4|2|Pràctiques|Pràctiques Externes
+CS2044|4|2|Projecte final|Treball de Final de Grau

@@ -1,0 +1,17 @@
+SBV001|1|Anual|Obligatòria|Metodologia d'Investigació en l'Àmbit de la Comunicació Intercultural i l'Ensenyament de Llengües
+SBV002|1|1|Obligatòria|Socioconstructivisme, Estils d'Aprenentatge i Autonomia
+SBV003|1|1|Obligatòria|Competència Digital i Multimodalitat
+SBV004|1|1|Obligatòria|Tècniques d'Autoconeixement, Gestió i Comunicació de les Emocions
+SBV005|1|1|Obligatòria|Anàlisi del Discurs i Tipologia Textual
+SBV006|1|1|Obligatòria|Els Discursos de la Comunicació Intercultural
+SBV007|1|1|Obligatòria|Ensenyament-Aprenentatge de Llengües en Contextos Multilingües
+SBV008|1|1|Obligatòria|La Variació Lingüística. Usos i Varietats de la Llengua
+SBV009|1|2|Optativa|Ensenyament del Català com a Llengua Estrangera
+SBV010|1|2|Optativa|Ensenyament de l'Espanyol com a Llengua Estrangera
+SBV011|1|2|Optativa|Textos Literaris en l'Ensenyament de Llengües
+SBV012|1|2|Optativa|Història Social de les Llengües i Literatures
+SBV013|1|2|Optativa|Pragmàtica i Comunicació Intercultural en Llengua Francesa
+SBV014|1|2|Optativa|Pragmàtica i Comunicació Intercultural en Llengua Anglesa
+SBV015|1|2|Optativa|Pragmàtica i Comunicació Intercultural en Llengua Alemanya
+SBV016|1|2|Optativa|Pragmàtica i Comunicació Intercultural en Llengua Italiana
+SBV017|1|2|Projecte final|Treball de Final de Màster

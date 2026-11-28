@@ -1,0 +1,9 @@
+SRV001|1|1|Obligatòria|Dret Constitucional i Integració Europea
+SRV003|1|1|Obligatòria|Dret Civil
+SRV004|1|1|Obligatòria|Dret Administratiu
+SRV005|1|1|Obligatòria|Dret Laboral
+SRV007|1|2|Obligatòria|Dret Tributari
+SRV008|1|2|Obligatòria|Dret Mercantil i Comptabilitat
+SRV009|1|2|Obligatòria|Exercici de la Professió
+SRV010|1|2|Pràctiques|Pràctiques Acadèmiques Externes
+SRV011|1|Anual|Projecte final|Treball de Final de Màster

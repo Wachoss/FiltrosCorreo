@@ -1,0 +1,30 @@
+EC2401|1|1|Formació bàsica|Introducció a la Comptabilitat
+EC2402|1|1|Formació bàsica|Fonaments de Direcció d'Empreses
+EC2403|1|1|Formació bàsica|Introducció a les Operacions Financeres
+EC2404|1|1|Formació bàsica|Introducció a la Microeconomia
+EC2405|1|1|Formació bàsica|Matemàtiques
+EC2406|1|2|Formació bàsica|Fonaments de Màrqueting
+EC2407|1|2|Formació bàsica|Introducció a la Macroeconomia
+EC2408|1|2|Formació bàsica|Mètodes Quantitatius
+EC2409|1|2|Formació bàsica|Introducció a les Finances Corporatives
+EC2410|1|2|Formació bàsica|Creativitat i Iniciativa Emprenedora
+EC2411|2|1|Obligatòria|Introducció al Dret Civil i Mercantil
+EC2412|2|1|Obligatòria|Matemàtiques per a l'Economia
+EC2413|2|1|Obligatòria|Introducció a la Teoria de Jocs
+EC2414|2|1|Obligatòria|Fonaments d'Econometria
+EC2415|2|1|Obligatòria|Macroeconomia
+EC2416|2|2|Obligatòria|Dret Mercantil i Tributari de Societats
+EC2417|2|2|Obligatòria|Història Econòmica
+EC2418|2|2|Obligatòria|Anàlisi Bàsica d'Estats Financers
+EC2419|2|2|Obligatòria|Microeconomia
+EC2420|2|2|Obligatòria|Econometria
+EC2421|3|1|Obligatòria|Economia del Sector Públic
+EC2422|3|1|Obligatòria|Teoria Microeconòmica
+EC2423|3|1|Obligatòria|Teoria Macroeconòmica
+EC2424|3|1|Obligatòria|Econometria de Sèries Temporals
+EC2425|3|1|Obligatòria|Història Econòmica d'Espanya
+EC2426|3|2|Obligatòria|Tècniques de Predicció i Big Data
+EC2427|3|2|Obligatòria|Sistema Fiscal
+EC2428|3|2|Obligatòria|Economia Monetària i Bancària
+EC2429|3|2|Obligatòria|Economia Industrial
+EC2430|3|2|Obligatòria|Economia Internacional

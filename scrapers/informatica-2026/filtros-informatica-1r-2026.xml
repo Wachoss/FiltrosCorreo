@@ -1,0 +1,117 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns='http://www.w3.org/2005/Atom' xmlns:apps='http://schemas.google.com/apps/2006'>
+  <title>Mail Filters</title>
+  <id>tag:mail.google.com,2008:filters:1</id>
+  <updated>2026-11-04T10:08:34Z</updated>
+  <author><name>Filtros de correo</name><email></email></author>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:1</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2601"/>
+    <apps:property name='label' value="1º año/1º Semestre/Álgebra Lineal - 2601"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:2</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2602"/>
+    <apps:property name='label' value="1º año/1º Semestre/Herramientas de Programación - 2602"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:3</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2603"/>
+    <apps:property name='label' value="1º año/1º Semestre/Programación I - 2603"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:4</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2604"/>
+    <apps:property name='label' value="1º año/2º Semestre/Fundamentos de Computadores - 2604"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:5</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2605"/>
+    <apps:property name='label' value="1º año/2º Semestre/Derecho de las Tecnologías de la Información y las Comunicaciones - 2605"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:6</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2606"/>
+    <apps:property name='label' value="1º año/2º Semestre/Matemática Discreta - 2606"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:7</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2610"/>
+    <apps:property name='label' value="1º año/2º Semestre/Programación II - 2610"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:8</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2611"/>
+    <apps:property name='label' value="1º año/1º Semestre/Cálculo - 2611"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:9</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2612"/>
+    <apps:property name='label' value="1º año/2º Semestre/Estadística - 2612"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+  <entry>
+    <category term='filter'></category>
+    <title>Mail Filter</title>
+    <id>tag:mail.google.com,2008:filter:10</id>
+    <updated>2026-11-04T10:08:34Z</updated>
+    <content></content>
+    <apps:property name='subject' value="EI2616"/>
+    <apps:property name='label' value="1º año/1º Semestre/Electrónica - 2616"/>
+    <apps:property name='sizeOperator' value='s_sl'/>
+    <apps:property name='sizeUnit' value='s_smb'/>
+  </entry>
+</feed>

@@ -1,0 +1,7 @@
+SIY001|1|1|Obligatòria|Cromatografia de Gasos i Espectrometria de Masses
+SIY002|1|1|Obligatòria|Cromatografia de Líquids
+SIY003|1|1|Obligatòria|Tècniques de Tractament de Mostres
+SIY004|1|1|Obligatòria|Aplicacions de les Tècniques Cromatogràfiques
+SIY005|1|1|Obligatòria|Gestió de Qualitat en el Laboratori Analític
+SIY006|1|1|Obligatòria|Pràctiques de Laboratori
+SIY009|1|2|Projecte final|Treball de Final de Màster

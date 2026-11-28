@@ -1,0 +1,38 @@
+AE1011|2|1|Formació bàsica|Estadística
+AE1012|2|1|Obligatòria|Comptabilitat Financera
+AE1013|2|1|Obligatòria|Direcció Financera
+AE1014|2|1|Obligatòria|Direcció d'Empreses
+AE1015|2|1|Obligatòria|Macroeconomia
+AE1016|2|2|Obligatòria|Anàlisi d'Estats Financers
+AE1017|2|2|Obligatòria|Economia Espanyola i Mundial
+AE1018|2|2|Obligatòria|Fonaments de Màrqueting
+AE1019|2|2|Obligatòria|Mètodes Quantitatius
+AE1020|2|2|Obligatòria|Microeconomia
+AE1021|3|1|Obligatòria|Fonaments d'Econometria
+AE1022|3|1|Obligatòria|Anglès per a l'Empresa
+AE1023|3|1|Obligatòria|Comptabilitat de Costos
+AE1024|3|1|Obligatòria|Anàlisi i Formulació d'Estratègies Empresarials
+AE1025|3|1|Obligatòria|Màrqueting Operatiu
+AE1026|3|2|Obligatòria|Dret Mercantil i Tributari de Societats
+AE1027|3|2|Obligatòria|Investigació de Mercats
+AE1028|3|2|Obligatòria|Direcció de Recursos Humans
+AE1029|3|2|Obligatòria|Direcció d'Operacions
+AE1030|3|2|Obligatòria|Implantació d'Estratègies Empresarials
+AE1031|4|1|Obligatòria|Tècniques de Vendes
+AE1032|4|1|Obligatòria|Disseny i Canvi Organitzatiu
+AE1033|4|1|Optativa|Gestió de Canals de Distribució
+AE1034|4|1|Optativa|Màrqueting Social i Polític
+AE1035|4|1|Optativa|Direcció de Vendes
+AE1036|4|1|Optativa|Promoció Comercial
+AE1037|4|1|Optativa|Màrqueting Internacional
+AE1038|4|1|Optativa|Comportament Organitzatiu
+AE1039|4|1|Optativa|Gestió de la Qualitat
+AE1040|4|1|Optativa|Creació d'Empreses
+AE1041|4|1|Optativa|Direcció de la Innovació en l'Empresa
+AE1042|4|1|Optativa|Dinamització de Recursos Humans
+AE1043|4|1|Optativa|Anàlisi Industrial i Xarxes d'Empreses
+AE1044|4|1|Optativa|Sociologia de l'Empresa
+AE1046|4|2|Obligatòria|Migracions i Globalització
+AE1047|4|2|Obligatòria|Gestió de Sistemes d'Informació en Organitzacions
+AE1048|4|2|Pràctiques|Pràctiques Externes
+AE1049|4|2|Projecte final|Treball de Final de Grau

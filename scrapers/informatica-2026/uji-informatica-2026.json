@@ -1,0 +1,133 @@
+{
+  "universidad": {
+    "id": "uji",
+    "nombre": "Universitat Jaume I",
+    "dominioCorreo": "uji.es"
+  },
+  "cursoAcademico": "2026/2027",
+  "actualizado": "2026-11-03",
+  "estudios": [
+    {
+      "id": "269",
+      "tipo": "grado",
+      "nombre": {
+        "va": "Grau en Enginyeria Informàtica",
+        "es": "Grado en Ingeniería Informática",
+        "en": "Bachelor's Degree in Computer Engineering"
+      },
+      "plan": "Pla de 2026 (Estudiantat de 1r curs)",
+      "asignaturas": [
+        {
+          "codigo": "EI2601",
+          "nombre": {
+            "va": "Àlgebra Lineal",
+            "es": "Álgebra Lineal",
+            "en": "Linear Algebra"
+          },
+          "curso": 1,
+          "semestre": "1",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2602",
+          "nombre": {
+            "va": "Eines de Programació",
+            "es": "Herramientas de Programación",
+            "en": "Programming Tools"
+          },
+          "curso": 1,
+          "semestre": "1",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2603",
+          "nombre": {
+            "va": "Programació I",
+            "es": "Programación I",
+            "en": "Programming I"
+          },
+          "curso": 1,
+          "semestre": "1",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2604",
+          "nombre": {
+            "va": "Fonaments de Computadors",
+            "es": "Fundamentos de Computadores",
+            "en": "Computer Fundamentals"
+          },
+          "curso": 1,
+          "semestre": "2",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2605",
+          "nombre": {
+            "va": "Dret de les Tecnologies de la Informació i les Comunicacions",
+            "es": "Derecho de las Tecnologías de la Información y las Comunicaciones",
+            "en": "Information and Communication Technology Law"
+          },
+          "curso": 1,
+          "semestre": "2",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2606",
+          "nombre": {
+            "va": "Matemàtica Discreta",
+            "es": "Matemática Discreta",
+            "en": "Discrete Mathematics"
+          },
+          "curso": 1,
+          "semestre": "2",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2610",
+          "nombre": {
+            "va": "Programació II",
+            "es": "Programación II",
+            "en": "Programming II"
+          },
+          "curso": 1,
+          "semestre": "2",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2611",
+          "nombre": {
+            "va": "Càlcul",
+            "es": "Cálculo",
+            "en": "Calculus"
+          },
+          "curso": 1,
+          "semestre": "1",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2612",
+          "nombre": {
+            "va": "Estadística",
+            "es": "Estadística",
+            "en": "Statistics"
+          },
+          "curso": 1,
+          "semestre": "2",
+          "tipo": "basica"
+        },
+        {
+          "codigo": "EI2616",
+          "nombre": {
+            "va": "Electrònica",
+            "es": "Electrónica",
+            "en": "Electronics"
+          },
+          "curso": 1,
+          "semestre": "1",
+          "tipo": "basica"
+        }
+      ]
+    }
+  ]
+}

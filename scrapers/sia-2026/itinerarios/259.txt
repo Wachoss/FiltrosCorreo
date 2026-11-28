@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/259/itinerarios, 2026-11-05)
+mencio|Scriptwriting and Directing|CA2519,CA2531,CA2534,CA2535,CA2536,CA2537,CA2542,CA2543
+mencio|New Format Design|CA2522,CA2530,CA2533,CA2538,CA2539,CA2540,CA2541,CA2544

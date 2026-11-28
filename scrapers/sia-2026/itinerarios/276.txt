@@ -1,0 +1,2 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/276/itinerarios, 2026-11-05)
+mencio|Menció Dual|EQ2629,EQ2631,EQ2634,EQ2636,EQ2637,EQ2638,EQ2639,EQ2641,EQ2642,EQ2643,EQ2644,EQ2645

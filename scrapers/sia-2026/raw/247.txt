@@ -1,0 +1,29 @@
+HP2401|1|Anual|Formació bàsica|Història de l'Edat Mitjana
+HP2402|1|Anual|Formació bàsica|Territori, Patrimoni i Paisatge
+HP2403|1|1|Formació bàsica|Patrimoni Natural: Geografia General Física
+HP2404|1|1|Formació bàsica|Història de les Grans Civilitzacions del Món Antic
+HP2405|1|1|Formació bàsica|Ètica Professional
+HP2406|1|1|Formació bàsica|Prehistòria Universal
+HP2407|1|2|Obligatòria|Patrimoni Urbà i Arquitectònic del Món Clàssic al Neoclassicisme
+HP2408|1|2|Obligatòria|Introducció a l'Arqueologia
+HP2409|1|2|Obligatòria|Cànon Literari i Història de la Cultura
+HP2410|2|1|Obligatòria|Patrimoni Geogràfic d'Espanya
+HP2411|2|1|Formació bàsica|Pensament Feminista
+HP2412|2|1|Formació bàsica|Història Moderna
+HP2413|2|1|Obligatòria|Estètica i Teoria del Gust
+HP2414|2|1|Obligatòria|Patrimoni Prehistòric de la Península Ibèrica
+HP2415|2|2|Formació bàsica|Història Global Contemporània
+HP2416|2|2|Obligatòria|Les Arts Visuals a l'Europa Moderna (Segles XVI-XX)
+HP2417|2|2|Obligatòria|Retòrica i Estratègies del Discurs
+HP2418|2|2|Obligatòria|Filosofia de la Globalització
+HP2419|2|2|Obligatòria|Arquitectura Moderna i Contemporània, Urbanisme i Patrimoni Immaterial
+HP2420|3|1|Obligatòria|La Formació Medieval dels Regnes Ibèrics (Segles V-XV)
+HP2421|3|1|Obligatòria|Geografia del País Valencià
+HP2422|3|1|Obligatòria|Gestió i Conservació del Patrimoni Prehistòric i Arqueològic
+HP2423|3|1|Obligatòria|Història d'Espanya en el Segle XIX
+HP2424|3|1|Obligatòria|Història Política i Social de l'Espanya Moderna
+HP2425|3|2|Obligatòria|Patrimoni de l'Espanya Antiga
+HP2426|3|2|Obligatòria|Gestió i Conservació del Patrimoni Escrit: Arxius i Biblioteques
+HP2427|3|2|Obligatòria|Gènere i Imatge en la Història
+HP2428|3|2|Obligatòria|Gestió del Patrimoni Rural i Urbà
+HP2429|3|2|Obligatòria|Història d'Espanya en el Segle XX

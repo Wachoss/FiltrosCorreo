@@ -1,0 +1,40 @@
+GA1201|1|1|Formació bàsica|Introducció a la Comptabilitat
+GA1202|1|1|Formació bàsica|Introducció a la Sociologia
+GA1203|1|1|Formació bàsica|Introducció al Dret
+GA1204|1|1|Formació bàsica|Organització d'Empreses
+GA1205|1|1|Formació bàsica|Principis d'Economia
+GA1206|1|2|Formació bàsica|Introducció a l'Estadística
+GA1207|1|2|Formació bàsica|Economia Pública
+GA1208|1|2|Formació bàsica|Noves Tecnologies de la Informació i la Comunicació
+GA1209|1|2|Formació bàsica|Introducció al Dret Constitucional
+GA1210|1|2|Obligatòria|Dret Administratiu. Sistematització, Fonts i Organització
+GA1211|2|1|Formació bàsica|Anglès Aplicat a la Gestió i Administració Pública
+GA1212|2|1|Obligatòria|Ordenament Constitucional i Drets Fonamentals
+GA1213|2|1|Obligatòria|Dret Administratiu General
+GA1214|2|1|Obligatòria|Comptabilitat Pública
+GA1215|2|1|Obligatòria|Tècniques d'Anàlisi Social en Gestió i Administració Pública
+GA1216|2|2|Obligatòria|Estadística Aplicada a la Gestió i Administració Pública
+GA1217|2|2|Obligatòria|Protecció Jurídica dels Ciutadans enfront de l'Administració
+GA1218|2|2|Obligatòria|Poders i Organització Territorial de l'Estat
+GA1219|2|2|Obligatòria|European Economy
+GA1220|2|2|Obligatòria|Sistemes d'Informació en les Administracions Públiques
+GA1221|3|1|Obligatòria|Informació i Tècniques Documentals per a la Gestió i Administració Pública
+GA1222|3|1|Obligatòria|Mitjans i Béns de les Administracions Públiques
+GA1223|3|1|Obligatòria|Hisenda Pública
+GA1224|3|1|Obligatòria|Dret de la Unió Europea
+GA1225|3|1|Obligatòria|Reptes Actuals de l'Estat i de les Administracions Públiques
+GA1226|3|2|Obligatòria|Polítiques de Desenvolupament Local i Regional
+GA1227|3|2|Obligatòria|Activitat Administrativa
+GA1228|3|2|Obligatòria|Gestió de Recursos Humans
+GA1229|3|2|Obligatòria|Gestió Economicofinancera
+GA1230|3|2|Obligatòria|Gestió Pressupostària
+GA1231|4|1|Obligatòria|Dret del Treball i de la Seguretat Social en l'Administració Pública
+GA1232|4|1|Obligatòria|Dret Urbanístic, del Medi Ambient i de l'Habitatge
+GA1233|4|1|Optativa|Hisendes Territorials
+GA1234|4|1|Optativa|El Règim Jurídic Privat de l'Empresa Pública
+GA1235|4|1|Optativa|Estructures i Polítiques Socials a Espanya i a la Unió Europea
+GA1238|4|1|Optativa|Dret Autonòmic Valencià
+GA1239|4|2|Obligatòria|Gestió de la Qualitat en les Administracions Públiques
+GA1240|4|2|Obligatòria|Bones Pràctiques en el Desenvolupament Local
+GA1241|4|2|Pràctiques|Pràctiques Externes
+GA1242|4|2|Projecte final|Treball de Final de Grau

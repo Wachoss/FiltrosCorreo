@@ -1,0 +1,12 @@
+SCB001|1|1|Obligatòria|Treball i Salut Ocupacional
+SCB002|1|1|Obligatòria|Psicologia dels Recursos Humans i Salut Ocupacional
+SCB003|1|1|Obligatòria|Psicologia Organitzacional Positiva
+SCB005|1|1|Obligatòria|Tècniques de Gestió de Recursos Humans
+SCB006|1|1|Obligatòria|Pràctiques Organitzacionals Saludables
+SCB007|1|1|Obligatòria|Intervenció Psicosocial en el Treball
+SCB008|1|2|Optativa|Psicologia del Coaching
+SCB009|1|2|Optativa|Gestió per Competències d'Ocupabilitat
+SCB010|1|2|Optativa|Intervenció en Igualtat d'Oportunitats
+SCB011|1|2|Pràctiques|Pràctiques Acadèmiques Externes
+SCB013|1|2|Projecte final|Treball de Final de Màster
+SCB014|1|2|Optativa|Tècniques d'Investigació en Salut Mental en el Treball

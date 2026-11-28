@@ -1,0 +1,14 @@
+SJP001|1|1|Obligatòria|Fonaments de les Tècniques de Millora de les Condicions de Treball
+SJP002|1|1|Obligatòria|Altres Actuacions en Matèria de Prevenció de Riscos Laborals
+SJP003|1|1|Obligatòria|Àmbit Jurídic de la Prevenció
+SJP004|1|1|Obligatòria|Gestió de la Prevenció de Riscos Laborals
+SJP005|1|1|Obligatòria|Introducció a la Seguretat en el Treball
+SJP006|1|1|Obligatòria|Introducció a la Higiene Industrial
+SJP007|1|1|Obligatòria|Introducció a l'Ergonomia i Psicosociologia Aplicada
+SJP008|1|2|Obligatòria|Seguretat en el Treball
+SJP009|1|2|Obligatòria|Ergonomia i Psicosociologia Aplicada
+SJP010|1|2|Obligatòria|Higiene Industrial
+SJP011|2|1|Obligatòria|Tècniques Afins
+SJP012|2|1|Obligatòria|Medicina del Treball
+SJP013|2|1|Pràctiques|Pràctiques Acadèmiques Externes
+SJP014|2|1|Projecte final|Treball Final de Màster

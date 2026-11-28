@@ -1,0 +1,10 @@
+MT2601|1|1|Formació bàsica|Àlgebra Lineal I
+MT2602|1|1|Formació bàsica|Eines de Programació
+MT2603|1|1|Obligatòria|Programació I
+MT2604|1|2|Formació bàsica|Fonaments de Computadors
+MT2605|1|1|Formació bàsica|Anàlisi Matemàtic I
+MT2606|1|1|Formació bàsica|Matemàtica Discreta
+MT2607|1|2|Formació bàsica|Geometria Afí i Projectiva
+MT2608|1|2|Formació bàsica|Anàlisi Matemàtic II
+MT2609|1|2|Formació bàsica|Introducció a l'Anàlisi Numèrica
+MT2610|1|2|Obligatòria|Programació II

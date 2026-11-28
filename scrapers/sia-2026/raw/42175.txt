@@ -1,0 +1,20 @@
+SJA001|1|1|Obligatòria|Disseny de Màquines
+SJA002|1|1|Obligatòria|Anàlisi i Disseny de Processos Químics
+SJA003|1|1|Obligatòria|Electrònica Industrial i Instrumentació
+SJA004|1|1|Obligatòria|Direcció d'Empreses
+SJA005|1|1|Obligatòria|Selecció de Materials i Tractaments Superficials per Aplicacions Tecnològiques
+SJA006|1|1|Obligatòria|Instal·lacions de Fluids i Màquines Hidràuliques
+SJA007|1|1|Obligatòria|Disseny Energètic de Màquines i Instal·lacions Tèrmiques
+SJA008|1|2|Obligatòria|Generació i Distribució d'Energia Elèctrica
+SJA009|1|2|Obligatòria|Construcció i Arquitectura Industrial
+SJA010|1|2|Obligatòria|Automatització i Control Avançat de Processos
+SJA011|1|2|Obligatòria|Sistemes Integrats de Fabricació
+SJA012|1|2|Obligatòria|Direcció de la Innovació Tecnològica
+SJA013|1|2|Obligatòria|Prevenció de Riscos, Certificacions i Auditories
+SJA014|1|2|Obligatòria|Enginyeria del Transport
+SJA015|2|1|Obligatòria|Fonaments de Comptabilitat i Dret
+SJA016|2|1|Obligatòria|Disseny i Gestió de Sistemes de Producció
+SJA017|2|1|Obligatòria|Direcció de Projectes
+SJA018|2|1|Obligatòria|Ampliació d'Instal·lacions Elèctriques
+SJA019|2|1|Obligatòria|Instal·lacions de Climatització
+SJA021|2|1|Projecte final|Treball de Final de Màster

@@ -1,0 +1,52 @@
+MP1802|1|1|Obligatòria|Llengua Espanyola
+MP1805|1|1|Obligatòria|Llengua Anglesa
+MP1807|1|1|Formació bàsica|Teoria de l'Educació (Educació)
+MP1808|1|2|Formació bàsica|Sociologia de l'Educació (Sociologia)
+MP1809|1|2|Formació bàsica|Història de l'Educació (Història)
+MP1843|1|2|Obligatòria|Estratègies d'Aprenentatge de la Llengua Catalana I
+MP1846|1|1|Formació bàsica|Organització Educativa
+MP1849|1|1|Obligatòria|Fonaments de la Motricitat i les seues Implicacions Educatives en Educació Primària
+MP1850|1|2|Formació bàsica|Didàctica i Desenvolupament Curricular
+MP1851|1|2|Formació bàsica|Psicologia de l'Educació i del Desenvolupament en l'Educació Primària (Psicologia)
+MP1806|2|2|Obligatòria|Didàctica de les Matemàtiques I
+MP1810|2|1|Obligatòria|Didàctica de l'Educació Física
+MP1812|2|2|Formació bàsica|Educació per a la Diversitat (Educació)
+MP1816|2|1|Obligatòria|Música
+MP1847|2|Anual|Pràctiques|Pràcticum I
+MP1848|2|1|Obligatòria|Didàctica de la Llengua Espanyola
+MP1855|2|2|Formació bàsica|Tecnologies de la Informació i la Comunicació en Educació (Educació)
+MP1860|2|1|Formació bàsica|Dificultats d'Aprenentatge en Educació Primària
+MP1861|2|2|Formació bàsica|Trastorns del Desenvolupament (Psicologia)
+MP1817|3|1|Obligatòria|Didàctica de la Física i Química
+MP1822|3|1|Obligatòria|Didàctica de l'Expressió Musical en Educació Primària
+MP1823|3|2|Obligatòria|Didàctica de les Ciències Socials: Geografia
+MP1844|3|2|Optativa|Estratègies d'Aprenentatge de la Llengua Catalana II
+MP1852|3|Anual|Pràctiques|Pràcticum II
+MP1854|3|2|Optativa|Religió, Cultura i Valors
+MP1862|3|Anual|Obligatòria|Didàctica de les Matemàtiques II
+MP1863|3|1|Obligatòria|Introducció a la Didàctica de la Llengua Anglesa
+MP1864|3|2|Obligatòria|Creativitat i Didàctica de les Arts Visuals
+MP1865|3|2|Optativa|Agrupacions Instrumentals
+MP1866|3|2|Optativa|Iniciació Esportiva en Educació Primària
+MP1867|3|2|Optativa|Didàctica de les Habilitats Lingüístiques en Llengua Anglesa
+MP1818|4|2|Obligatòria|Didàctica de les Ciències Naturals
+MP1824|4|1|Obligatòria|Didàctica de les Ciències Socials: Història
+MP1829|4|1|Optativa|El Laboratori Escolar en Ciències
+MP1830|4|1|Optativa|Formes de Vida i Paisatges Històrics
+MP1834|4|2|Obligatòria|Didàctica de la Llengua i la Literatura Catalana
+MP1837|4|2|Optativa|Taller de Matemàtiques
+MP1840|4|Anual|Projecte final|Treball de Final de Grau
+MP1853|4|1|Optativa|Taller de Ceràmica Artística per a Educació Primària
+MP1856|4|Anual|Pràctiques|Pràcticum III (Educació Primària)
+MP1857|4|Anual|Pràctiques|Pràcticum III (Menció Música)
+MP1858|4|Anual|Pràctiques|Pràcticum III (Menció Educació Física)
+MP1859|4|Anual|Pràctiques|Pràcticum III (Menció Anglés)
+MP1868|4|1|Obligatòria|Educació en Arts Visuals: Ensenyament i Aprenentatge Creatiu
+MP1869|4|1|Optativa|L'Aprenentatge de la Música en Educació Primària
+MP1870|4|1|Optativa|Activitat Física i Salut en Educació Primària
+MP1871|4|1|Optativa|Didàctica de la Competència Comunicativa en Llengua Anglesa
+MP1872|4|2|Optativa|Recursos de Didàctica de l'Educació Física per a Educació Primària
+MP1873|4|2|Optativa|Innovació Educativa des de la Investigació-Acció
+MP1874|4|2|Optativa|Innovació Educativa i Creació Artística en Arts Visuals
+MP1875|4|2|Optativa|Disseny de Tasques i Explotació de Recursos i Materials per l'Aula de Llengua Anglesa
+MP1876|4|2|Optativa|Música i Noves Tecnologies

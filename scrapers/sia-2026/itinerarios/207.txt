@@ -1,0 +1,10 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/207/itinerarios, 2026-11-05)
+itinerari|Traducció Científica i Tècnica (Anglès - Català)|TI0925,TI0939,TI0951,TI0960,TI0961,TI0973
+itinerari|Traducció Literària (Anglès - Català)|TI0925,TI0943,TI0951,TI0960,TI0963,TI0975
+itinerari|Traducció Audiovisual (Anglès - Català)|TI0925,TI0933,TI0952,TI0960,TI0965,TI0977
+itinerari|Traducció Jurídica i Econòmica (Anglès - Català)|TI0925,TI0941,TI0955,TI0960,TI0969,TI0981
+itinerari|Traducció Científica i Tècnica (Anglès - Espanyol)|TI0925,TI0940,TI0951,TI0960,TI0962,TI0974
+itinerari|Traducció Literària (Anglès - Espanyol)|TI0925,TI0944,TI0951,TI0960,TI0964,TI0976
+itinerari|Traducció Audiovisual (Anglès - Espanyol)|TI0925,TI0934,TI0952,TI0960,TI0966,TI0978
+itinerari|Interpretació i Mediació Intercultural (Anglès - Espanyol)|TI0925,TI0930,TI0954,TI0960,TI0968,TI0980
+itinerari|Traducció Jurídica i Econòmica (Anglès - Espanyol)|TI0925,TI0942,TI0956,TI0960,TI0970,TI0982

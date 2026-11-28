@@ -1,0 +1,21 @@
+SJM111|1|1|Obligatòria|Treball Coordinat de Disseny i Innovació
+SJM112|1|1|Obligatòria|Innovació i Patents
+SJM113|1|1|Obligatòria|Disseny Conceptual Assistit per Ordinador
+SJM114|1|1|Obligatòria|Selecció de Materials i Processos
+SJM115|1|1|Obligatòria|Treball de Disseny Conceptual
+SJM121|1|1|Obligatòria|Fabricació Assistida per Ordinador
+SJM122|1|1|Obligatòria|Disseny Assistit per Ordinador
+SJM123|1|1|Obligatòria|Enginyeria Assistida per Ordinador
+SJM211|1|2|Optativa|Especificació Geomètrica de Producte
+SJM212|1|2|Optativa|Fabricació Additiva i Enginyeria Inversa
+SJM213|1|2|Optativa|Ecodisseny i Disseny Circular
+SJM221|1|2|Optativa|Tendències i Identitat Corporativa
+SJM222|1|2|Optativa|Visualització i Renderització 3D
+SJM223|1|2|Optativa|Modelatge 3D de Superfícies Orgàniques
+SJM311|1|2|Optativa|Seguretat i Ergonomia de Màquines
+SJM312|1|2|Optativa|Transmissions i Sistemes de Guiatge en Maquinària
+SJM313|1|2|Optativa|Disseny de Mecanismes
+SJM321|1|2|Optativa|Automatització de Màquines
+SJM322|1|2|Optativa|Selecció i Control d'Accionaments Elèctrics
+SJM323|1|2|Optativa|Accionaments Pneumàtics i Hidràulics
+SJM411|1|2|Projecte final|Treball de Final de Màster

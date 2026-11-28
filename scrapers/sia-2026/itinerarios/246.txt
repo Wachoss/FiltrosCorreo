@@ -1,0 +1,3 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/246/itinerarios, 2026-11-05)
+itinerari|Direcció i gestió d'empreses turístiques|TU2338,TU2339,TU2364,TU2365,TU2366
+itinerari|Gestió Pública del Turisme|TU2337,TU2360,TU2361,TU2362,TU2363

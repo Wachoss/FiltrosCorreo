@@ -1,0 +1,12 @@
+SJR001|1|1|Obligatòria|Instal·lacions de Fluids i Màquines Hidràuliques
+SJR002|1|1|Obligatòria|Anàlisi i Disseny de Processos Químics
+SJR003|1|1|Obligatòria|Sistemes Integrats de Fabricació
+SJR004|1|1|Obligatòria|Disseny Mecànic de Maquinària i Sistemes de Manutenció Industrial
+SJR005|1|1|Obligatòria|Generació, Distribució i Utilització de l'Energia Elèctrica
+SJR006|1|1|Obligatòria|Direcció d'Empreses, Innovació i Comptabilitat
+SJR007|1|2|Obligatòria|Riscos, Certificacions i Auditories
+SJR008|1|2|Obligatòria|Construcció i Arquitectura Industrial
+SJR009|1|2|Obligatòria|Disseny i Gestió de Sistemes de Producció
+SJR010|1|2|Obligatòria|Direcció de Projectes
+SJR011|1|2|Obligatòria|Disseny Energètic de Màquines i Instal·lacions Tèrmiques
+SJR012|1|2|Obligatòria|Instrumentació i Control Avançat de Processos

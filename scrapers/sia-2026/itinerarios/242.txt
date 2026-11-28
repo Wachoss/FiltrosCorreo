@@ -1,0 +1,4 @@
+# tipo|nombre|codigos (fuente: /2026/estudio/242/itinerarios, 2026-11-05)
+itinerari|Disseny Funcional i Tècnic|DI2032,DI2033,DI2034,DI2036,DI2037,DI2045
+itinerari|Disseny per a Entorn i Ús|DI2032,DI2038,DI2039,DI2040,DI2043,DI2046
+itinerari|Disseny Creatiu i Experimental|DI2032,DI2035,DI2038,DI2041,DI2042,DI2044
