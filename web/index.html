@@ -27,12 +27,16 @@
   <main class="pagina">
     <!-- Pantalla 1: elegir universidad (se rellena desde data/universidades.json) -->
     <div class="selector" id="pantalla-universidad" hidden>
-      <section class="intro">
-        <h1>¿En qué <mark>universidad</mark> estudias?</h1>
-        <p>Elige la tuya para ver sus titulaciones.</p>
-        <div class="pastillas pastillas--columna universidades" id="opciones-universidad" role="radiogroup" aria-label="Universidad"></div>
-        <p class="paso__nota">De momento solo está la UJI. Iremos añadiendo más.</p>
-        <button type="button" class="boton selector__continuar" id="btn-continuar">Continuar</button>
+      <section class="intro intro--portada">
+        <p class="portada__etiqueta">Proyecto de estudiantes · gratis · sin cuentas</p>
+        <h1>Tu correo de la uni, <mark>ordenado por asignaturas</mark>.</h1>
+        <p class="portada__texto">Elige tu titulación y descarga un archivo de filtros de Gmail: cada correo que lleve el código de una asignatura en el asunto irá solo a su etiqueta.</p>
+        <div class="caja-universidad">
+          <h2 class="caja-universidad__titulo">¿En qué universidad estudias?</h2>
+          <div class="pastillas pastillas--columna universidades" id="opciones-universidad" role="radiogroup" aria-label="Universidad"></div>
+          <p class="paso__nota">De momento solo está la UJI. Iremos añadiendo más.</p>
+          <button type="button" class="boton selector__continuar" id="btn-continuar">Continuar</button>
+        </div>
       </section>
       <!-- Mapa decorativo (solo en pantallas grandes): no se puede tocar, solo marca la universidad elegida -->
       <figure class="mapa" aria-hidden="true">
@@ -43,6 +47,11 @@
           <text class="mapa__ciudad" id="mapa-ciudad" x="0" y="0"></text>
         </svg>
       </figure>
+      <ol class="rapidos" aria-label="Cómo funciona">
+        <li><strong>Elige</strong> tu titulación, tus cursos y las asignaturas que haces.</li>
+        <li><strong>Descarga</strong> un archivo <code>.xml</code>. Se genera en tu navegador: no se envía nada a ningún servidor.</li>
+        <li><strong>Importa</strong> el archivo en Gmail y listo: una etiqueta por asignatura, ordenadas por curso y semestre.</li>
+      </ol>
     </div>
 
     <!-- Pantalla 2: el flujo de siempre -->
@@ -138,12 +147,15 @@
         </li>
       </ol>
     </section>
+    <div class="notas">
+      <p id="pie-datos"></p>
+      <p>Los nombres en castellano e inglés son traducciones propias. Si ves un error, compruébalo en la web oficial de tu universidad.</p>
+    </div>
     </div>
   </main>
 
   <footer class="pie">
-    <p id="pie-datos"></p>
-    <p>Los nombres en castellano e inglés son traducciones propias. Si ves un error, compruébalo en la web oficial de tu universidad.</p>
+    <p class="pie__creditos">Hecho por <strong>Daniel "Santos" Martín</strong> · <a href="https://www.linkedin.com/in/daniel-martin-s/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/Wachoss/FiltrosCorreo" target="_blank" rel="noopener noreferrer">Código en GitHub</a></p>
     <p class="navegador solo-retro" aria-hidden="true">Mejor visto con Netscape Navigator a 800x600</p>
   </footer>
   </div>

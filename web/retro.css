@@ -317,5 +317,21 @@
 [data-estilo="retro"] .universidad-actual strong { color: var(--r-texto); }
 [data-estilo="retro"] .mapa__tierra { fill: #c0c0c0; stroke: #000; }
 [data-estilo="retro"] .mapa__punto { fill: #f00; stroke: #fff; }
-[data-estilo="retro"] .mapa__ciudad { fill: #000; stroke: #fff; font: bold 14px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .mapa__ciudad { fill: #000; stroke: #fff; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
 [data-estilo="retro"] .selector__continuar { max-width: 200px; }
+
+/* Portada del selector */
+[data-estilo="retro"] .intro--portada { text-align: center; }
+[data-estilo="retro"] .intro--portada h1 { max-width: none; font-size: 40px; }
+[data-estilo="retro"] .portada__etiqueta { font: bold 12px Arial, Helvetica, sans-serif !important; color: var(--r-texto) !important; }
+[data-estilo="retro"] .portada__texto { margin-left: auto !important; margin-right: auto !important; }
+[data-estilo="retro"] .caja-universidad { margin-left: auto; margin-right: auto; text-align: left; background: var(--r-boton); border: 2px solid; border-color: #fff #808080 #808080 #fff; }
+[data-estilo="retro"] .caja-universidad__titulo { font: bold 15px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .rapidos { border-top: 4px double var(--r-raya); text-align: left; }
+[data-estilo="retro"] .rapidos li { font: 14px Arial, Helvetica, sans-serif; color: var(--r-texto); }
+[data-estilo="retro"] .rapidos li::before { font: bold 13px Arial, Helvetica, sans-serif; color: var(--r-rojo); }
+[data-estilo="retro"] .rapidos strong { color: inherit; }
+[data-estilo="retro"] .pie__creditos { font: 13px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .pie__creditos strong { color: inherit; }
+[data-estilo="retro"] .pie__creditos a { color: #00e; }
+[data-estilo="retro"] .notas { font: 12px Arial, Helvetica, sans-serif; color: var(--r-texto); text-align: center; border-top: 4px double var(--r-raya); padding-top: 12px; }
