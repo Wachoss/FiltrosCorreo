@@ -2,7 +2,9 @@
 // Interfaz: lee lo que elige el usuario, pinta la página y lanza la descarga.
 // La lógica de verdad está en datos.js (cargar/consultar) y generarXML.js (el XML).
 
-import { cargarUniversidades, cargarUniversidad, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
+import { cargarUniversidades, cargarUniversidad, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
+import { posicionEnMapa } from "./mapa.js";
+import { leerUniversidad, guardarUniversidad } from "./memoria.js";
 import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
 
 const IDIOMAS = [
@@ -25,6 +27,9 @@ const $ = (id) => document.getElementById(id);
 // Todo lo que el usuario ha elegido vive en este objeto. Cada vez que cambia
 // algo, se actualiza aquí y se vuelve a pintar. (En React esto será un useState.)
 const estado = {
+  universidades: [],    // lista de universidades disponibles
+  universidad: null,    // universidad elegida: { id, nombre, archivo }
+  seleccion: null,      // universidad marcada en el selector, antes de pulsar "Continuar"
   datos: null,          // JSON de la universidad
   categoria: "grado",   // grado, doble-grado o master
   titulacion: null,     // titulación elegida, con todos sus planes
@@ -40,22 +45,82 @@ const estado = {
 
 async function iniciar() {
   try {
-    const [uji] = await cargarUniversidades(); // de momento solo hay una
-    estado.datos = await cargarUniversidad(uji);
+    estado.universidades = await cargarUniversidades();
   } catch (error) {
-    $("lista-asignaturas").innerHTML =
-      `<p class="error">No se han podido cargar los datos. ${error.message}</p>`;
+    $("pantalla-universidad").hidden = false;
+    $("opciones-universidad").innerHTML =
+      `<p class="error">No se ha podido cargar la lista de universidades. ${escaparHTML(error.message)}</p>`;
     return;
   }
+
+  pintarUniversidades();
+  seleccionarUniversidad(estado.universidades[0]);
+  conectarEventos();
+
+  // Si ya elegiste universidad en otra visita, te lleva directo a ella.
+  const guardada = universidadPorId(estado.universidades, leerUniversidad());
+  if (guardada) await elegirUniversidad(guardada);
+  else mostrarPantalla("universidad");
+}
+
+/** Marca una universidad en el selector y mueve el punto del mapa a su ciudad. */
+function seleccionarUniversidad(universidad) {
+  estado.seleccion = universidad;
+  marcarPastilla("opciones-universidad", universidad.id);
+  const punto = $("mapa-punto");
+  const texto = $("mapa-ciudad");
+  if (!universidad.ciudad) { // universidad sin ubicación: mapa sin punto
+    punto.setAttribute("visibility", "hidden");
+    texto.textContent = "";
+    return;
+  }
+  const { x, y, alinear } = posicionEnMapa(universidad.lat, universidad.lon);
+  punto.setAttribute("cx", x);
+  punto.setAttribute("cy", y);
+  punto.setAttribute("visibility", "visible");
+  texto.setAttribute("x", alinear === "end" ? x - 14 : x + 14);
+  texto.setAttribute("y", y + 5);
+  texto.setAttribute("text-anchor", alinear);
+  texto.textContent = universidad.ciudad;
+}
+
+/** Enseña una de las dos pantallas: "universidad" o "filtros". */
+function mostrarPantalla(pantalla) {
+  $("pantalla-universidad").hidden = pantalla !== "universidad";
+  $("pantalla-filtros").hidden = pantalla !== "filtros";
+}
+
+/** Carga los datos de la universidad y pasa a la pantalla de filtros. */
+async function elegirUniversidad(universidad) {
+  try {
+    estado.datos = await cargarUniversidad(universidad);
+  } catch (error) {
+    guardarUniversidad(null); // por si el guardado apunta a algo roto
+    mostrarPantalla("universidad");
+    $("opciones-universidad").insertAdjacentHTML("afterend",
+      `<p class="error">No se han podido cargar los datos. ${escaparHTML(error.message)}</p>`);
+    return;
+  }
+  estado.universidad = universidad;
+  guardarUniversidad(universidad.id);
+  marcarPastilla("opciones-universidad", universidad.id);
+  $("universidad-actual").textContent = universidad.nombre;
 
   pintarCategorias();
   pintarIdiomas();
   elegirCategoria(estado.categoria);
-  conectarEventos();
+  mostrarPantalla("filtros");
 
   const { cursoAcademico, actualizado } = estado.datos;
   $("pie-datos").textContent =
     `Datos del curso ${cursoAcademico}, sacados de la web pública de la universidad el ${formatearFecha(actualizado)}.`;
+}
+
+/** Vuelve a la pantalla de universidades y olvida la elección guardada. */
+function cambiarUniversidad() {
+  guardarUniversidad(null);
+  seleccionarUniversidad(estado.universidad);
+  mostrarPantalla("universidad");
 }
 
 // ── Cambios de estado ───────────────────────────────────────────────────────
@@ -170,6 +235,12 @@ function seleccionadas() {
 }
 
 // ── Pintar ──────────────────────────────────────────────────────────────────
+
+function pintarUniversidades() {
+  $("opciones-universidad").innerHTML = estado.universidades
+    .map((u) => pastilla(u.id, escaparHTML(u.nombre)))
+    .join("");
+}
 
 function pintarCategorias() {
   // Solo se ofrecen las categorías que tienen algún estudio en los datos.
@@ -354,6 +425,13 @@ function nombreArchivo() {
 // ── Eventos ─────────────────────────────────────────────────────────────────
 
 function conectarEventos() {
+  $("opciones-universidad").addEventListener("click", (e) => {
+    const boton = e.target.closest("button");
+    if (boton) seleccionarUniversidad(universidadPorId(estado.universidades, boton.dataset.valor));
+  });
+  $("btn-continuar").addEventListener("click", () => elegirUniversidad(estado.seleccion));
+  $("btn-cambiar-universidad").addEventListener("click", cambiarUniversidad);
+
   $("opciones-categoria").addEventListener("click", (e) => {
     const boton = e.target.closest("button");
     if (boton) elegirCategoria(boton.dataset.valor);
