@@ -273,23 +273,6 @@ code { font-family: var(--mono); font-size: 0.92em; }
   cursor: pointer;
 }
 
-/* Desplegable pequeño del año de la etiqueta */
-.asig__curso {
-  padding: 3px 22px 3px 8px;
-  font: 400 13px var(--mono);
-  color: var(--tinta-suave);
-  background: transparent
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6'%3E%3Cpath d='M1 1l3.5 3.5L8 1' fill='none' stroke='%23888' stroke-width='1.3'/%3E%3C/svg%3E")
-    no-repeat right 7px center;
-  border: 1px solid var(--raya);
-  border-radius: 0;
-  appearance: none;
-  cursor: pointer;
-}
-.asig__curso:hover { border-color: var(--tinta); }
-.asig__curso:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
-/* Cuando el año no es el del plan, se nota: en tinta de acento */
-.asig__curso--movida { color: var(--acento); border-color: var(--acento); }
 .asig__casilla:hover .asig__nombre { color: var(--acento); }
 .asig__codigo { font: 400 13px var(--mono); color: var(--tinta-suave); }
 .asig__nombre { line-height: 1.35; }
@@ -444,7 +427,6 @@ code { font-family: var(--mono); font-size: 0.92em; }
   .asig input { grid-row: 1 / span 2; }
   .asig__codigo { font-size: 12px; line-height: 1.4; }
   /* El desplegable del año, más grande para que se acierte con el dedo */
-  .asig__curso { padding: 7px 24px 7px 9px; }
 
   /* Guía: el número a la izquierda en vez de encima, ocupa menos alto */
   .guia { margin-top: 56px; }

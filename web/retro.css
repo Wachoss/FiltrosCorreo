@@ -211,16 +211,6 @@
   border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
   appearance: auto;
 }
-[data-estilo="retro"] .asig__curso {
-  padding: 1px 2px;
-  font: 13px "Courier New", monospace;
-  color: var(--r-texto);
-  background: var(--r-ventana);
-  border: 2px solid;
-  border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
-  appearance: auto;
-}
-[data-estilo="retro"] .asig__curso--movida { color: var(--r-rojo); border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde); }
 
 /* Lista de asignaturas, a franjas */
 [data-estilo="retro"] .semestre__titulo {
