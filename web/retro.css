@@ -146,7 +146,7 @@
   [data-estilo="retro"] .cinta p { animation: none; padding-left: 8px; }
 }
 
-[data-estilo="retro"] .pagina { max-width: none; padding: 12px 18px 18px; }
+[data-estilo="retro"] .pagina { max-width: none; padding: 12px 28px 18px; }
 
 /* Título */
 [data-estilo="retro"] .intro { max-width: none; padding: 14px 0 8px; text-align: center; }
@@ -289,7 +289,7 @@
 [data-estilo="retro"] .formulario { background: transparent; }
 
 /* Pie */
-[data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 18px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
+[data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 28px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
 [data-estilo="retro"] .pie__enlaces { justify-content: center; font-size: 13px; }
 [data-estilo="retro"] .pie__enlaces a { color: #0000ee; }
 [data-estilo="retro"] .pie__enlaces a:visited { color: #551a8b; }
@@ -309,11 +309,11 @@
 }
 @media (max-width: 520px) {
   [data-estilo="retro"] body { padding: 8px 4px 24px; }
-  [data-estilo="retro"] .pagina { padding: 8px 10px 14px; }
+  [data-estilo="retro"] .pagina { padding: 8px 16px 14px; }
   [data-estilo="retro"] .intro h1 { font-size: 30px; }
   [data-estilo="retro"] .pastillas .pastilla { flex: 0 1 auto; padding: 5px 10px; }
   [data-estilo="retro"] .asig__casilla { grid-template-columns: 16px 1fr; gap: 0 8px; }
-  [data-estilo="retro"] .cabecera, [data-estilo="retro"] .pie { padding-left: 6px; padding-right: 6px; }
+  [data-estilo="retro"] .cabecera, [data-estilo="retro"] .pie { padding-left: 12px; padding-right: 12px; }
 }
 
 /* Selector de universidad */
