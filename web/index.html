@@ -6,13 +6,23 @@
   <title>Filtros de correo UJI</title>
   <meta name="description" content="Genera un archivo de filtros de Gmail con una etiqueta por asignatura. Proyecto no oficial de estudiantes.">
   <link rel="preload" href="fonts/schibsted-grotesk-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <!-- Pone el tema guardado antes de pintar nada, para que no parpadee. Va aquí porque la CSP no admite scripts en línea. -->
+  <script src="tema.js"></script>
   <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="retro.css">
 </head>
 <body>
+  <div class="marco">
   <header class="cabecera">
     <div class="cabecera__marca">filtros<span>/</span>correo</div>
     <p class="cabecera__aviso">Proyecto no oficial de estudiantes. No está vinculado a ninguna universidad.</p>
+    <div class="temas" role="group" aria-label="Apariencia">
+      <button type="button" class="tema-boton" data-tema-boton="oscuro" aria-pressed="false">Oscuro</button>
+      <button type="button" class="tema-boton" data-tema-boton="retro" aria-pressed="false">Retro</button>
+    </div>
   </header>
+
+  <div class="cinta solo-retro" aria-hidden="true"><p>*** BIENVENIDO/A *** Ya están TODOS los grados, dobles grados y másteres de la UJI *** Elige, marca y descarga *** Proyecto no oficial de estudiantes ***</p></div>
 
   <main class="pagina">
     <section class="intro">
@@ -110,7 +120,9 @@
   <footer class="pie">
     <p id="pie-datos"></p>
     <p>Los nombres en castellano e inglés son traducciones propias. Si ves un error, compruébalo en la web oficial de tu universidad.</p>
+    <p class="navegador solo-retro" aria-hidden="true">Mejor visto con Netscape Navigator a 800x600</p>
   </footer>
+  </div>
 
   <script type="module" src="app.js"></script>
 </body>
