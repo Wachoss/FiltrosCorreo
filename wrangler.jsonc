@@ -1,0 +1,14 @@
+{
+  // Configuración del Worker "filtrosmail": sirve la carpeta web/ y atiende /api/* con worker.js
+  "name": "filtrosmail",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./web",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "kv_namespaces": [
+    { "binding": "VISITAS", "id": "2eaa2cb569c247eebed95e86c80360a1" }
+  ]
+}
