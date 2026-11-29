@@ -226,7 +226,8 @@ code { font-family: var(--mono); font-size: 0.92em; }
 .pastillas--columna .pastilla { margin-left: 0; margin-top: -1px; text-align: left; line-height: 1.35; }
 .pastillas--columna .pastilla:first-child { margin-top: 0; }
 .pastilla:hover { background: var(--papel-2); }
-.pastilla[aria-checked="true"] { background: var(--tinta); color: var(--papel); }
+.pastilla[aria-checked="true"],
+.pastilla[aria-pressed="true"] { background: var(--tinta); color: var(--papel); }
 .pastilla:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; position: relative; }
 
 /* ── Lista de asignaturas ───────────────────────────────── */
@@ -368,6 +369,10 @@ code { font-family: var(--mono); font-size: 0.92em; }
 
 .guia { margin: 72px 0 0; padding-top: 24px; border-top: 1px solid var(--tinta); }
 .guia h2 { margin: 0 0 12px; font: 700 26px var(--serif); letter-spacing: -0.02em; }
+.guia__dispositivo { margin: 0 0 20px; }
+/* Solo se enseña la versión elegida (si el script no corre, se ven las dos) */
+.guia[data-vista="movil"] [data-contenido="ordenador"],
+.guia[data-vista="ordenador"] [data-contenido="movil"] { display: none; }
 .guia__aviso { margin: 0 0 28px; max-width: 640px; font-size: 15px; color: var(--tinta-suave); }
 .guia__pasos {
   counter-reset: paso;
@@ -422,7 +427,7 @@ code { font-family: var(--mono); font-size: 0.92em; }
   .cabecera__aviso { order: 3; flex-basis: 100%; }
 }
 @media (max-width: 520px) {
-  .cabecera, .pagina, .pie { padding-left: 16px; padding-right: 16px; }
+  .cabecera, .pagina, .pie { padding-left: 12px; padding-right: 12px; }
   .intro { padding: 32px 0 24px; }
   .intro p { font-size: 16px; }
 
@@ -450,7 +455,8 @@ code { font-family: var(--mono); font-size: 0.92em; }
 .arbol__hoja > span { padding-left: 16px; text-indent: -16px; }
 
 /* El formulario y la guía tapan la cuadrícula para que el texto se lea limpio */
-.formulario, .guia { background: var(--papel); }
+.formulario, .guia { background: var(--papel); padding-left: 24px; padding-right: 24px; }
+@media (max-width: 520px) { .formulario, .guia { padding-left: 16px; padding-right: 16px; } }
 
 @media (prefers-reduced-motion: reduce) { .boton { transition: none; } }
 
