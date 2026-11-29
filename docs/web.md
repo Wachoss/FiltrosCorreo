@@ -46,4 +46,4 @@ Para comprobarlo, descarga un archivo con la casilla marcada y otro sin marcar y
 - Las modernas comparten la estructura `disenos/plantillas/moderno/base.html`; cada estilo es solo un `.css` en esa carpeta. Para añadir un sexto estilo basta con crear otro `.css`.
 - Después de cambiar algo: `python3 disenos/construir.py`.
 
-`desplegable.js` cambia el `<select>` del navegador (cuya lista no se puede pintar con CSS) por uno propio. El `<select>` sigue ahí, oculto: app.js lo rellena y escucha su `change` como siempre, así que no ha hecho falta tocar app.js.
+`disenos/desplegable.js` (solo para estas versiones; la web publicada no lo usa) cambia el `<select>` del navegador (cuya lista no se puede pintar con CSS) por uno propio. El `<select>` sigue ahí, oculto: app.js lo rellena y escucha su `change` como siempre, así que no ha hecho falta tocar app.js.

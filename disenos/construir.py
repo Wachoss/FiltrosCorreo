@@ -35,8 +35,8 @@ js = "(() => {\n" \
      f"const EMBEBIDOS = {datos_js};\n" \
      "// fetch falso: devuelve el JSON embebido en vez de pedirlo a un servidor\n" \
      "const fetch = async (url) => ({ ok: true, json: async () => EMBEBIDOS[url.split('/').pop()] });\n" \
-     + "\n".join(sin_modulos((WEB / f).read_text())
-                 for f in ["generarXML.js", "datos.js", "desplegable.js", "app.js"]) \
+     + "\n".join(sin_modulos((carpeta / f).read_text())
+                 for carpeta, f in [(WEB, "generarXML.js"), (WEB, "datos.js"), (AQUI, "desplegable.js"), (WEB, "app.js")]) \
      + '\nmejorarDesplegable(document.getElementById("sel-estudio"));' \
      + '\nmejorarDesplegable(document.getElementById("sel-itinerario"));\n})();'
 
