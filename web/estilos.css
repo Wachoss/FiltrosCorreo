@@ -405,6 +405,7 @@ code { font-family: var(--mono); font-size: 0.92em; }
 .limites__lista { margin: 0; padding: 0; list-style: none; max-width: 720px; display: grid; gap: 14px; }
 .limites__lista li { font-size: 15px; color: var(--tinta-suave); }
 .limites__lista strong { color: var(--tinta); font-weight: 600; }
+.limites__lista a { color: var(--acento); text-underline-offset: 3px; }
 
 /* ── Pie ────────────────────────────────────────────────── */
 
