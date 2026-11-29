@@ -211,16 +211,44 @@ code { font-family: var(--mono); font-size: 0.92em; }
   color: var(--tinta-suave);
 }
 
+.curso-bloque + .curso-bloque { margin-top: 28px; }
+.paso__nota--lista { margin: 0 0 14px; }
+
+/* Cada fila: la casilla con su texto a la izquierda y el año de la etiqueta a la derecha */
 .asig {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px dashed var(--raya);
+}
+.asig__casilla {
+  flex: 1;
   display: grid;
   grid-template-columns: 18px 64px 1fr;
   align-items: center;
   gap: 12px;
   padding: 9px 0;
-  border-top: 1px dashed var(--raya);
   cursor: pointer;
 }
-.asig:hover .asig__nombre { color: var(--acento); }
+
+/* Desplegable pequeño del año de la etiqueta */
+.asig__curso {
+  padding: 3px 22px 3px 8px;
+  font: 400 13px var(--mono);
+  color: var(--tinta-suave);
+  background: transparent
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='9' height='6'%3E%3Cpath d='M1 1l3.5 3.5L8 1' fill='none' stroke='%23888' stroke-width='1.3'/%3E%3C/svg%3E")
+    no-repeat right 7px center;
+  border: 1px solid var(--raya);
+  border-radius: 0;
+  appearance: none;
+  cursor: pointer;
+}
+.asig__curso:hover { border-color: var(--tinta); }
+.asig__curso:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+/* Cuando el año no es el del plan, se nota: en tinta de acento */
+.asig__curso--movida { color: var(--acento); border-color: var(--acento); }
+.asig__casilla:hover .asig__nombre { color: var(--acento); }
 .asig__codigo { font: 400 13px var(--mono); color: var(--tinta-suave); }
 .asig__nombre { line-height: 1.35; }
 
@@ -358,7 +386,7 @@ code { font-family: var(--mono); font-size: 0.92em; }
   .cabecera, .pagina, .pie { padding-left: 16px; padding-right: 16px; }
   .intro { padding: 36px 0 28px; }
   .guia__pasos { grid-template-columns: 1fr; }
-  .asig { grid-template-columns: 18px 56px 1fr; gap: 10px; }
+  .asig__casilla { grid-template-columns: 18px 56px 1fr; gap: 10px; }
 }
 
 /* Si el nombre ocupa dos líneas, la segunda queda alineada con el texto, no con el cuadrado */

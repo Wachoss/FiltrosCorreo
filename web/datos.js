@@ -29,32 +29,37 @@ export function cursosDe(estudio) {
   return [...cursos].sort((a, b) => a - b);
 }
 
-/** Asignaturas de un curso, ordenadas por semestre y luego por código. */
-export function asignaturasDe(estudio, curso) {
+/**
+ * Asignaturas de uno o varios cursos, ordenadas por curso, semestre y código.
+ * `cursos` puede ser un número (2) o una lista ([2, 3]).
+ */
+export function asignaturasDe(estudio, cursos) {
+  const lista = [].concat(cursos); // 2 → [2]; [2, 3] se queda igual
   return estudio.asignaturas
-    .filter((a) => a.curso === curso)
-    .sort((a, b) => a.semestre.localeCompare(b.semestre) || a.codigo.localeCompare(b.codigo));
+    .filter((a) => lista.includes(a.curso))
+    .sort((a, b) =>
+      a.curso - b.curso || a.semestre.localeCompare(b.semestre) || a.codigo.localeCompare(b.codigo));
 }
 
 /**
- * Itinerarios o menciones que cambian algo en un curso: los que tienen
- * al menos una optativa de ese curso. (Las obligatorias ya van marcadas siempre,
+ * Itinerarios o menciones que cambian algo en los cursos elegidos: los que tienen
+ * al menos una optativa de esos cursos. (Las obligatorias ya van marcadas siempre,
  * así que un itinerario sin optativas en el curso no aporta nada.)
  */
-export function itinerariosDe(estudio, curso) {
+export function itinerariosDe(estudio, cursos) {
   const optativas = new Set(
-    asignaturasDe(estudio, curso).filter((a) => a.tipo === "optativa").map((a) => a.codigo)
+    asignaturasDe(estudio, cursos).filter((a) => a.tipo === "optativa").map((a) => a.codigo)
   );
   return (estudio.itinerarios ?? []).filter((it) => it.asignaturas.some((c) => optativas.has(c)));
 }
 
 /**
- * Códigos que empiezan marcados en un curso.
+ * Códigos que empiezan marcados en uno o varios cursos.
  * Sin itinerario: todas. Con itinerario: todo lo que no es optativa,
  * más las optativas de ese itinerario.
  */
-export function codigosPorDefecto(estudio, curso, itinerario = null) {
-  return asignaturasDe(estudio, curso)
+export function codigosPorDefecto(estudio, cursos, itinerario = null) {
+  return asignaturasDe(estudio, cursos)
     .filter((a) => !itinerario || a.tipo !== "optativa" || itinerario.asignaturas.includes(a.codigo))
     .map((a) => a.codigo);
 }

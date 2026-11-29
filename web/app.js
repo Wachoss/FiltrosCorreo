@@ -28,10 +28,11 @@ const estado = {
   datos: null,          // JSON de la universidad
   categoria: "grado",   // grado, doble-grado o master
   estudio: null,        // estudio elegido
-  curso: null,          // número de curso elegido
+  cursos: [],           // cursos elegidos, ordenados: [2, 3]
   itinerario: null,     // itinerario o mención elegido (null = ninguno)
   idioma: "es",         // idioma de las etiquetas
   marcadas: new Set(),  // códigos de las asignaturas marcadas
+  cursoEtiqueta: new Map(), // código → año en que la cursa el usuario, si no es el del plan
 };
 
 // ── Arranque ────────────────────────────────────────────────────────────────
@@ -78,23 +79,49 @@ function elegirEstudio(estudio) {
   estado.estudio = estudio;
   estado.itinerario = null;
   $("nota-plan").textContent = estado.datos.centros?.[estudio.centro] ?? "";
+  estado.cursoEtiqueta = new Map();
+  estado.cursos = [cursosDe(estudio)[0]];
   pintarCursos();
-  elegirCurso(cursosDe(estudio)[0]);
+  actualizarCursos();
+  elegirItinerario(null);
 }
 
-function elegirCurso(curso) {
-  estado.curso = curso;
-  marcarPastilla("opciones-curso", String(curso));
+/**
+ * Añade o quita un curso de la selección. Se pueden elegir varios, pero
+ * siempre queda al menos uno. Al añadir un curso, sus asignaturas entran
+ * marcadas (según el itinerario); al quitarlo, salen de la selección.
+ */
+function alternarCurso(curso) {
+  const elegido = estado.cursos.includes(curso);
+  if (elegido && estado.cursos.length === 1) return; // no dejar la lista vacía
+
+  if (elegido) {
+    estado.cursos = estado.cursos.filter((c) => c !== curso);
+    for (const a of asignaturasDe(estado.estudio, curso)) estado.marcadas.delete(a.codigo);
+  } else {
+    estado.cursos = [...estado.cursos, curso].sort((a, b) => a - b);
+    for (const c of codigosPorDefecto(estado.estudio, curso, estado.itinerario)) estado.marcadas.add(c);
+  }
+
+  actualizarCursos();
+  // Si el itinerario elegido ya no tiene optativas en los cursos elegidos, se quita.
+  if (!itinerariosDe(estado.estudio, estado.cursos).includes(estado.itinerario)) estado.itinerario = null;
   pintarItinerarios();
-  // Si el itinerario elegido sigue teniendo optativas en este curso, se mantiene.
-  const disponibles = itinerariosDe(estado.estudio, curso);
-  elegirItinerario(disponibles.includes(estado.itinerario) ? estado.itinerario : null);
+  pintarAsignaturas();
+  pintarResultado();
 }
 
-/** Marca por defecto las asignaturas del curso según el itinerario (o todas si es null). */
+/** Pone en negro las pastillas de los cursos elegidos. */
+function actualizarCursos() {
+  for (const b of $("opciones-curso").querySelectorAll(".pastilla")) {
+    b.setAttribute("aria-checked", String(estado.cursos.includes(Number(b.dataset.valor))));
+  }
+}
+
+/** Marca por defecto las asignaturas de los cursos según el itinerario (o todas si es null). */
 function elegirItinerario(itinerario) {
   estado.itinerario = itinerario;
-  estado.marcadas = new Set(codigosPorDefecto(estado.estudio, estado.curso, itinerario));
+  estado.marcadas = new Set(codigosPorDefecto(estado.estudio, estado.cursos, itinerario));
   const selector = $("sel-itinerario");
   if (selector) selector.value = itinerario ? String(estado.estudio.itinerarios.indexOf(itinerario)) : "";
   pintarAsignaturas();
@@ -109,9 +136,25 @@ function elegirIdioma(idioma) {
   pintarResultado();
 }
 
-/** Asignaturas del curso actual que están marcadas, en orden. */
+/** Cambia el año en el que va la etiqueta de una asignatura. */
+function elegirCursoEtiqueta(codigo, curso) {
+  const asignatura = estado.estudio.asignaturas.find((a) => a.codigo === codigo);
+  // Si vuelve a su curso del plan, se borra el cambio en vez de guardarlo.
+  if (curso === asignatura.curso) estado.cursoEtiqueta.delete(codigo);
+  else estado.cursoEtiqueta.set(codigo, curso);
+  pintarResultado();
+}
+
+/**
+ * Asignaturas marcadas de los cursos elegidos, listas para el XML.
+ * Cada una lleva `cursoEtiqueta`: el año en el que irá su etiqueta.
+ * Se ordenan por ese año para que el árbol salga 1º, 2º, 3º...
+ */
 function seleccionadas() {
-  return asignaturasDe(estado.estudio, estado.curso).filter((a) => estado.marcadas.has(a.codigo));
+  return asignaturasDe(estado.estudio, estado.cursos)
+    .filter((a) => estado.marcadas.has(a.codigo))
+    .map((a) => ({ ...a, cursoEtiqueta: estado.cursoEtiqueta.get(a.codigo) ?? a.curso }))
+    .sort((a, b) => a.cursoEtiqueta - b.cursoEtiqueta || a.semestre.localeCompare(b.semestre));
 }
 
 // ── Pintar ──────────────────────────────────────────────────────────────────
@@ -146,8 +189,9 @@ function pintarEstudios() {
 }
 
 function pintarCursos() {
+  // role="checkbox": cada curso se marca y desmarca por separado.
   $("opciones-curso").innerHTML = cursosDe(estado.estudio)
-    .map((c) => pastilla(String(c), `${c}º`))
+    .map((c) => pastilla(String(c), `${c}º`, "checkbox"))
     .join("");
 }
 
@@ -160,7 +204,7 @@ function pintarItinerarios() {
   const selector = $("sel-itinerario");
   if (!paso || !selector) return; // la plantilla no tiene este paso
 
-  const disponibles = itinerariosDe(estado.estudio, estado.curso);
+  const disponibles = itinerariosDe(estado.estudio, estado.cursos);
   paso.hidden = disponibles.length === 0;
   const opciones = disponibles.map((it) => {
     const indice = estado.estudio.itinerarios.indexOf(it);
@@ -178,35 +222,56 @@ function pintarIdiomas() {
   marcarPastilla("opciones-idioma", estado.idioma);
 }
 
+/** Lista de asignaturas: un bloque por curso elegido y, dentro, uno por semestre. */
 function pintarAsignaturas() {
-  const asignaturas = asignaturasDe(estado.estudio, estado.curso);
-  const semestres = [...new Set(asignaturas.map((a) => a.semestre))];
+  const varios = estado.cursos.length > 1;
+  $("lista-asignaturas").innerHTML = estado.cursos
+    .map((curso) => {
+      const bloque = htmlSemestres(asignaturasDe(estado.estudio, curso), varios ? `${curso}º · ` : "");
+      return `<div class="curso-bloque">${bloque}</div>`;
+    })
+    .join("");
+}
 
-  $("lista-asignaturas").innerHTML = semestres
+function htmlSemestres(asignaturas, prefijo) {
+  const semestres = [...new Set(asignaturas.map((a) => a.semestre))];
+  return semestres
     .map((s) => {
-      const filas = asignaturas
-        .filter((a) => a.semestre === s)
-        .map(
-          (a) => `
-          <label class="asig">
-            <input type="checkbox" value="${a.codigo}" ${estado.marcadas.has(a.codigo) ? "checked" : ""}>
-            <span class="asig__codigo">${a.codigo}</span>
-            <span class="asig__nombre">${escaparHTML(nombreEnIdioma(a.nombre, estado.idioma))}</span>
-          </label>`
-        )
-        .join("");
+      const filas = asignaturas.filter((a) => a.semestre === s).map(htmlAsignatura).join("");
       return `<div class="semestre">
-          <h3 class="semestre__titulo">${NOMBRE_SEMESTRE[s] ?? "Anuales"}</h3>
+          <h3 class="semestre__titulo">${prefijo}${NOMBRE_SEMESTRE[s] ?? "Anuales"}</h3>
           ${filas}
         </div>`;
     })
     .join("");
 }
 
+/**
+ * Una fila: casilla, código, nombre y un desplegable para elegir en qué año
+ * va su etiqueta (por defecto, el del plan de estudios).
+ */
+function htmlAsignatura(a) {
+  const nombre = escaparHTML(nombreEnIdioma(a.nombre, estado.idioma));
+  const actual = estado.cursoEtiqueta.get(a.codigo) ?? a.curso;
+  const opciones = cursosDe(estado.estudio)
+    .map((c) => `<option value="${c}" ${c === actual ? "selected" : ""}>${c}º</option>`)
+    .join("");
+  return `
+    <div class="asig">
+      <label class="asig__casilla">
+        <input type="checkbox" value="${a.codigo}" ${estado.marcadas.has(a.codigo) ? "checked" : ""}>
+        <span class="asig__codigo">${a.codigo}</span>
+        <span class="asig__nombre">${nombre}</span>
+      </label>
+      <select class="asig__curso ${actual !== a.curso ? "asig__curso--movida" : ""}" data-codigo="${a.codigo}"
+              aria-label="Año de la etiqueta de ${nombre}" title="Año en el que va su etiqueta">${opciones}</select>
+    </div>`;
+}
+
 /** Pinta el árbol de etiquetas, el contador y el estado del botón. */
 function pintarResultado() {
   const elegidas = seleccionadas();
-  const total = asignaturasDe(estado.estudio, estado.curso).length;
+  const total = asignaturasDe(estado.estudio, estado.cursos).length;
 
   $("contador").textContent = `${elegidas.length} de ${total}`;
   $("btn-descargar").disabled = elegidas.length === 0;
@@ -262,7 +327,9 @@ function descargar() {
 
 function nombreArchivo() {
   const nombre = nombreEnIdioma(estado.estudio.nombre, "es").replace(/^(Doble )?Gra(u|do) en |^Màster Universitari en /, "");
-  return `filtros-${slug(nombre)}-${estado.curso}.xml`;
+  // TODO (Daniel): con varios cursos, que el nombre los lleve todos,
+  // por ejemplo "filtros-informatica-2-3.xml". Ahora solo usa el primero.
+  return `filtros-${slug(nombre)}-${estado.cursos[0]}.xml`;
 }
 
 // ── Eventos ─────────────────────────────────────────────────────────────────
@@ -279,7 +346,7 @@ function conectarEventos() {
 
   $("opciones-curso").addEventListener("click", (e) => {
     const boton = e.target.closest("button");
-    if (boton) elegirCurso(Number(boton.dataset.valor));
+    if (boton) alternarCurso(Number(boton.dataset.valor));
   });
 
   $("sel-itinerario")?.addEventListener("change", (e) => {
@@ -292,11 +359,17 @@ function conectarEventos() {
     if (boton) elegirIdioma(boton.dataset.valor);
   });
 
-  // Un solo listener para todas las casillas (delegación de eventos).
+  // Un solo listener para toda la lista (delegación de eventos). El "change"
+  // puede venir de una casilla o de un desplegable de año: se mira cuál es.
   $("lista-asignaturas").addEventListener("change", (e) => {
-    const casilla = e.target;
-    if (casilla.checked) estado.marcadas.add(casilla.value);
-    else estado.marcadas.delete(casilla.value);
+    const control = e.target;
+    if (control.matches(".asig__curso")) {
+      elegirCursoEtiqueta(control.dataset.codigo, Number(control.value));
+      control.classList.toggle("asig__curso--movida", estado.cursoEtiqueta.has(control.dataset.codigo));
+      return;
+    }
+    if (control.checked) estado.marcadas.add(control.value);
+    else estado.marcadas.delete(control.value);
     pintarResultado();
   });
 
@@ -306,7 +379,7 @@ function conectarEventos() {
 }
 
 function marcarTodas(marcar) {
-  const codigos = asignaturasDe(estado.estudio, estado.curso).map((a) => a.codigo);
+  const codigos = asignaturasDe(estado.estudio, estado.cursos).map((a) => a.codigo);
   estado.marcadas = new Set(marcar ? codigos : []);
   pintarAsignaturas();
   pintarResultado();
@@ -314,8 +387,8 @@ function marcarTodas(marcar) {
 
 // ── Utilidades de interfaz ──────────────────────────────────────────────────
 
-function pastilla(valor, texto) {
-  return `<button type="button" class="pastilla" role="radio" aria-checked="false" data-valor="${valor}">${texto}</button>`;
+function pastilla(valor, texto, rol = "radio") {
+  return `<button type="button" class="pastilla" role="${rol}" aria-checked="false" data-valor="${valor}">${texto}</button>`;
 }
 
 function marcarPastilla(contenedor, valor) {

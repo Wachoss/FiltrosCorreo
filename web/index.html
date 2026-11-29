@@ -17,7 +17,7 @@
     <section class="intro">
       <h1>Cada asignatura en <mark>su etiqueta</mark> de Gmail.</h1>
       <p>
-        Elige tu estudio y tu curso, marca las asignaturas que haces y descarga un archivo de filtros.
+        Elige tu estudio y tus cursos, marca las asignaturas que haces y descarga un archivo de filtros.
         Al importarlo en Gmail, los correos que lleven el código de la asignatura en el asunto
         (por ejemplo <code>EI2603</code>) irán solos a su etiqueta.
       </p>
@@ -37,8 +37,9 @@
         </fieldset>
 
         <fieldset class="paso">
-          <legend><span class="paso__num">03</span> Curso</legend>
-          <div class="pastillas" id="opciones-curso" role="radiogroup"></div>
+          <legend><span class="paso__num">03</span> Cursos</legend>
+          <div class="pastillas" id="opciones-curso" role="group" aria-label="Cursos"></div>
+          <p class="paso__nota">Puedes elegir más de uno si tienes asignaturas de varios cursos.</p>
         </fieldset>
 
         <fieldset class="paso">
@@ -60,6 +61,7 @@
             <button type="button" class="enlace" id="btn-todas">Marcar todas</button>
             <button type="button" class="enlace" id="btn-ninguna">Desmarcar todas</button>
           </div>
+          <p class="paso__nota paso__nota--lista">El número de la derecha es el año en el que irá su etiqueta. Cámbialo si la cursas en otro año.</p>
           <div id="lista-asignaturas"></div>
         </fieldset>
       </form>
