@@ -1,0 +1,31 @@
+name: Informar de un error
+description: Algo no funciona o sale mal en la web
+title: "[Error] "
+labels: ["error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. **No escribas datos personales** (ni tu nombre ni tu correo): no hacen falta.
+  - type: input
+    id: universidad
+    attributes:
+      label: Universidad
+      placeholder: UJI
+  - type: input
+    id: titulacion
+    attributes:
+      label: Titulación y plan (si tiene que ver)
+      placeholder: Grado en Matemática Computacional, plan de 2025
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: ¿Qué pasa?
+      description: Qué esperabas que ocurriera y qué ha ocurrido en su lugar.
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Dispositivo y navegador (opcional)
+      placeholder: Móvil, Chrome
