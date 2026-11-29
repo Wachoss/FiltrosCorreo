@@ -5,6 +5,7 @@
 import { cargarUniversidades, cargarUniversidad, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
 import { posicionEnMapa, vistaCentradaEn, VISTA_COMPLETA } from "./mapa.js";
 import { leerUniversidad, guardarUniversidad } from "./memoria.js";
+import { mejorarDesplegable } from "./desplegable.js";
 import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
 
 const IDIOMAS = [
@@ -410,6 +411,10 @@ function nombreArchivo() {
 // ── Eventos ─────────────────────────────────────────────────────────────────
 
 function conectarEventos() {
+  // Desplegables propios (solo se ven en el estilo retro; ver retro.css)
+  mejorarDesplegable($("sel-estudio"));
+  if ($("sel-itinerario")) mejorarDesplegable($("sel-itinerario"));
+
   $("opciones-universidad").addEventListener("click", (e) => {
     const boton = e.target.closest("button");
     if (boton) seleccionarUniversidad(universidadPorId(estado.universidades, boton.dataset.valor));
