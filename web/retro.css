@@ -1,0 +1,322 @@
+/* retro.css
+   Tema "retro": una página personal de 1997 (Times, botones de Windows 95,
+   fondo de baldosas). Solo se aplica con <html data-estilo="retro">; lo pone tema.js.
+   Usa el mismo HTML que el estilo actual: aquí solo se cambia el aspecto.
+   Solo tiene versión clara.
+   Solo fuentes del sistema (Times, Arial, Courier): no hay nada que descargar. */
+
+:root[data-estilo="retro"] {
+  /* Paleta clara */
+  --r-fondo: #008080;
+  --r-baldosa: #006b6b;
+  --r-ventana: #ffffff;
+  --r-texto: #000000;
+  --r-suave: #555555;
+  --r-azul: #000080;
+  --r-rojo: #c00000;
+  --r-sombra: #ffcc00;
+  --r-boton: #c0c0c0;
+  --r-luz: #ffffff;        /* borde claro de los relieves */
+  --r-sombra-borde: #808080; /* borde oscuro de los relieves */
+  --r-fila: #e8e8ff;
+  --r-caja: #ffffcc;
+  --r-codigo: #800080;
+  --r-raya: #c0c0c0;
+
+  /* Se reutilizan las variables del estilo actual para lo que no se redefine */
+  --papel: var(--r-ventana);
+  --papel-2: var(--r-caja);
+  --tinta: var(--r-texto);
+  --tinta-suave: var(--r-suave);
+  --raya: var(--r-raya);
+  --acento: var(--r-azul);
+  --acento-tinta: #ffffff;
+  color-scheme: light;
+}
+
+/* El retro solo existe en claro: el botón Oscuro se oculta y se ignora data-theme */
+[data-estilo="retro"] [data-tema-boton="oscuro"] { display: none; }
+
+[data-estilo="retro"] body {
+  padding: 16px 8px 40px;
+  font: 16px/1.4 "Times New Roman", Times, serif;
+  background-color: var(--r-fondo);
+  /* baldosa de ladrillos, como los fondos de GeoCities */
+  background-image:
+    linear-gradient(var(--r-baldosa) 2px, transparent 2px),
+    linear-gradient(90deg, var(--r-baldosa) 2px, transparent 2px),
+    linear-gradient(90deg, var(--r-baldosa) 2px, transparent 2px);
+  background-size: 40px 20px, 40px 40px, 40px 40px;
+  background-position: 0 0, 0 0, 20px 20px;
+  -webkit-font-smoothing: auto;
+}
+[data-estilo="retro"] code,
+[data-estilo="retro"] .asig__codigo { font-family: "Courier New", Courier, monospace; }
+
+/* La "ventana" */
+[data-estilo="retro"] .marco {
+  display: block;
+  max-width: 900px;
+  margin: 0 auto;
+  background: var(--r-ventana);
+  border: 3px ridge var(--r-boton);
+}
+[data-estilo="retro"] .solo-retro { display: block; }
+
+/* La cabecera pasa a ser la barra de título de la ventana */
+[data-estilo="retro"] .cabecera {
+  padding: 3px 6px;
+  gap: 2px 12px;
+  align-items: center;
+  border: 0;
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #fff;
+  font: bold 13px Arial, Helvetica, sans-serif;
+}
+[data-estilo="retro"] .cabecera__marca { font: bold 13px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .cabecera__marca span { color: #fff; }
+[data-estilo="retro"] .cabecera__aviso { font: 12px Arial, Helvetica, sans-serif; color: #fff; }
+
+/* Botones de Windows 95 (todos comparten receta) */
+[data-estilo="retro"] .pastilla,
+[data-estilo="retro"] .boton,
+[data-estilo="retro"] .enlace,
+[data-estilo="retro"] .tema-boton {
+  font: 13px Arial, Helvetica, sans-serif;
+  color: var(--r-texto);
+  background: var(--r-boton);
+  border: 2px solid;
+  border-color: var(--r-luz) var(--r-sombra-borde) var(--r-sombra-borde) var(--r-luz);
+  border-radius: 0;
+  text-decoration: none;
+  padding: 3px 10px;
+  margin: 0 4px 4px 0;
+}
+[data-estilo="retro"] .pastilla:hover,
+[data-estilo="retro"] .tema-boton:hover { background: var(--r-boton); }
+[data-estilo="retro"] .pastilla:active,
+[data-estilo="retro"] .boton:active,
+[data-estilo="retro"] .enlace:active,
+[data-estilo="retro"] .tema-boton:active,
+[data-estilo="retro"] .pastilla[aria-checked="true"] {
+  border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
+}
+[data-estilo="retro"] .pastilla[aria-checked="true"] {
+  background: var(--r-boton);
+  color: var(--r-texto);
+  font-weight: bold;
+  filter: brightness(0.92);
+}
+[data-estilo="retro"] .pastilla:first-child,
+[data-estilo="retro"] .tema-boton:first-child,
+[data-estilo="retro"] .pastillas--columna .pastilla { margin: 0 4px 4px 0; }
+[data-estilo="retro"] .pastilla:focus-visible,
+[data-estilo="retro"] .boton:focus-visible,
+[data-estilo="retro"] .enlace:focus-visible,
+[data-estilo="retro"] .tema-boton:focus-visible { outline: 1px dotted var(--r-texto); outline-offset: -5px; }
+[data-estilo="retro"] .pastillas--columna { align-items: flex-start; }
+[data-estilo="retro"] .temas { gap: 0; }
+[data-estilo="retro"] .tema-boton { margin: 0 0 0 2px; padding: 1px 8px; }
+/* El botón que lleva al estilo actual conserva el aspecto del estilo actual (plano, mono, tinta) */
+[data-estilo="retro"] .tema-boton[data-tema-boton="estilo"] {
+  font: 500 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #161a24;
+  background: #fbfcfd;
+  border: 1px solid #161a24;
+  padding: 2px 10px;
+  margin-left: 6px;
+  filter: none;
+}
+[data-estilo="retro"] .tema-boton[data-tema-boton="estilo"]:hover { background: #f0f3f8; }
+
+/* Cinta con texto que se desplaza */
+[data-estilo="retro"] .cinta {
+  background: #000;
+  color: #ffff00;
+  font: bold 14px "Courier New", monospace;
+  padding: 3px 0;
+  overflow: hidden;
+  white-space: nowrap;
+}
+[data-estilo="retro"] .cinta p { display: inline-block; margin: 0; padding-left: 100%; animation: retro-cinta 22s linear infinite; }
+@keyframes retro-cinta { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  [data-estilo="retro"] .cinta p { animation: none; padding-left: 8px; }
+}
+
+[data-estilo="retro"] .pagina { max-width: none; padding: 12px 18px 18px; }
+
+/* Título */
+[data-estilo="retro"] .intro { max-width: none; padding: 14px 0 8px; text-align: center; }
+[data-estilo="retro"] .intro h1 {
+  margin: 0 0 6px;
+  font: bold 40px/1.05 "Times New Roman", Times, serif;
+  letter-spacing: 1px;
+  color: var(--r-rojo);
+  text-shadow: 3px 3px 0 var(--r-sombra);
+}
+[data-estilo="retro"] .intro h1 mark { color: inherit; }
+[data-estilo="retro"] .intro p { font-size: 16px; font-style: italic; color: var(--r-texto); }
+
+/* Dos columnas, como la tabla de antes */
+[data-estilo="retro"] .rejilla {
+  grid-template-columns: minmax(0, 1fr) 250px;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 4px double var(--r-raya);
+}
+
+/* Pasos: fieldset con borde "groove" y la leyenda en azul */
+[data-estilo="retro"] .paso {
+  margin: 0 0 12px;
+  padding: 8px 10px 10px;
+  border: 2px groove var(--r-boton);
+}
+[data-estilo="retro"] .paso:last-child { border-bottom: 2px groove var(--r-boton); }
+[data-estilo="retro"] .paso legend {
+  display: block;
+  float: none;
+  width: auto;
+  margin: 0;
+  padding: 0 4px;
+  font: bold 14px Arial, Helvetica, sans-serif;
+  color: var(--r-azul);
+}
+[data-estilo="retro"] .paso legend ~ * { clear: none; }
+[data-estilo="retro"] .paso__num { font: bold 14px Arial, Helvetica, sans-serif; color: var(--r-rojo); }
+[data-estilo="retro"] .paso__nota { font-size: 13px; font-style: italic; color: var(--r-suave); }
+[data-estilo="retro"] .contador {
+  margin-left: 6px;
+  padding: 0 4px;
+  font: 12px "Courier New", monospace;
+  color: var(--r-texto);
+  background: var(--r-caja);
+  border: 1px solid var(--r-sombra-borde);
+}
+[data-estilo="retro"] .planes__etiqueta,
+[data-estilo="retro"] .itinerario__etiqueta { font: bold 13px Arial, Helvetica, sans-serif; color: var(--r-rojo); }
+[data-estilo="retro"] .itinerario {
+  padding: 6px 8px;
+  background: var(--r-caja);
+  border: 1px dashed var(--r-sombra-borde);
+}
+
+/* Desplegables: los del navegador, con borde hundido */
+[data-estilo="retro"] .campo {
+  padding: 2px 4px;
+  font: 14px Arial, Helvetica, sans-serif;
+  color: var(--r-texto);
+  background: var(--r-ventana);
+  border: 2px solid;
+  border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
+  appearance: auto;
+}
+[data-estilo="retro"] .asig__curso {
+  padding: 1px 2px;
+  font: 13px "Courier New", monospace;
+  color: var(--r-texto);
+  background: var(--r-ventana);
+  border: 2px solid;
+  border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
+  appearance: auto;
+}
+[data-estilo="retro"] .asig__curso--movida { color: var(--r-rojo); border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde); }
+
+/* Lista de asignaturas, a franjas */
+[data-estilo="retro"] .semestre__titulo {
+  margin: 8px 0 0;
+  padding: 2px 6px;
+  font: bold 13px Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #fff;
+  background: #000080;
+}
+[data-estilo="retro"] .asig { gap: 8px; padding: 0 6px; border-top: 0; }
+[data-estilo="retro"] .semestre .asig:nth-of-type(odd) { background: var(--r-fila); }
+[data-estilo="retro"] .asig:hover { background: var(--r-caja) !important; }
+[data-estilo="retro"] .asig__casilla { grid-template-columns: 16px 64px 1fr; gap: 8px; padding: 3px 0; font-size: 15px; }
+[data-estilo="retro"] .asig__casilla:hover .asig__nombre { color: inherit; }
+[data-estilo="retro"] .asig__codigo { font-size: 13px; color: var(--r-codigo); }
+[data-estilo="retro"] .asig input {
+  appearance: auto;
+  width: 13px;
+  height: 13px;
+  border: 0;
+  background: initial;
+  accent-color: var(--r-azul);
+}
+[data-estilo="retro"] .asig input::after { content: none; }
+[data-estilo="retro"] .asig:has(input:not(:checked)) .asig__nombre { color: var(--r-suave); text-decoration: none; }
+[data-estilo="retro"] .acciones-lista { gap: 0; margin: 0 0 6px; }
+[data-estilo="retro"] .error { color: #f00; font-weight: bold; }
+
+/* Columna derecha: caja amarilla */
+[data-estilo="retro"] .resultado {
+  position: static;
+  margin-top: 0;
+  padding: 8px 10px;
+  background: var(--r-caja);
+  border: 2px groove var(--r-boton);
+}
+[data-estilo="retro"] .resultado__titulo {
+  margin: 0 0 6px;
+  font: bold 14px Arial, Helvetica, sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--r-azul);
+}
+[data-estilo="retro"] .arbol { min-height: 40px; margin-bottom: 8px; font: 13px/1.35 "Courier New", Courier, monospace; }
+[data-estilo="retro"] .arbol ul { margin-left: 8px; padding-left: 10px; border-left: 1px dotted var(--r-texto); }
+[data-estilo="retro"] .arbol__carpeta > span { font-weight: bold; }
+[data-estilo="retro"] .arbol__carpeta > span::before { content: "[+] "; color: var(--r-azul); }
+[data-estilo="retro"] .arbol__hoja > span::before {
+  content: "- ";
+  display: inline;
+  width: auto;
+  height: auto;
+  margin: 0;
+  border: 0;
+  color: var(--r-codigo);
+  transform: none;
+}
+[data-estilo="retro"] .arbol:empty::before { content: "(vacío)"; font: 13px "Courier New", monospace; color: var(--r-suave); }
+[data-estilo="retro"] .boton { display: block; width: 100%; margin: 8px 0 0; padding: 6px; font-weight: bold; font-size: 15px; }
+[data-estilo="retro"] .boton:hover { filter: none; }
+[data-estilo="retro"] .boton:disabled { color: var(--r-sombra-borde); text-shadow: 1px 1px var(--r-luz); background: var(--r-boton); }
+[data-estilo="retro"] .resultado__archivo { margin: 4px 0 0; font-size: 11px; color: var(--r-texto); }
+
+/* Guía */
+[data-estilo="retro"] .guia { margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
+[data-estilo="retro"] .guia h2 { margin: 0 0 6px; font: bold 22px "Times New Roman", Times, serif; letter-spacing: 0; color: var(--r-azul); }
+[data-estilo="retro"] .guia__aviso { margin: 0 0 8px; font-size: 15px; color: var(--r-texto); }
+[data-estilo="retro"] .guia__pasos { display: block; padding-left: 22px; list-style: decimal; }
+[data-estilo="retro"] .guia__pasos li { margin-bottom: 6px; padding-left: 0; font-size: 15px; color: var(--r-texto); }
+[data-estilo="retro"] .guia__pasos li::before { content: none; }
+[data-estilo="retro"] .guia__pasos strong { display: inline; margin: 0; color: inherit; font-weight: bold; }
+[data-estilo="retro"] .formulario { background: transparent; }
+
+/* Pie */
+[data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 18px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
+[data-estilo="retro"] .navegador {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 2px 6px;
+  border: 1px solid var(--r-texto);
+  background: var(--r-boton);
+  font: 11px Arial, Helvetica, sans-serif;
+}
+
+/* Móvil: la tabla se apila */
+@media (max-width: 820px) {
+  [data-estilo="retro"] .rejilla { grid-template-columns: 1fr; }
+  [data-estilo="retro"] .resultado { margin-top: 4px; }
+}
+@media (max-width: 520px) {
+  [data-estilo="retro"] body { padding: 8px 4px 24px; }
+  [data-estilo="retro"] .pagina { padding: 8px 10px 14px; }
+  [data-estilo="retro"] .intro h1 { font-size: 30px; }
+  [data-estilo="retro"] .pastillas .pastilla { flex: 0 1 auto; padding: 5px 10px; }
+  [data-estilo="retro"] .asig__casilla { grid-template-columns: 16px 1fr; gap: 0 8px; }
+  [data-estilo="retro"] .cabecera, [data-estilo="retro"] .pie { padding-left: 6px; padding-right: 6px; }
+}
