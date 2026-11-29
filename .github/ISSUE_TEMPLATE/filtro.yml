@@ -1,0 +1,48 @@
+name: Pedir un filtro personalizado
+description: Un caso que los filtros por código no cubren (un profesor sin código en el asunto, correos masivos de un servicio…)
+title: "[Filtro] "
+labels: ["filtro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Este formulario es público: cualquiera puede leerlo.** No pegues datos personales ni el contenido de ningún correo. Basta con la dirección o el nombre de quien envía (por ejemplo, un servicio de la universidad) y unas pocas palabras del asunto.
+        Si es el correo de una persona concreta, ponlo solo si es su dirección institucional pública.
+  - type: input
+    id: universidad
+    attributes:
+      label: Universidad
+      placeholder: UJI
+    validations:
+      required: true
+  - type: input
+    id: titulacion
+    attributes:
+      label: Titulación y curso (si tiene que ver)
+      placeholder: Grado en Matemática Computacional, 2.º
+  - type: input
+    id: que-filtrar
+    attributes:
+      label: ¿Qué quieres filtrar?
+      description: Un profesor, un servicio o un tipo de correo masivo.
+      placeholder: Correos del Servicio de Deportes
+    validations:
+      required: true
+  - type: input
+    id: remitente
+    attributes:
+      label: Remitente
+      description: La dirección o el nombre tal como aparece en el correo.
+      placeholder: deportes@uji.es
+    validations:
+      required: true
+  - type: input
+    id: asunto
+    attributes:
+      label: Palabras del asunto (si hay alguna que se repita)
+      placeholder: "[SAD], Convocatoria…"
+  - type: input
+    id: etiqueta
+    attributes:
+      label: Etiqueta que te gustaría
+      placeholder: Servicio de deportes
