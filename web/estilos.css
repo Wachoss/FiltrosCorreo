@@ -2,6 +2,33 @@
    Estética de impreso: papel, tinta y un solo color de acento.
    Los colores están en variables para poder cambiar el tema en un sitio. */
 
+/* Fuentes alojadas en la propia web (carpeta fonts/), sin pedir nada a Google.
+   Subconjunto latino: incluye tildes, ñ, ç y el punto volado de l·l.
+   Licencia SIL OFL 1.1: ver fonts/OFL-*.txt */
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("fonts/ibm-plex-mono-400-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/ibm-plex-mono-500-latin.woff2") format("woff2");
+}
+/* Schibsted Grotesk es una fuente variable: un solo archivo sirve
+   para todos los pesos entre 400 y 700. */
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("fonts/schibsted-grotesk-variable-latin.woff2") format("woff2");
+}
+
 :root {
   /* Libreta cuadriculada y bolígrafo azul: la estética de los apuntes */
   --papel: #fbfcfd;
