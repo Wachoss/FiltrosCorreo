@@ -184,7 +184,7 @@
         <li><strong>No es infalible.</strong> Si un profesor escribe sin el código en el asunto, o es un aviso general o un correo masivo, ese correo no se etiqueta. Y al revés: un correo sin relación puede llevar ese código por casualidad.</li>
         <li><strong>Los datos pueden estar desfasados.</strong> Salen del SIA de la UJI y los códigos pueden cambiar de un plan o de un año a otro. Si ves una asignatura mal, avísanos con el enlace de abajo.</li>
         <li><strong>Lo puedes cambiar cuando quieras.</strong> Los filtros se editan o se borran desde los ajustes de Gmail, en <em>Filtros y direcciones bloqueadas</em>. Las etiquetas salen sueltas en la columna de la izquierda, sin carpetas.</li>
-        <li><strong>¿Te falta algún correo?</strong> En Gmail puedes crear a mano un filtro por remitente (por ejemplo, el correo de ese profesor) que lo meta en la misma etiqueta. Más adelante añadiremos una forma de pedirnos filtros a medida.</li>
+        <li><strong>¿Te falta algún correo?</strong> En Gmail puedes crear a mano un filtro por remitente (por ejemplo, el correo de ese profesor) que lo meta en la misma etiqueta. Si es un caso que se repite (un profesor sin código, los correos de un servicio…), <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=filtro.yml" target="_blank" rel="noopener noreferrer">pídenos un filtro a medida</a>.</li>
       </ul>
     </section>
     <div class="notas">
@@ -199,14 +199,18 @@
     <nav class="pie__enlaces" aria-label="Ayuda y sugerencias">
       <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=error.yml" target="_blank" rel="noopener noreferrer">Informar de un error</a>
       <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=dato.yml" target="_blank" rel="noopener noreferrer">Falta mi titulación o hay un dato mal</a>
+      <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=filtro.yml" target="_blank" rel="noopener noreferrer">Pedir un filtro a medida</a>
       <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=mejora.yml" target="_blank" rel="noopener noreferrer">Sugerir una mejora</a>
     </nav>
-    <p class="pie__nota">Se abre en GitHub (hace falta una cuenta gratuita). No se envía nada desde esta web.</p>
+    <p class="pie__nota">Los enlaces se abren en GitHub (hace falta una cuenta gratuita). Lo que eliges en la web no se envía a ningún sitio.</p>
+    <div class="pie__visitas" data-contador="filtroscorreo"></div>
+    <p class="pie__nota">El contador suma una visita por navegador. No guarda tu IP ni ningún dato personal; solo deja una marca en tu navegador para no contarte dos veces.</p>
     <p class="navegador solo-retro" aria-hidden="true">Mejor visto con Netscape Navigator a 800x600</p>
   </footer>
   </div>
 
   <script type="module" src="app.js"></script>
   <script type="module" src="guia.js"></script>
+  <script src="contador.js" defer></script>
 </body>
 </html>
