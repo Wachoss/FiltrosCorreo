@@ -38,7 +38,6 @@ const estado = {
   itinerario: null,     // itinerario o mención elegido (null = ninguno)
   idioma: "es",         // idioma de las etiquetas
   marcadas: new Set(),  // códigos de las asignaturas marcadas
-  cursoEtiqueta: new Map(), // código → año en que la cursa el usuario, si no es el del plan
 };
 
 // ── Arranque ────────────────────────────────────────────────────────────────
@@ -156,7 +155,6 @@ function elegirEstudio(estudio) {
   const unSoloPlan = estado.titulacion.planes.length === 1 && estudio.plan;
   const centro = estado.datos.centros?.[estudio.centro] ?? "";
   $("nota-plan").textContent = unSoloPlan ? `${centro} · ${textoPlan(estudio.plan)}` : centro;
-  estado.cursoEtiqueta = new Map();
   estado.cursos = [cursosDe(estudio)[0]];
   pintarCursos();
   actualizarCursos();
@@ -213,25 +211,14 @@ function elegirIdioma(idioma) {
   pintarResultado();
 }
 
-/** Cambia el año en el que va la etiqueta de una asignatura. */
-function elegirCursoEtiqueta(codigo, curso) {
-  const asignatura = estado.estudio.asignaturas.find((a) => a.codigo === codigo);
-  // Si vuelve a su curso del plan, se borra el cambio en vez de guardarlo.
-  if (curso === asignatura.curso) estado.cursoEtiqueta.delete(codigo);
-  else estado.cursoEtiqueta.set(codigo, curso);
-  pintarResultado();
-}
-
 /**
  * Asignaturas marcadas de los cursos elegidos, listas para el XML.
- * Cada una lleva `cursoEtiqueta`: el año en el que irá su etiqueta.
- * Se ordenan por ese año para que el árbol salga 1º, 2º, 3º...
+ * Se ordenan por curso y semestre para que la vista previa salga en orden.
  */
 function seleccionadas() {
   return asignaturasDe(estado.estudio, estado.cursos)
     .filter((a) => estado.marcadas.has(a.codigo))
-    .map((a) => ({ ...a, cursoEtiqueta: estado.cursoEtiqueta.get(a.codigo) ?? a.curso }))
-    .sort((a, b) => a.cursoEtiqueta - b.cursoEtiqueta || a.semestre.localeCompare(b.semestre));
+    .sort((a, b) => a.curso - b.curso || a.semestre.localeCompare(b.semestre));
 }
 
 // ── Pintar ──────────────────────────────────────────────────────────────────
@@ -337,16 +324,9 @@ function htmlSemestres(asignaturas, prefijo) {
     .join("");
 }
 
-/**
- * Una fila: casilla, código, nombre y un desplegable para elegir en qué año
- * va su etiqueta (por defecto, el del plan de estudios).
- */
+/** Una fila: casilla, código y nombre. */
 function htmlAsignatura(a) {
   const nombre = escaparHTML(nombreEnIdioma(a.nombre, estado.idioma));
-  const actual = estado.cursoEtiqueta.get(a.codigo) ?? a.curso;
-  const opciones = cursosDe(estado.estudio)
-    .map((c) => `<option value="${c}" ${c === actual ? "selected" : ""}>${c}º</option>`)
-    .join("");
   return `
     <div class="asig">
       <label class="asig__casilla">
@@ -354,8 +334,6 @@ function htmlAsignatura(a) {
         <span class="asig__codigo">${a.codigo}</span>
         <span class="asig__nombre">${nombre}</span>
       </label>
-      <select class="asig__curso ${actual !== a.curso ? "asig__curso--movida" : ""}" data-codigo="${a.codigo}"
-              aria-label="Año de la etiqueta de ${nombre}" title="Año en el que va su etiqueta">${opciones}</select>
     </div>`;
 }
 
@@ -370,33 +348,10 @@ function pintarResultado() {
     ? `${nombreArchivo()} · ${elegidas.length} filtros`
     : "Marca al menos una asignatura.";
 
-  // El árbol se construye con las mismas etiquetas que irán en el XML,
+  // La lista usa las mismas etiquetas que irán en el XML,
   // así la vista previa nunca puede ir por un lado y el archivo por otro.
-  const rutas = elegidas.map((a) => textoEtiqueta(a, estado.idioma).split("/"));
-  $("arbol").innerHTML = htmlArbol(construirArbol(rutas));
-}
-
-// ── Árbol de etiquetas ──────────────────────────────────────────────────────
-
-/** [["1º año","1º Semestre","Cálculo - 2611"], ...] → { "1º año": { "1º Semestre": { "Cálculo - 2611": {} } } } */
-function construirArbol(rutas) {
-  const raiz = {};
-  for (const ruta of rutas) {
-    let nodo = raiz;
-    for (const parte of ruta) nodo = nodo[parte] ??= {};
-  }
-  return raiz;
-}
-
-function htmlArbol(nodo) {
-  return Object.entries(nodo)
-    .map(([nombre, hijos]) => {
-      const tieneHijos = Object.keys(hijos).length > 0;
-      return `<li class="${tieneHijos ? "arbol__carpeta" : "arbol__hoja"}">
-          <span>${escaparHTML(nombre)}</span>
-          ${tieneHijos ? `<ul>${htmlArbol(hijos)}</ul>` : ""}
-        </li>`;
-    })
+  $("arbol").innerHTML = elegidas
+    .map((a) => `<li class="arbol__hoja"><span>${escaparHTML(textoEtiqueta(a, estado.idioma))}</span></li>`)
     .join("");
 }
 
@@ -461,17 +416,10 @@ function conectarEventos() {
     if (boton) elegirIdioma(boton.dataset.valor);
   });
 
-  // Un solo listener para toda la lista (delegación de eventos). El "change"
-  // puede venir de una casilla o de un desplegable de año: se mira cuál es.
+  // Un solo listener para toda la lista (delegación de eventos).
   $("lista-asignaturas").addEventListener("change", (e) => {
-    const control = e.target;
-    if (control.matches(".asig__curso")) {
-      elegirCursoEtiqueta(control.dataset.codigo, Number(control.value));
-      control.classList.toggle("asig__curso--movida", estado.cursoEtiqueta.has(control.dataset.codigo));
-      return;
-    }
-    if (control.checked) estado.marcadas.add(control.value);
-    else estado.marcadas.delete(control.value);
+    if (e.target.checked) estado.marcadas.add(e.target.value);
+    else estado.marcadas.delete(e.target.value);
     pintarResultado();
   });
 
