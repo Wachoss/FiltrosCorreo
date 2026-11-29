@@ -329,3 +329,116 @@
 [data-estilo="retro"] .mapa__punto { fill: #f00; stroke: #fff; }
 [data-estilo="retro"] .mapa__ciudad { fill: #000; stroke: #fff; font: bold 14px Arial, Helvetica, sans-serif; }
 [data-estilo="retro"] .selector__continuar { max-width: 200px; }
+
+/* ── Desplegables propios (desplegable.js) ───────────────────────────────────
+   La lista que abre un <select> la dibuja el sistema y no se puede pintar, así
+   que en retro se oculta el select y se usa una copia hecha con HTML. */
+[data-estilo="retro"] select.campo { display: none; }
+[data-estilo="retro"] .desplegable { display: block; position: relative; }
+
+[data-estilo="retro"] .desplegable__boton {
+  display: flex;
+  align-items: stretch;
+  width: 100%;
+  padding: 2px;
+  font: 14px Arial, Helvetica, sans-serif;
+  text-align: left;
+  color: var(--r-texto);
+  background: var(--r-ventana);
+  border: 2px solid;
+  border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde); /* hundido */
+  border-radius: 0;
+  cursor: default;
+}
+[data-estilo="retro"] .desplegable__valor {
+  flex: 1;
+  min-width: 0;
+  padding: 1px 4px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Cuadradito gris con la flecha, en relieve (sale al pulsar: hundido) */
+[data-estilo="retro"] .desplegable__flecha {
+  position: relative;
+  flex: none;
+  width: 18px;
+  background: var(--r-boton);
+  border: 2px solid;
+  border-color: var(--r-luz) #404040 #404040 var(--r-luz);
+  box-shadow: inset -1px -1px var(--r-sombra-borde);
+}
+[data-estilo="retro"] .desplegable__flecha::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -2px 0 0 -4px;
+  border: 4px solid transparent;
+  border-top: 4px solid #000;
+  border-bottom: 0;
+}
+[data-estilo="retro"] .desplegable--abierto .desplegable__flecha {
+  border-color: #404040 var(--r-luz) var(--r-luz) #404040;
+  box-shadow: none;
+}
+[data-estilo="retro"] .desplegable__boton:focus-visible { outline: 1px dotted #000; outline-offset: -4px; }
+[data-estilo="retro"] .desplegable__boton:focus-visible .desplegable__valor {
+  color: #fff;
+  background: var(--r-azul);
+}
+
+/* La lista: marco en relieve, fondo blanco, sin redondeos */
+[data-estilo="retro"] .desplegable__lista {
+  position: absolute;
+  z-index: 20;
+  top: 100%;
+  left: 0;
+  right: 0;
+  max-height: min(60vh, 320px);
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+  list-style: none;
+  font: 14px Arial, Helvetica, sans-serif;
+  color: var(--r-texto);
+  background: var(--r-ventana);
+  border: 2px solid;
+  border-color: var(--r-luz) #404040 #404040 var(--r-luz);
+  box-shadow: 1px 1px #000, inset -1px -1px var(--r-sombra-borde);
+}
+[data-estilo="retro"] .desplegable__lista[hidden] { display: none; }
+[data-estilo="retro"] .desplegable__grupo {
+  padding: 3px 6px 2px;
+  font-weight: bold;
+  color: var(--r-azul);
+  background: var(--r-boton);
+}
+[data-estilo="retro"] .desplegable__opcion {
+  padding: 2px 6px 2px 18px;
+  cursor: default;
+}
+[data-estilo="retro"] .desplegable__opcion--activa {
+  color: #fff;
+  background: var(--r-azul);
+}
+[data-estilo="retro"] .desplegable__opcion[aria-selected="true"]::before {
+  content: "\25B8";
+  margin: 0 4px 0 -12px;
+}
+
+/* Barra de desplazamiento cuadrada, de Windows 95 (Chrome); Firefox usa colores */
+[data-estilo="retro"] .desplegable__lista { scrollbar-color: var(--r-boton) #e0e0e0; }
+@supports selector(::-webkit-scrollbar) {
+  [data-estilo="retro"] .desplegable__lista { scrollbar-color: auto; }
+  [data-estilo="retro"] .desplegable__lista::-webkit-scrollbar { width: 17px; }
+  [data-estilo="retro"] .desplegable__lista::-webkit-scrollbar-track {
+    background: repeating-conic-gradient(#c0c0c0 0 25%, #fff 0 50%) 0 0 / 2px 2px;
+  }
+  [data-estilo="retro"] .desplegable__lista::-webkit-scrollbar-thumb {
+    background: var(--r-boton);
+    border: 2px solid;
+    border-color: var(--r-luz) #404040 #404040 var(--r-luz);
+    box-shadow: inset -1px -1px var(--r-sombra-borde);
+  }
+}
