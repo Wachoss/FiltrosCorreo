@@ -98,10 +98,12 @@
 [data-estilo="retro"] .boton:active,
 [data-estilo="retro"] .enlace:active,
 [data-estilo="retro"] .tema-boton:active,
-[data-estilo="retro"] .pastilla[aria-checked="true"] {
+[data-estilo="retro"] .pastilla[aria-checked="true"],
+[data-estilo="retro"] .pastilla[aria-pressed="true"] {
   border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
 }
-[data-estilo="retro"] .pastilla[aria-checked="true"] {
+[data-estilo="retro"] .pastilla[aria-checked="true"],
+[data-estilo="retro"] .pastilla[aria-pressed="true"] {
   background: var(--r-boton);
   color: var(--r-texto);
   font-weight: bold;
