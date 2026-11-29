@@ -63,3 +63,24 @@ export function codigosPorDefecto(estudio, cursos, itinerario = null) {
     .filter((a) => !itinerario || a.tipo !== "optativa" || itinerario.asignaturas.includes(a.codigo))
     .map((a) => a.codigo);
 }
+
+/**
+ * Junta los estudios que son la misma titulación con distinto plan
+ * (por ejemplo, Periodismo "Pla de 2025" y Periodismo "3r i 4t curs").
+ * Devuelve [{ id, nombre, centro, planes: [estudio, ...] }], con el plan más
+ * nuevo primero (el que dice "Pla de 2026" va antes que el que no dice año).
+ * La clave para juntar es el nombre en valenciano, que es el que siempre existe.
+ */
+export function titulacionesDe(estudios) {
+  const porNombre = new Map();
+  for (const e of estudios) {
+    const clave = e.nombre.va ?? Object.values(e.nombre)[0];
+    if (!porNombre.has(clave)) {
+      porNombre.set(clave, { id: e.id, nombre: e.nombre, centro: e.centro, planes: [] });
+    }
+    porNombre.get(clave).planes.push(e);
+  }
+  const anyo = (e) => Number(e.plan?.match(/\b(\d{4})\b/)?.[1] ?? 0);
+  for (const t of porNombre.values()) t.planes.sort((a, b) => anyo(b) - anyo(a));
+  return [...porNombre.values()];
+}

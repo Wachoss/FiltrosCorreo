@@ -149,6 +149,11 @@ code { font-family: var(--mono); font-size: 0.92em; }
 .paso__num { font: 500 12px var(--mono); color: var(--acento); }
 .paso__nota { margin: 8px 0 0; font-size: 13px; color: var(--tinta-suave); }
 
+/* Elección de plan, solo cuando una titulación tiene dos */
+.planes { margin-top: 16px; }
+.planes[hidden] { display: none; }
+.planes__etiqueta { margin: 0 0 8px; font-size: 14px; font-weight: 500; }
+
 /* Selector de itinerario, dentro del paso de asignaturas */
 .itinerario { margin-bottom: 20px; }
 .itinerario[hidden] { display: none; }
@@ -183,6 +188,12 @@ code { font-family: var(--mono); font-size: 0.92em; }
   cursor: pointer;
 }
 .pastilla:first-child { margin-left: 0; }
+
+/* Variante en columna: una opción por fila, para textos largos como los planes.
+   Igual que en fila se solapan los bordes, aquí se solapan arriba y abajo. */
+.pastillas--columna { flex-direction: column; }
+.pastillas--columna .pastilla { margin-left: 0; margin-top: -1px; text-align: left; line-height: 1.35; }
+.pastillas--columna .pastilla:first-child { margin-top: 0; }
 .pastilla:hover { background: var(--papel-2); }
 .pastilla[aria-checked="true"] { background: var(--tinta); color: var(--papel); }
 .pastilla:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; position: relative; }
@@ -384,9 +395,28 @@ code { font-family: var(--mono); font-size: 0.92em; }
 }
 @media (max-width: 520px) {
   .cabecera, .pagina, .pie { padding-left: 16px; padding-right: 16px; }
-  .intro { padding: 36px 0 28px; }
-  .guia__pasos { grid-template-columns: 1fr; }
-  .asig__casilla { grid-template-columns: 18px 56px 1fr; gap: 10px; }
+  .intro { padding: 32px 0 24px; }
+  .intro p { font-size: 16px; }
+
+  /* Los grupos de botones ocupan todo el ancho y se reparten el sitio a partes iguales.
+     flex: 1 significa "crece lo que puedas, lo mismo que tus hermanos". */
+  .pastillas .pastilla { flex: 1; padding: 11px 8px; }
+
+  /* Fila de asignatura en dos líneas: el código encima del nombre.
+     Así el nombre tiene casi todo el ancho y no se parte en tres líneas. */
+  .asig__casilla { grid-template-columns: 18px 1fr; gap: 0 12px; padding: 10px 0; }
+  .asig input { grid-row: 1 / span 2; }
+  .asig__codigo { font-size: 12px; line-height: 1.4; }
+  /* El desplegable del año, más grande para que se acierte con el dedo */
+  .asig__curso { padding: 7px 24px 7px 9px; }
+
+  /* Guía: el número a la izquierda en vez de encima, ocupa menos alto */
+  .guia { margin-top: 56px; }
+  .guia__pasos { grid-template-columns: 1fr; gap: 20px; }
+  .guia__pasos li { position: relative; padding-left: 36px; }
+  .guia__pasos li::before { position: absolute; left: 0; top: 2px; margin: 0; padding: 0; border: 0; }
+  .pie { margin-top: 48px; }
+  .resultado { padding: 16px; }
 }
 
 /* Si el nombre ocupa dos líneas, la segunda queda alineada con el texto, no con el cuadrado */

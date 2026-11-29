@@ -2,7 +2,7 @@
 // Interfaz: lee lo que elige el usuario, pinta la página y lanza la descarga.
 // La lógica de verdad está en datos.js (cargar/consultar) y generarXML.js (el XML).
 
-import { cargarUniversidades, cargarUniversidad, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto } from "./datos.js";
+import { cargarUniversidades, cargarUniversidad, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
 import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
 
 const IDIOMAS = [
@@ -27,7 +27,8 @@ const $ = (id) => document.getElementById(id);
 const estado = {
   datos: null,          // JSON de la universidad
   categoria: "grado",   // grado, doble-grado o master
-  estudio: null,        // estudio elegido
+  titulacion: null,     // titulación elegida, con todos sus planes
+  estudio: null,        // estudio elegido (un plan concreto de la titulación)
   cursos: [],           // cursos elegidos, ordenados: [2, 3]
   itinerario: null,     // itinerario o mención elegido (null = ninguno)
   idioma: "es",         // idioma de las etiquetas
@@ -63,22 +64,33 @@ function elegirCategoria(categoria) {
   estado.categoria = categoria;
   marcarPastilla("opciones-categoria", categoria);
   pintarEstudios();
-  elegirEstudio(estudiosDeCategoria()[0]);
+  elegirTitulacion(titulacionesDeCategoria()[0]);
 }
 
-/** Estudios del tipo elegido, ordenados por centro y luego por nombre. */
-function estudiosDeCategoria() {
-  return estado.datos.estudios
-    .filter((e) => e.tipo === estado.categoria)
-    .sort((a, b) =>
-      (a.centro ?? "").localeCompare(b.centro ?? "") ||
-      nombreEnIdioma(a.nombre, "es").localeCompare(nombreEnIdioma(b.nombre, "es"), "ca"));
+/** Titulaciones del tipo elegido, ordenadas por centro y luego por nombre. */
+function titulacionesDeCategoria() {
+  const estudios = estado.datos.estudios.filter((e) => e.tipo === estado.categoria);
+  return titulacionesDe(estudios).sort((a, b) =>
+    (a.centro ?? "").localeCompare(b.centro ?? "") ||
+    nombreCorto(a.nombre).localeCompare(nombreCorto(b.nombre), "ca"));
+}
+
+/** Elige una titulación y, de entrada, su primer plan (el que cubre 1.º). */
+function elegirTitulacion(titulacion) {
+  estado.titulacion = titulacion;
+  $("sel-estudio").value = titulacion.id;
+  pintarPlanes();
+  elegirEstudio(titulacion.planes[0]);
 }
 
 function elegirEstudio(estudio) {
   estado.estudio = estudio;
   estado.itinerario = null;
-  $("nota-plan").textContent = estado.datos.centros?.[estudio.centro] ?? "";
+  marcarPastilla("opciones-plan", estudio.id);
+  // Debajo del selector: el centro y, si la titulación solo tiene un plan, cuál es.
+  const unSoloPlan = estado.titulacion.planes.length === 1 && estudio.plan;
+  const centro = estado.datos.centros?.[estudio.centro] ?? "";
+  $("nota-plan").textContent = unSoloPlan ? `${centro} · ${textoPlan(estudio.plan)}` : centro;
   estado.cursoEtiqueta = new Map();
   estado.cursos = [cursosDe(estudio)[0]];
   pintarCursos();
@@ -167,25 +179,33 @@ function pintarCategorias() {
     .join("");
 }
 
-/** Desplegable de estudios de la categoría, agrupados por centro (<optgroup>). */
+/**
+ * Desplegable de titulaciones de la categoría, agrupadas por centro (<optgroup>).
+ * Una opción por titulación, con el nombre corto: el plan se elige aparte.
+ */
 function pintarEstudios() {
   const centros = estado.datos.centros ?? {};
   const porCentro = new Map();
-  for (const e of estudiosDeCategoria()) {
-    if (!porCentro.has(e.centro)) porCentro.set(e.centro, []);
-    porCentro.get(e.centro).push(e);
+  for (const t of titulacionesDeCategoria()) {
+    if (!porCentro.has(t.centro)) porCentro.set(t.centro, []);
+    porCentro.get(t.centro).push(t);
   }
   $("sel-estudio").innerHTML = [...porCentro]
-    .map(([centro, estudios]) => {
-      const opciones = estudios
-        .map((e) => {
-          const texto = nombreEnIdioma(e.nombre, "es") + (e.plan ? " — " + e.plan : "");
-          return `<option value="${e.id}">${escaparHTML(texto)}</option>`;
-        })
+    .map(([centro, titulaciones]) => {
+      const opciones = titulaciones
+        .map((t) => `<option value="${t.id}">${escaparHTML(nombreCorto(t.nombre))}</option>`)
         .join("");
       return `<optgroup label="${escaparHTML(centros[centro] ?? centro ?? "")}">${opciones}</optgroup>`;
     })
     .join("");
+}
+
+/** Botones para elegir plan. Solo se ven si la titulación tiene más de uno. */
+function pintarPlanes() {
+  const { planes } = estado.titulacion;
+  $("paso-plan").hidden = planes.length < 2;
+  $("opciones-plan").innerHTML = planes.length < 2 ? "" :
+    planes.map((e) => pastilla(e.id, escaparHTML(textoPlan(e.plan || "Plan actual")))).join("");
 }
 
 function pintarCursos() {
@@ -341,7 +361,12 @@ function conectarEventos() {
   });
 
   $("sel-estudio").addEventListener("change", (e) => {
-    elegirEstudio(estado.datos.estudios.find((est) => est.id === e.target.value));
+    elegirTitulacion(titulacionesDeCategoria().find((t) => t.id === e.target.value));
+  });
+
+  $("opciones-plan").addEventListener("click", (e) => {
+    const boton = e.target.closest("button");
+    if (boton) elegirEstudio(estado.titulacion.planes.find((p) => p.id === boton.dataset.valor));
   });
 
   $("opciones-curso").addEventListener("click", (e) => {
@@ -399,6 +424,29 @@ function marcarPastilla(contenedor, valor) {
 
 function escaparHTML(texto) {
   return String(texto).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+/**
+ * Nombre de la titulación sin el "Grau en" del principio: dentro de
+ * "Grado" o "Máster" ya se sabe qué es, y así cabe en una línea en el móvil.
+ * "Grau en Enginyeria Informàtica" → "Enginyeria Informàtica"
+ */
+function nombreCorto(nombres) {
+  return nombreEnIdioma(nombres, "es").replace(/^(Doble Grau en |Doble Grado en |Grau en |Grado en |Màster Universitari en |Màster Universitari |Máster Universitario en )/, "");
+}
+
+/**
+ * Texto del plan tal y como se enseña al usuario.
+ * TODO (Daniel): ahora sale tal cual viene del SIA, en valenciano:
+ *   "Pla de 2025 · Estudiantat de 1r i 2n curs"
+ * Haz que salga en castellano y más corto, por ejemplo:
+ *   "Plan 2025 · 1.º y 2.º curso"
+ * Pistas: encadena .replace() con expresiones regulares, igual que en
+ * nombreCorto() o slug(). Mira las variantes que hay con este comando:
+ *   grep -o '"plan": "[^"]*"' web/data/uji.json | sort -u
+ */
+function textoPlan(plan) {
+  return plan;
 }
 
 /** "Ingeniería Informática" → "ingenieria-informatica" */
