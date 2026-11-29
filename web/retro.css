@@ -328,7 +328,6 @@
 /* Portada del selector */
 [data-estilo="retro"] .intro--portada { text-align: center; }
 [data-estilo="retro"] .intro--portada h1 { max-width: none; font-size: 40px; }
-[data-estilo="retro"] .portada__etiqueta { font: bold 12px Arial, Helvetica, sans-serif !important; color: var(--r-texto) !important; }
 [data-estilo="retro"] .portada__texto { margin-left: auto !important; margin-right: auto !important; }
 [data-estilo="retro"] .caja-universidad { margin-left: auto; margin-right: auto; text-align: left; background: var(--r-boton); border: 2px solid; border-color: #fff #808080 #808080 #fff; }
 [data-estilo="retro"] .caja-universidad__titulo { font: bold 15px Arial, Helvetica, sans-serif; }
