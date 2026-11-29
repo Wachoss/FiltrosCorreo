@@ -347,9 +347,8 @@ function descargar() {
 
 function nombreArchivo() {
   const nombre = nombreEnIdioma(estado.estudio.nombre, "es").replace(/^(Doble )?Gra(u|do) en |^Màster Universitari en /, "");
-  // TODO (Daniel): con varios cursos, que el nombre los lleve todos,
-  // por ejemplo "filtros-informatica-2-3.xml". Ahora solo usa el primero.
-  return `filtros-${slug(nombre)}-${estado.cursos[0]}.xml`;
+  // Con varios cursos, el nombre los lleva todos: "filtros-informatica-2-3.xml".
+  return `filtros-${slug(nombre)}-${estado.cursos.join("-")}.xml`;
 }
 
 // ── Eventos ─────────────────────────────────────────────────────────────────
