@@ -3,6 +3,7 @@
 // La lógica de verdad está en datos.js (cargar/consultar) y generarXML.js (el XML).
 
 import { cargarUniversidades, cargarUniversidad, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
+import { posicionEnMapa } from "./mapa.js";
 import { leerUniversidad, guardarUniversidad } from "./memoria.js";
 import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
 
@@ -28,6 +29,7 @@ const $ = (id) => document.getElementById(id);
 const estado = {
   universidades: [],    // lista de universidades disponibles
   universidad: null,    // universidad elegida: { id, nombre, archivo }
+  seleccion: null,      // universidad marcada en el selector, antes de pulsar "Continuar"
   datos: null,          // JSON de la universidad
   categoria: "grado",   // grado, doble-grado o master
   titulacion: null,     // titulación elegida, con todos sus planes
@@ -52,12 +54,34 @@ async function iniciar() {
   }
 
   pintarUniversidades();
+  seleccionarUniversidad(estado.universidades[0]);
   conectarEventos();
 
   // Si ya elegiste universidad en otra visita, te lleva directo a ella.
   const guardada = universidadPorId(estado.universidades, leerUniversidad());
   if (guardada) await elegirUniversidad(guardada);
   else mostrarPantalla("universidad");
+}
+
+/** Marca una universidad en el selector y mueve el punto del mapa a su ciudad. */
+function seleccionarUniversidad(universidad) {
+  estado.seleccion = universidad;
+  marcarPastilla("opciones-universidad", universidad.id);
+  const punto = $("mapa-punto");
+  const texto = $("mapa-ciudad");
+  if (!universidad.ciudad) { // universidad sin ubicación: mapa sin punto
+    punto.setAttribute("visibility", "hidden");
+    texto.textContent = "";
+    return;
+  }
+  const { x, y, alinear } = posicionEnMapa(universidad.lat, universidad.lon);
+  punto.setAttribute("cx", x);
+  punto.setAttribute("cy", y);
+  punto.setAttribute("visibility", "visible");
+  texto.setAttribute("x", alinear === "end" ? x - 14 : x + 14);
+  texto.setAttribute("y", y + 5);
+  texto.setAttribute("text-anchor", alinear);
+  texto.textContent = universidad.ciudad;
 }
 
 /** Enseña una de las dos pantallas: "universidad" o "filtros". */
@@ -95,6 +119,7 @@ async function elegirUniversidad(universidad) {
 /** Vuelve a la pantalla de universidades y olvida la elección guardada. */
 function cambiarUniversidad() {
   guardarUniversidad(null);
+  seleccionarUniversidad(estado.universidad);
   mostrarPantalla("universidad");
 }
 
@@ -402,8 +427,9 @@ function nombreArchivo() {
 function conectarEventos() {
   $("opciones-universidad").addEventListener("click", (e) => {
     const boton = e.target.closest("button");
-    if (boton) elegirUniversidad(universidadPorId(estado.universidades, boton.dataset.valor));
+    if (boton) seleccionarUniversidad(universidadPorId(estado.universidades, boton.dataset.valor));
   });
+  $("btn-continuar").addEventListener("click", () => elegirUniversidad(estado.seleccion));
   $("btn-cambiar-universidad").addEventListener("click", cambiarUniversidad);
 
   $("opciones-categoria").addEventListener("click", (e) => {
