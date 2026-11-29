@@ -17,9 +17,9 @@
     <section class="intro">
       <h1>Cada asignatura en <mark>su etiqueta</mark> de Gmail.</h1>
       <p>
-        Elige tu estudio y tu curso, marca las asignaturas que haces y descarga un archivo de filtros.
-        Al importarlo en Gmail, los correos que lleven el código de la asignatura en el asunto
-        (por ejemplo <code>EI2603</code>) irán solos a su etiqueta.
+        Elige tu titulación y tus cursos, deja marcadas las asignaturas que haces y descarga el archivo de filtros.
+        Al importarlo en el Gmail de la universidad, cada correo que lleve el código de una asignatura en el asunto
+        (por ejemplo <code>EI2603</code>) irá solo a su etiqueta.
       </p>
     </section>
 
@@ -34,11 +34,17 @@
           <legend><span class="paso__num">02</span> Estudio</legend>
           <select id="sel-estudio" class="campo"></select>
           <p class="paso__nota" id="nota-plan"></p>
+          <div class="planes" id="paso-plan" hidden>
+            <p class="planes__etiqueta" id="titulo-plan">Hay más de un plan. ¿Cuál es el tuyo?</p>
+            <div class="pastillas pastillas--columna" id="opciones-plan" role="radiogroup" aria-labelledby="titulo-plan"></div>
+            <p class="paso__nota">Si no lo sabes, busca el código de una asignatura tuya en el aula virtual y comprueba que sale en la lista de abajo.</p>
+          </div>
         </fieldset>
 
         <fieldset class="paso">
-          <legend><span class="paso__num">03</span> Curso</legend>
-          <div class="pastillas" id="opciones-curso" role="radiogroup"></div>
+          <legend><span class="paso__num">03</span> Cursos</legend>
+          <div class="pastillas" id="opciones-curso" role="group" aria-label="Cursos"></div>
+          <p class="paso__nota">Puedes marcar varios si tienes asignaturas de más de un curso.</p>
         </fieldset>
 
         <fieldset class="paso">
@@ -60,6 +66,7 @@
             <button type="button" class="enlace" id="btn-todas">Marcar todas</button>
             <button type="button" class="enlace" id="btn-ninguna">Desmarcar todas</button>
           </div>
+          <p class="paso__nota paso__nota--lista">Desmarca las que no cursas. El número de la derecha es el año en el que irá su etiqueta: cámbialo si la haces en otro año, por ejemplo una que te quedó pendiente.</p>
           <div id="lista-asignaturas"></div>
         </fieldset>
       </form>
@@ -74,10 +81,14 @@
 
     <section class="guia" id="guia">
       <h2>Cómo importarlo</h2>
+      <p class="guia__aviso">
+        Hazlo desde un ordenador y con tu cuenta de la universidad: la app de Gmail del móvil no deja importar filtros.
+        Si lo has descargado en el móvil, envíate el archivo por correo y ábrelo en el ordenador.
+      </p>
       <ol class="guia__pasos">
         <li>
           <strong>Abre los ajustes.</strong>
-          En Gmail desde el ordenador, pulsa la rueda dentada y luego <em>Ver todos los ajustes</em>.
+          En Gmail, pulsa la rueda dentada de arriba a la derecha y luego <em>Ver todos los ajustes</em>.
         </li>
         <li>
           <strong>Ve a filtros.</strong>
@@ -89,7 +100,7 @@
         </li>
         <li>
           <strong>Crea los filtros.</strong>
-          Si quieres ordenar también los correos que ya tienes, marca <em>Aplicar los filtros nuevos a los correos existentes</em>. Después, <em>Crear filtros</em>.
+          Deja marcados todos los filtros. Si quieres ordenar también los correos que ya tienes, marca <em>Aplicar los filtros nuevos a los correos existentes</em>. Después, <em>Crear filtros</em>. Las etiquetas aparecen solas en la columna de la izquierda.
         </li>
       </ol>
     </section>

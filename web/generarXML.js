@@ -80,13 +80,18 @@ export function parteNumerica(codigo) {
   return codigo.replace(/\D/g, "");
 }
 
-/** Texto completo de la etiqueta: "1º año/1º Semestre/Programación I - 2603". */
+/**
+ * Texto completo de la etiqueta: "1º año/1º Semestre/Programación I - 2603".
+ * Si la asignatura trae `cursoEtiqueta` (el usuario la cursa en otro año que el
+ * del plan), se usa ese año en la etiqueta; si no, el `curso` del plan.
+ */
 export function textoEtiqueta(asignatura, idioma = "es") {
   const f = FORMATOS[idioma] ?? FORMATOS.es;
-  const { curso, semestre, codigo } = asignatura;
+  const { curso, cursoEtiqueta, semestre, codigo } = asignatura;
+  const anyo = cursoEtiqueta ?? curso;
   const cuatri = semestre === "1" || semestre === "2" ? f.semestre(semestre) : f.anual;
   const nombre = nombreEnIdioma(asignatura.nombre, idioma);
-  return `${f.anyo(curso)}/${cuatri}/${nombre} - ${parteNumerica(codigo)}`;
+  return `${f.anyo(anyo)}/${cuatri}/${nombre} - ${parteNumerica(codigo)}`;
 }
 
 /** Fecha en el formato que usa Gmail: 2026-11-04T10:08:34Z (sin milisegundos). */
