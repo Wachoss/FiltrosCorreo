@@ -376,7 +376,7 @@ function pintarResultado() {
   $("contador").textContent = `${elegidas.length} de ${total}`;
   $("btn-descargar").disabled = elegidas.length === 0;
   $("nombre-archivo").textContent = elegidas.length
-    ? `${nombreArchivo()} · ${elegidas.length} filtros`
+    ? `${nombreArchivo()} · ${elegidas.length}\u00a0filtros`
     : "Marca al menos una asignatura.";
 
   // La lista usa las mismas etiquetas que irán en el XML,
