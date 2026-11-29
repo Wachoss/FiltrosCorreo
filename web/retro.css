@@ -279,14 +279,14 @@
 [data-estilo="retro"] .resultado__archivo { margin: 4px 0 0; font-size: 11px; color: var(--r-texto); }
 
 /* Guía */
-[data-estilo="retro"] .guia { margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
+[data-estilo="retro"] .guia { padding-left: 0; padding-right: 0; margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
 [data-estilo="retro"] .guia h2 { margin: 0 0 6px; font: bold 22px "Times New Roman", Times, serif; letter-spacing: 0; color: var(--r-azul); }
 [data-estilo="retro"] .guia__aviso { margin: 0 0 8px; font-size: 15px; color: var(--r-texto); }
 [data-estilo="retro"] .guia__pasos { display: block; padding-left: 22px; list-style: decimal; }
 [data-estilo="retro"] .guia__pasos li { margin-bottom: 6px; padding-left: 0; font-size: 15px; color: var(--r-texto); }
 [data-estilo="retro"] .guia__pasos li::before { content: none; }
 [data-estilo="retro"] .guia__pasos strong { display: inline; margin: 0; color: inherit; font-weight: bold; }
-[data-estilo="retro"] .formulario { background: transparent; }
+[data-estilo="retro"] .formulario { background: transparent; padding-left: 0; padding-right: 0; }
 
 /* Pie */
 [data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 28px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
