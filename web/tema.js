@@ -1,5 +1,5 @@
 // tema.js
-// Apariencia de la web: dos interruptores independientes.
+// Apariencia de la web: dos interruptores (el oscuro/claro solo afecta al estilo actual).
 //   - oscuro / claro   → atributo data-theme  en <html>
 //   - retro / actual   → atributo data-estilo en <html>
 // Todo el aspecto vive en el CSS; este archivo solo pone los atributos.
@@ -42,10 +42,11 @@
     var tema = calcular(preferencias);
     raiz.setAttribute("data-theme", tema.oscuro ? "dark" : "light");
     raiz.setAttribute("data-estilo", tema.retro ? "retro" : "actual");
+    // Cada botón dice a qué cambiarías al pulsarlo
     var botones = document.querySelectorAll("[data-tema-boton]");
     for (var i = 0; i < botones.length; i++) {
-      var activo = botones[i].getAttribute("data-tema-boton") === "oscuro" ? tema.oscuro : tema.retro;
-      botones[i].setAttribute("aria-pressed", String(activo));
+      var esOscuro = botones[i].getAttribute("data-tema-boton") === "oscuro";
+      botones[i].textContent = esOscuro ? (tema.oscuro ? "Claro" : "Oscuro") : (tema.retro ? "Actual" : "Retro");
     }
   }
 
@@ -60,7 +61,7 @@
     var preferencias = leerGuardado();
     var tema = calcular(preferencias);
     if (boton.getAttribute("data-tema-boton") === "oscuro") preferencias.oscuro = !tema.oscuro;
-    else preferencias.retro = !tema.retro;
+    else preferencias.retro = !tema.retro; // el botón "estilo"
     guardar(preferencias);
     aplicar(preferencias);
   });

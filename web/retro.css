@@ -2,7 +2,7 @@
    Tema "retro": una página personal de 1997 (Times, botones de Windows 95,
    fondo de baldosas). Solo se aplica con <html data-estilo="retro">; lo pone tema.js.
    Usa el mismo HTML que el estilo actual: aquí solo se cambia el aspecto.
-   Con data-theme="dark" es la versión "noche" del mismo diseño.
+   Solo tiene versión clara.
    Solo fuentes del sistema (Times, Arial, Courier): no hay nada que descargar. */
 
 :root[data-estilo="retro"] {
@@ -31,28 +31,11 @@
   --raya: var(--r-raya);
   --acento: var(--r-azul);
   --acento-tinta: #ffffff;
+  color-scheme: light;
 }
 
-:root[data-estilo="retro"][data-theme="dark"] {
-  /* Modo noche: mismo diseño, con la ventana en gris carbón */
-  --r-fondo: #000040;
-  --r-baldosa: #000030;
-  --r-ventana: #1c1c1c;
-  --r-texto: #e8e8e8;
-  --r-suave: #aaaaaa;
-  --r-azul: #8fb4ff;
-  --r-rojo: #ff7070;
-  --r-sombra: #7a5c00;
-  --r-boton: #3c3c3c;
-  --r-luz: #707070;
-  --r-sombra-borde: #0c0c0c;
-  --r-fila: #25253f;
-  --r-caja: #2e2e12;
-  --r-codigo: #d9a0ff;
-  --r-raya: #555555;
-  --acento-tinta: #101030;
-  color-scheme: dark;
-}
+/* El retro solo existe en claro: el botón Oscuro se oculta y se ignora data-theme */
+[data-estilo="retro"] [data-tema-boton="oscuro"] { display: none; }
 
 [data-estilo="retro"] body {
   padding: 16px 8px 40px;
@@ -115,12 +98,10 @@
 [data-estilo="retro"] .boton:active,
 [data-estilo="retro"] .enlace:active,
 [data-estilo="retro"] .tema-boton:active,
-[data-estilo="retro"] .pastilla[aria-checked="true"],
-[data-estilo="retro"] .tema-boton[aria-pressed="true"] {
+[data-estilo="retro"] .pastilla[aria-checked="true"] {
   border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
 }
-[data-estilo="retro"] .pastilla[aria-checked="true"],
-[data-estilo="retro"] .tema-boton[aria-pressed="true"] {
+[data-estilo="retro"] .pastilla[aria-checked="true"] {
   background: var(--r-boton);
   color: var(--r-texto);
   font-weight: bold;
@@ -136,6 +117,17 @@
 [data-estilo="retro"] .pastillas--columna { align-items: flex-start; }
 [data-estilo="retro"] .temas { gap: 0; }
 [data-estilo="retro"] .tema-boton { margin: 0 0 0 2px; padding: 1px 8px; }
+/* El botón que lleva al estilo actual conserva el aspecto del estilo actual (plano, mono, tinta) */
+[data-estilo="retro"] .tema-boton[data-tema-boton="estilo"] {
+  font: 500 12px "IBM Plex Mono", ui-monospace, monospace;
+  color: #161a24;
+  background: #fbfcfd;
+  border: 1px solid #161a24;
+  padding: 2px 10px;
+  margin-left: 6px;
+  filter: none;
+}
+[data-estilo="retro"] .tema-boton[data-tema-boton="estilo"]:hover { background: #f0f3f8; }
 
 /* Cinta con texto que se desplaza */
 [data-estilo="retro"] .cinta {
