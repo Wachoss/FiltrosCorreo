@@ -3,7 +3,7 @@
 // La lógica de verdad está en datos.js (cargar/consultar) y generarXML.js (el XML).
 
 import { cargarUniversidades, cargarUniversidad, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
-import { posicionEnMapa } from "./mapa.js";
+import { posicionEnMapa, vistaCentradaEn, VISTA_COMPLETA } from "./mapa.js";
 import { leerUniversidad, guardarUniversidad } from "./memoria.js";
 import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
 
@@ -29,6 +29,7 @@ const $ = (id) => document.getElementById(id);
 const estado = {
   universidades: [],    // lista de universidades disponibles
   universidad: null,    // universidad elegida: { id, nombre, archivo }
+  animacionMapa: 0,     // id de la animación del zoom del mapa
   seleccion: null,      // universidad marcada en el selector, antes de pulsar "Continuar"
   datos: null,          // JSON de la universidad
   categoria: "grado",   // grado, doble-grado o master
@@ -63,25 +64,54 @@ async function iniciar() {
   else mostrarPantalla("universidad");
 }
 
-/** Marca una universidad en el selector y mueve el punto del mapa a su ciudad. */
+/** Marca una universidad en el selector, hace zoom a su zona en el mapa y pone su nombre. */
 function seleccionarUniversidad(universidad) {
   estado.seleccion = universidad;
   marcarPastilla("opciones-universidad", universidad.id);
   const punto = $("mapa-punto");
   const texto = $("mapa-ciudad");
-  if (!universidad.ciudad) { // universidad sin ubicación: mapa sin punto
+  if (!universidad.ciudad) { // universidad sin ubicación: mapa entero y sin punto
     punto.setAttribute("visibility", "hidden");
     texto.textContent = "";
+    moverVista(VISTA_COMPLETA);
     return;
   }
-  const { x, y, alinear } = posicionEnMapa(universidad.lat, universidad.lon);
+  const { x, y } = posicionEnMapa(universidad.lat, universidad.lon);
+  const vista = vistaCentradaEn(x, y);
+  // Con zoom, el punto y el texto se verían enormes; los reducimos para que midan lo mismo en pantalla.
+  const escala = VISTA_COMPLETA.ancho / vista.ancho;
   punto.setAttribute("cx", x);
   punto.setAttribute("cy", y);
+  punto.setAttribute("r", 7 / escala);
+  punto.setAttribute("stroke-width", 2.5 / escala);
   punto.setAttribute("visibility", "visible");
-  texto.setAttribute("x", alinear === "end" ? x - 14 : x + 14);
-  texto.setAttribute("y", y + 5);
-  texto.setAttribute("text-anchor", alinear);
-  texto.textContent = universidad.ciudad;
+  texto.setAttribute("x", x);
+  texto.setAttribute("y", y - 14 / escala);
+  texto.setAttribute("text-anchor", "middle");
+  texto.setAttribute("font-size", 15 / escala);
+  texto.setAttribute("stroke-width", 4 / escala);
+  texto.textContent = universidad.nombre;
+  moverVista(vista);
+}
+
+/** Anima el zoom del mapa: pasa poco a poco de la vista actual a la nueva (sin animar si lo prefieres). */
+function moverVista(destino) {
+  const svg = document.querySelector(".mapa__svg");
+  const origen = svg.viewBox.baseVal;
+  const desde = { x: origen.x, y: origen.y, ancho: origen.width, alto: origen.height };
+  cancelAnimationFrame(estado.animacionMapa);
+  const poner = (v) => svg.setAttribute("viewBox", `${v.x} ${v.y} ${v.ancho} ${v.alto}`);
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) { poner(destino); return; }
+  const inicio = performance.now();
+  const DURACION = 700;
+  const paso = (ahora) => {
+    const t = Math.min((ahora - inicio) / DURACION, 1);
+    const e = 1 - Math.pow(1 - t, 3); // frena al final
+    const mezcla = (a, b) => a + (b - a) * e;
+    poner({ x: mezcla(desde.x, destino.x), y: mezcla(desde.y, destino.y), ancho: mezcla(desde.ancho, destino.ancho), alto: mezcla(desde.alto, destino.alto) });
+    if (t < 1) estado.animacionMapa = requestAnimationFrame(paso);
+  };
+  estado.animacionMapa = requestAnimationFrame(paso);
 }
 
 /** Enseña una de las dos pantallas: "universidad" o "filtros". */

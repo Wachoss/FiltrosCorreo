@@ -15,3 +15,21 @@ export function posicionEnMapa(lat, lon) {
   const y = (LAT_MAX - lat) * PIXELES_POR_GRADO;
   return { x, y, alinear: x > ANCHO / 2 ? "end" : "start" };
 }
+
+const VISTA_COMPLETA = { x: 0, y: 0, ancho: ANCHO, alto: 500 };
+const ANCHO_ZOOM = 250; // cuánto mapa se ve al hacer zoom (en unidades del SVG): más pequeño = más cerca
+
+/** Vista del mapa (el viewBox) centrada en un punto y con zoom, sin salirse del dibujo. */
+export function vistaCentradaEn(x, y) {
+  const ancho = ANCHO_ZOOM;
+  const alto = (ancho * VISTA_COMPLETA.alto) / VISTA_COMPLETA.ancho;
+  const limitar = (valor, maximo) => Math.min(Math.max(valor, 0), maximo);
+  return {
+    x: limitar(x - ancho * 0.62, VISTA_COMPLETA.ancho - ancho), // el punto algo a la derecha: así se ve tierra a su alrededor y no solo mar
+    y: limitar(y - alto * 0.4, VISTA_COMPLETA.alto - alto),
+    ancho,
+    alto,
+  };
+}
+
+export { VISTA_COMPLETA };
