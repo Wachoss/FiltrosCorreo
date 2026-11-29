@@ -286,6 +286,11 @@
 [data-estilo="retro"] .guia__pasos li { margin-bottom: 6px; padding-left: 0; font-size: 15px; color: var(--r-texto); }
 [data-estilo="retro"] .guia__pasos li::before { content: none; }
 [data-estilo="retro"] .guia__pasos strong { display: inline; margin: 0; color: inherit; font-weight: bold; }
+[data-estilo="retro"] .limites { padding-left: 0; padding-right: 0; margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
+[data-estilo="retro"] .limites h2 { margin: 0 0 6px; font: bold 22px "Times New Roman", Times, serif; letter-spacing: 0; color: var(--r-azul); }
+[data-estilo="retro"] .limites__lista { display: block; padding-left: 22px; list-style: disc; }
+[data-estilo="retro"] .limites__lista li { margin-bottom: 10px; font-size: 15px; color: var(--r-texto); }
+[data-estilo="retro"] .limites__lista strong { color: inherit; font-weight: bold; }
 [data-estilo="retro"] .formulario { background: transparent; padding-left: 0; padding-right: 0; }
 
 /* Pie */
