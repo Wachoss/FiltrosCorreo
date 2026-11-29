@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Filtros de correo UJI</title>
+  <title>Filtros de correo para estudiantes</title>
   <meta name="description" content="Genera un archivo de filtros de Gmail con una etiqueta por asignatura. Proyecto no oficial de estudiantes.">
   <link rel="preload" href="fonts/schibsted-grotesk-variable-latin.woff2" as="font" type="font/woff2" crossorigin>
   <!-- Pone el tema guardado antes de pintar nada, para que no parpadee. Va aquí porque la CSP no admite scripts en línea. -->
@@ -25,6 +25,17 @@
   <div class="cinta solo-retro" aria-hidden="true"><p>*** BIENVENIDO/A *** Ya están TODOS los grados, dobles grados y másteres de la UJI *** Elige, marca y descarga *** Proyecto no oficial de estudiantes ***</p></div>
 
   <main class="pagina">
+    <!-- Pantalla 1: elegir universidad (se rellena desde data/universidades.json) -->
+    <section class="intro" id="pantalla-universidad" hidden>
+      <h1>¿En qué <mark>universidad</mark> estudias?</h1>
+      <p>Elige la tuya para ver sus titulaciones.</p>
+      <div class="pastillas pastillas--columna universidades" id="opciones-universidad" role="radiogroup" aria-label="Universidad"></div>
+      <p class="paso__nota">De momento solo está la UJI. Iremos añadiendo más.</p>
+    </section>
+
+    <!-- Pantalla 2: el flujo de siempre -->
+    <div id="pantalla-filtros" hidden>
+    <p class="universidad-actual">Universidad: <strong id="universidad-actual"></strong> <button type="button" class="enlace" id="btn-cambiar-universidad">Cambiar</button></p>
     <section class="intro">
       <h1>Cada asignatura en <mark>su etiqueta</mark> de Gmail.</h1>
       <p>
@@ -115,6 +126,7 @@
         </li>
       </ol>
     </section>
+    </div>
   </main>
 
   <footer class="pie">

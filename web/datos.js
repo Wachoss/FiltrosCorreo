@@ -18,6 +18,11 @@ export function cargarUniversidades() {
   return cargarJSON("universidades.json");
 }
 
+/** La universidad de la lista con ese id, o undefined si no existe. */
+export function universidadPorId(universidades, id) {
+  return universidades.find((u) => u.id === id);
+}
+
 /** Datos completos de una universidad (formato §4). */
 export function cargarUniversidad(universidad) {
   return cargarJSON(universidad.archivo);

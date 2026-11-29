@@ -320,3 +320,8 @@
   [data-estilo="retro"] .asig__casilla { grid-template-columns: 16px 1fr; gap: 0 8px; }
   [data-estilo="retro"] .cabecera, [data-estilo="retro"] .pie { padding-left: 6px; padding-right: 6px; }
 }
+
+/* Selector de universidad */
+[data-estilo="retro"] .universidades .pastilla { padding: 6px 12px; font-size: 14px; }
+[data-estilo="retro"] .universidad-actual { color: var(--r-texto); font: 13px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .universidad-actual strong { color: var(--r-texto); }
