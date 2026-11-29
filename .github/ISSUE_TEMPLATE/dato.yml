@@ -1,0 +1,30 @@
+name: Falta mi titulación o hay un dato mal
+description: Una asignatura, un código, un semestre o un plan que no coincide con la web oficial
+title: "[Datos] "
+labels: ["datos"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Los datos salen del SIA de la universidad. **No escribas datos personales**.
+  - type: input
+    id: universidad
+    attributes:
+      label: Universidad
+      placeholder: UJI
+    validations:
+      required: true
+  - type: input
+    id: titulacion
+    attributes:
+      label: Titulación y plan
+      placeholder: Grado en Bioquímica y Biología Molecular, plan de 2025
+    validations:
+      required: true
+  - type: textarea
+    id: que-pasa
+    attributes:
+      label: ¿Qué falta o qué está mal?
+      description: Si es posible, indica el código de la asignatura y qué debería poner.
+    validations:
+      required: true
