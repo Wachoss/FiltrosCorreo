@@ -98,10 +98,12 @@
 [data-estilo="retro"] .boton:active,
 [data-estilo="retro"] .enlace:active,
 [data-estilo="retro"] .tema-boton:active,
-[data-estilo="retro"] .pastilla[aria-checked="true"] {
+[data-estilo="retro"] .pastilla[aria-checked="true"],
+[data-estilo="retro"] .pastilla[aria-pressed="true"] {
   border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
 }
-[data-estilo="retro"] .pastilla[aria-checked="true"] {
+[data-estilo="retro"] .pastilla[aria-checked="true"],
+[data-estilo="retro"] .pastilla[aria-pressed="true"] {
   background: var(--r-boton);
   color: var(--r-texto);
   font-weight: bold;
@@ -144,7 +146,7 @@
   [data-estilo="retro"] .cinta p { animation: none; padding-left: 8px; }
 }
 
-[data-estilo="retro"] .pagina { max-width: none; padding: 12px 18px 18px; }
+[data-estilo="retro"] .pagina { max-width: none; padding: 12px 28px 18px; }
 
 /* Título */
 [data-estilo="retro"] .intro { max-width: none; padding: 14px 0 8px; text-align: center; }
@@ -211,16 +213,6 @@
   border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
   appearance: auto;
 }
-[data-estilo="retro"] .asig__curso {
-  padding: 1px 2px;
-  font: 13px "Courier New", monospace;
-  color: var(--r-texto);
-  background: var(--r-ventana);
-  border: 2px solid;
-  border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde);
-  appearance: auto;
-}
-[data-estilo="retro"] .asig__curso--movida { color: var(--r-rojo); border-color: var(--r-sombra-borde) var(--r-luz) var(--r-luz) var(--r-sombra-borde); }
 
 /* Lista de asignaturas, a franjas */
 [data-estilo="retro"] .semestre__titulo {
@@ -287,17 +279,20 @@
 [data-estilo="retro"] .resultado__archivo { margin: 4px 0 0; font-size: 11px; color: var(--r-texto); }
 
 /* Guía */
-[data-estilo="retro"] .guia { margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
+[data-estilo="retro"] .guia { padding-left: 0; padding-right: 0; margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
 [data-estilo="retro"] .guia h2 { margin: 0 0 6px; font: bold 22px "Times New Roman", Times, serif; letter-spacing: 0; color: var(--r-azul); }
 [data-estilo="retro"] .guia__aviso { margin: 0 0 8px; font-size: 15px; color: var(--r-texto); }
 [data-estilo="retro"] .guia__pasos { display: block; padding-left: 22px; list-style: decimal; }
 [data-estilo="retro"] .guia__pasos li { margin-bottom: 6px; padding-left: 0; font-size: 15px; color: var(--r-texto); }
 [data-estilo="retro"] .guia__pasos li::before { content: none; }
 [data-estilo="retro"] .guia__pasos strong { display: inline; margin: 0; color: inherit; font-weight: bold; }
-[data-estilo="retro"] .formulario { background: transparent; }
+[data-estilo="retro"] .formulario { background: transparent; padding-left: 0; padding-right: 0; }
 
 /* Pie */
-[data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 18px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
+[data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 28px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
+[data-estilo="retro"] .pie__enlaces { justify-content: center; font-size: 13px; }
+[data-estilo="retro"] .pie__enlaces a { color: #0000ee; }
+[data-estilo="retro"] .pie__enlaces a:visited { color: #551a8b; }
 [data-estilo="retro"] .navegador {
   display: inline-block;
   margin-top: 6px;
@@ -314,11 +309,11 @@
 }
 @media (max-width: 520px) {
   [data-estilo="retro"] body { padding: 8px 4px 24px; }
-  [data-estilo="retro"] .pagina { padding: 8px 10px 14px; }
+  [data-estilo="retro"] .pagina { padding: 8px 24px 14px; }
   [data-estilo="retro"] .intro h1 { font-size: 30px; }
   [data-estilo="retro"] .pastillas .pastilla { flex: 0 1 auto; padding: 5px 10px; }
   [data-estilo="retro"] .asig__casilla { grid-template-columns: 16px 1fr; gap: 0 8px; }
-  [data-estilo="retro"] .cabecera, [data-estilo="retro"] .pie { padding-left: 6px; padding-right: 6px; }
+  [data-estilo="retro"] .cabecera, [data-estilo="retro"] .pie { padding-left: 20px; padding-right: 20px; }
 }
 
 /* Selector de universidad */
@@ -327,7 +322,7 @@
 [data-estilo="retro"] .universidad-actual strong { color: var(--r-texto); }
 [data-estilo="retro"] .mapa__tierra { fill: #c0c0c0; stroke: #000; }
 [data-estilo="retro"] .mapa__punto { fill: #f00; stroke: #fff; }
-[data-estilo="retro"] .mapa__ciudad { fill: #000; stroke: #fff; font: bold 14px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .mapa__ciudad { fill: #000; stroke: #fff; font-family: Arial, Helvetica, sans-serif; font-weight: bold; }
 [data-estilo="retro"] .selector__continuar { max-width: 200px; }
 
 /* ── Desplegables propios (desplegable.js) ───────────────────────────────────
@@ -442,3 +437,18 @@
     box-shadow: inset -1px -1px var(--r-sombra-borde);
   }
 }
+
+/* Portada del selector */
+[data-estilo="retro"] .intro--portada { text-align: center; }
+[data-estilo="retro"] .intro--portada h1 { max-width: none; font-size: 40px; }
+[data-estilo="retro"] .portada__texto { margin-left: auto !important; margin-right: auto !important; }
+[data-estilo="retro"] .caja-universidad { margin-left: auto; margin-right: auto; text-align: left; background: var(--r-boton); border: 2px solid; border-color: #fff #808080 #808080 #fff; }
+[data-estilo="retro"] .caja-universidad__titulo { font: bold 15px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .rapidos { border-top: 4px double var(--r-raya); text-align: left; }
+[data-estilo="retro"] .rapidos li { font: 14px Arial, Helvetica, sans-serif; color: var(--r-texto); }
+[data-estilo="retro"] .rapidos li::before { font: bold 13px Arial, Helvetica, sans-serif; color: var(--r-rojo); }
+[data-estilo="retro"] .rapidos strong { color: inherit; }
+[data-estilo="retro"] .pie__creditos { font: 13px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .pie__creditos strong { color: inherit; }
+[data-estilo="retro"] .pie__creditos a { color: #00e; }
+[data-estilo="retro"] .notas { font: 12px Arial, Helvetica, sans-serif; color: var(--r-texto); text-align: center; border-top: 4px double var(--r-raya); padding-top: 12px; }

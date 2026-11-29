@@ -27,12 +27,14 @@
   <main class="pagina">
     <!-- Pantalla 1: elegir universidad (se rellena desde data/universidades.json) -->
     <div class="selector" id="pantalla-universidad" hidden>
-      <section class="intro">
-        <h1>¿En qué <mark>universidad</mark> estudias?</h1>
-        <p>Elige la tuya para ver sus titulaciones.</p>
-        <div class="pastillas pastillas--columna universidades" id="opciones-universidad" role="radiogroup" aria-label="Universidad"></div>
-        <p class="paso__nota">De momento solo está la UJI. Iremos añadiendo más.</p>
-        <button type="button" class="boton selector__continuar" id="btn-continuar">Continuar</button>
+      <section class="intro intro--portada">
+        <h1>Tu correo de la uni, <mark>ordenado por asignaturas</mark>.</h1>
+        <p class="portada__texto">Elige tu titulación y descarga un archivo de filtros de Gmail: cada correo que lleve el código de una asignatura en el asunto irá solo a su etiqueta.</p>
+        <div class="caja-universidad">
+          <h2 class="caja-universidad__titulo">¿En qué universidad estudias?</h2>
+          <div class="pastillas pastillas--columna universidades" id="opciones-universidad" role="radiogroup" aria-label="Universidad"></div>
+          <button type="button" class="boton selector__continuar" id="btn-continuar">Continuar</button>
+        </div>
       </section>
       <!-- Mapa decorativo (solo en pantallas grandes): no se puede tocar, solo marca la universidad elegida -->
       <figure class="mapa" aria-hidden="true">
@@ -43,6 +45,11 @@
           <text class="mapa__ciudad" id="mapa-ciudad" x="0" y="0"></text>
         </svg>
       </figure>
+      <ol class="rapidos" aria-label="Cómo funciona">
+        <li><strong>Elige</strong> tu titulación, tus cursos y las asignaturas que haces.</li>
+        <li><strong>Descarga</strong> un archivo <code>.xml</code>. Se genera en tu navegador: no se envía nada a ningún servidor.</li>
+        <li><strong>Importa</strong> el archivo en Gmail y listo: una etiqueta por asignatura, ordenadas por curso y semestre.</li>
+      </ol>
     </div>
 
     <!-- Pantalla 2: el flujo de siempre -->
@@ -100,7 +107,7 @@
             <button type="button" class="enlace" id="btn-todas">Marcar todas</button>
             <button type="button" class="enlace" id="btn-ninguna">Desmarcar todas</button>
           </div>
-          <p class="paso__nota paso__nota--lista">Desmarca las que no cursas. El número de la derecha es el año en el que irá su etiqueta: cámbialo si la haces en otro año, por ejemplo una que te quedó pendiente.</p>
+          <p class="paso__nota paso__nota--lista">Desmarca las que no cursas.</p>
           <div id="lista-asignaturas"></div>
         </fieldset>
       </form>
@@ -115,39 +122,80 @@
 
     <section class="guia" id="guia">
       <h2>Cómo importarlo</h2>
-      <p class="guia__aviso">
-        Hazlo desde un ordenador y con tu cuenta de la universidad: la app de Gmail del móvil no deja importar filtros.
-        Si lo has descargado en el móvil, envíate el archivo por correo y ábrelo en el ordenador.
-      </p>
-      <ol class="guia__pasos">
-        <li>
-          <strong>Abre los ajustes.</strong>
-          En Gmail, pulsa la rueda dentada de arriba a la derecha y luego <em>Ver todos los ajustes</em>.
-        </li>
-        <li>
-          <strong>Ve a filtros.</strong>
-          Entra en la pestaña <em>Filtros y direcciones bloqueadas</em>. Si ya tenías filtros de estas asignaturas, bórralos para no duplicarlos.
-        </li>
-        <li>
-          <strong>Importa el archivo.</strong>
-          Abajo del todo, <em>Importar filtros</em>, elige el <code>.xml</code> descargado y pulsa <em>Abrir archivo</em>.
-        </li>
-        <li>
-          <strong>Crea los filtros.</strong>
-          Deja marcados todos los filtros. Si quieres ordenar también los correos que ya tienes, marca <em>Aplicar los filtros nuevos a los correos existentes</em>. Después, <em>Crear filtros</em>. Las etiquetas aparecen solas en la columna de la izquierda.
-        </li>
-      </ol>
+      <!-- Botones para elegir la versión de la guía. guia.js los muestra y elige la que toca según el ancho de pantalla. -->
+      <div class="pastillas guia__dispositivo" id="guia-dispositivo" role="group" aria-label="Versión de la guía" hidden>
+        <button type="button" class="pastilla" data-vista="ordenador" aria-pressed="false">En ordenador</button>
+        <button type="button" class="pastilla" data-vista="movil" aria-pressed="false">En el móvil</button>
+      </div>
+
+      <div class="guia__vista" data-contenido="ordenador">
+        <p class="guia__aviso">
+          Lo más cómodo es hacerlo desde un ordenador y con tu cuenta de la universidad. La app de Gmail del móvil no tiene la opción de importar filtros.
+        </p>
+    <ol class="guia__pasos">
+          <li>
+            <strong>Abre los ajustes.</strong>
+            En Gmail, pulsa la rueda dentada de arriba a la derecha y luego <em>Ver todos los ajustes</em>.
+          </li>
+          <li>
+            <strong>Ve a filtros.</strong>
+            Entra en la pestaña <em>Filtros y direcciones bloqueadas</em>. Si ya tenías filtros de estas asignaturas, bórralos para no duplicarlos.
+          </li>
+          <li>
+            <strong>Importa el archivo.</strong>
+            Abajo del todo, <em>Importar filtros</em>, elige el <code>.xml</code> descargado y pulsa <em>Abrir archivo</em>.
+          </li>
+          <li>
+            <strong>Crea los filtros.</strong>
+            Deja marcados todos los filtros. Si quieres ordenar también los correos que ya tienes, marca <em>Aplicar los filtros nuevos a los correos existentes</em>. Después, <em>Crear filtros</em>. Las etiquetas aparecen solas en la columna de la izquierda.
+          </li>
+        </ol>
+      </div>
+
+      <div class="guia__vista" data-contenido="movil">
+        <p class="guia__aviso">
+          La app de Gmail no deja importar filtros, pero desde el navegador del móvil se puede si pides la versión de ordenador. Es más incómodo y no lo hemos podido probar en todos los móviles; si no te funciona, pásate el archivo a un ordenador.
+        </p>
+        <ol class="guia__pasos">
+          <li>
+            <strong>Descarga el archivo.</strong>
+            Pulsa <em>Descargar filtros</em>. Normalmente queda en la carpeta Descargas, pero según el navegador puede guardarse en otro sitio.
+          </li>
+          <li>
+            <strong>Abre Gmail en el navegador.</strong>
+            Entra en <code>mail.google.com</code> desde Chrome o Safari (no desde la app) y activa la versión de ordenador. En Chrome está en el menú ⋮ y en Safari en el botón <em>aA</em>. El nombre cambia según el móvil. Si te propone abrir la app, dile que no.
+          </li>
+          <li>
+            <strong>Importa el archivo.</strong>
+            Con la versión de ordenador, sigue los pasos de la guía de ordenador: rueda dentada, <em>Ver todos los ajustes</em>, <em>Filtros y direcciones bloqueadas</em> e <em>Importar filtros</em>. Busca el <code>.xml</code> en Descargas.
+          </li>
+          <li>
+            <strong>Crea los filtros.</strong>
+            Deja marcados todos, pulsa <em>Crear filtros</em> y comprueba que han salido las etiquetas. Si no aparece la opción de importar, envíate el archivo por correo y repítelo desde un ordenador.
+          </li>
+        </ol>
+      </div>
     </section>
+    <div class="notas">
+      <p id="pie-datos"></p>
+      <p>Los nombres en castellano e inglés son traducciones propias. Si ves un error, compruébalo en la web oficial de tu universidad.</p>
+    </div>
     </div>
   </main>
 
   <footer class="pie">
-    <p id="pie-datos"></p>
-    <p>Los nombres en castellano e inglés son traducciones propias. Si ves un error, compruébalo en la web oficial de tu universidad.</p>
+    <p class="pie__creditos">Hecho por <strong>Daniel "Santos" Martín</strong> · <a href="https://www.linkedin.com/in/daniel-martin-s/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href="https://github.com/Wachoss/FiltrosCorreo" target="_blank" rel="noopener noreferrer">Código en GitHub</a></p>
+    <nav class="pie__enlaces" aria-label="Ayuda y sugerencias">
+      <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=error.yml" target="_blank" rel="noopener noreferrer">Informar de un error</a>
+      <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=dato.yml" target="_blank" rel="noopener noreferrer">Falta mi titulación o hay un dato mal</a>
+      <a href="https://github.com/Wachoss/FiltrosCorreo/issues/new?template=mejora.yml" target="_blank" rel="noopener noreferrer">Sugerir una mejora</a>
+    </nav>
+    <p class="pie__nota">Se abre en GitHub (hace falta una cuenta gratuita). No se envía nada desde esta web.</p>
     <p class="navegador solo-retro" aria-hidden="true">Mejor visto con Netscape Navigator a 800x600</p>
   </footer>
   </div>
 
   <script type="module" src="app.js"></script>
+  <script type="module" src="guia.js"></script>
 </body>
 </html>

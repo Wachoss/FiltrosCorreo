@@ -19,7 +19,7 @@ y luego abrir <http://localhost:8000>. En GitHub Pages funcionará sin hacer nad
 | `data/uji.json` | Informática 1.º (estudio 269) y Matemática Computacional 2.º (estudio 223), unidos desde `scrapeos/`. |
 | `datos.js` | Carga los JSON y responde preguntas: qué cursos tiene un estudio, qué asignaturas tiene un curso. |
 | `generarXML.js` | Lógica pura. Dos plantillas (`PLANTILLA_FEED` y `PLANTILLA_ENTRY`) con huecos `{{codigo}}`, `{{etiqueta}}`… La función `rellenar()` los sustituye; `generarXML()` rellena una `PLANTILLA_ENTRY` por asignatura y las mete en el feed. Da exactamente el mismo XML que `generar_xml.py`. |
-| `app.js` | Interfaz. Todo lo elegido vive en el objeto `estado`; cada cambio lo actualiza y vuelve a pintar. La vista previa del árbol usa la misma función `textoEtiqueta()` que el XML. |
+| `app.js` | Interfaz. Todo lo elegido vive en el objeto `estado`; cada cambio lo actualiza y vuelve a pintar. La vista previa de etiquetas (planas, `Nombre - código`) usa la misma función `textoEtiqueta()` que el XML. |
 | `index.html`, `estilos.css` | Estructura y estilo. Los colores están en variables al principio del CSS (claro y oscuro). |
 
 Nota: la carpeta `data/` está dentro de `web/` (y no al lado, como dice §3) porque GitHub Pages solo publica la raíz del repo o `/docs`, y así la web es autocontenida.

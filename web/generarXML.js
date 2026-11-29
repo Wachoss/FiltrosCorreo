@@ -29,29 +29,10 @@ const PLANTILLA_ENTRY = `  <entry>
     <apps:property name='sizeUnit' value='s_smb'/>
   </entry>`;
 
-// ── Formato de las etiquetas en cada idioma ─────────────────────────────────
-// Formato acordado: "2º año/1º Semestre/Sistemas Operativos - 1014".
-// Gmail anida las etiquetas usando "/".
-
-const ORDINAL_VA = { 1: "1r", 2: "2n", 3: "3r", 4: "4t" };
-
-const FORMATOS = {
-  es: {
-    anyo: (n) => `${n}º año`,
-    semestre: (s) => `${s}º Semestre`,
-    anual: "Anual",
-  },
-  va: {
-    anyo: (n) => `${ORDINAL_VA[n] ?? n + "é"} any`,
-    semestre: (s) => `${ORDINAL_VA[s] ?? s} semestre`,
-    anual: "Anual",
-  },
-  en: {
-    anyo: (n) => `Year ${n}`,
-    semestre: (s) => `Semester ${s}`,
-    anual: "Full year",
-  },
-};
+// ── Formato de las etiquetas ────────────────────────────────────────────────
+// La etiqueta es plana: "Sistemas Operativos - 1014". No lleva "/" (curso ni semestre):
+// Gmail solo crea la etiqueta del filtro, no las carpetas padre, así que una ruta
+// "3º año/1º Semestre/..." sale en la barra lateral como un nombre larguísimo y cortado.
 
 // ── Funciones auxiliares ────────────────────────────────────────────────────
 
@@ -80,18 +61,9 @@ export function parteNumerica(codigo) {
   return codigo.replace(/\D/g, "");
 }
 
-/**
- * Texto completo de la etiqueta: "1º año/1º Semestre/Programación I - 2603".
- * Si la asignatura trae `cursoEtiqueta` (el usuario la cursa en otro año que el
- * del plan), se usa ese año en la etiqueta; si no, el `curso` del plan.
- */
+/** Texto de la etiqueta: "Programación I - 2603". */
 export function textoEtiqueta(asignatura, idioma = "es") {
-  const f = FORMATOS[idioma] ?? FORMATOS.es;
-  const { curso, cursoEtiqueta, semestre, codigo } = asignatura;
-  const anyo = cursoEtiqueta ?? curso;
-  const cuatri = semestre === "1" || semestre === "2" ? f.semestre(semestre) : f.anual;
-  const nombre = nombreEnIdioma(asignatura.nombre, idioma);
-  return `${f.anyo(anyo)}/${cuatri}/${nombre} - ${parteNumerica(codigo)}`;
+  return `${nombreEnIdioma(asignatura.nombre, idioma)} - ${parteNumerica(asignatura.codigo)}`;
 }
 
 /** Fecha en el formato que usa Gmail: 2026-11-04T10:08:34Z (sin milisegundos). */

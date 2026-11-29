@@ -1,0 +1,15 @@
+name: Sugerir una mejora
+description: Una idea para que la web sea más útil
+title: "[Idea] "
+labels: ["mejora"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por la idea. **No escribas datos personales**.
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría que hiciera la web?
+    validations:
+      required: true
