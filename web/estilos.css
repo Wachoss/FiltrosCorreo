@@ -417,6 +417,11 @@ code { font-family: var(--mono); font-size: 0.92em; }
   color: var(--tinta-suave);
 }
 .pie p { margin: 0 0 4px; }
+.pie__creditos { font-size: 14px; }
+.pie__creditos strong { color: var(--tinta); font-weight: 600; }
+.pie__creditos a { color: var(--acento); text-underline-offset: 3px; }
+.notas { margin-top: 56px; font-size: 12px; color: var(--tinta-suave); }
+.notas p { margin: 0 0 4px; }
 
 /* ── Móvil ──────────────────────────────────────────────── */
 
@@ -472,15 +477,29 @@ code { font-family: var(--mono); font-size: 0.92em; }
 .universidad-actual strong { color: var(--tinta); font-weight: 600; }
 .universidad-actual .enlace { margin-left: 8px; }
 
-/* Pantalla de universidad con mapa (el mapa solo se ve en pantallas grandes) */
+/* Pantalla de universidad: portada con título, selector, mapa grande y tres pasos */
 .mapa { display: none; margin: 0; }
+.intro--portada { max-width: none; padding: 48px 0 8px; }
+.portada__etiqueta { margin: 0 0 14px !important; font: 500 12px var(--mono) !important; letter-spacing: 0.04em; text-transform: uppercase; color: var(--acento) !important; }
+.intro--portada h1 { max-width: 14em; font-size: clamp(34px, 6vw, 64px); }
+.portada__texto { max-width: 34em; }
+.caja-universidad { margin-top: 32px; padding: 24px; max-width: 460px; background: var(--papel); border: 1px solid var(--tinta); }
+.caja-universidad__titulo { margin: 0; font: 600 18px var(--sans); }
+.caja-universidad .universidades { margin: 14px 0 12px; max-width: none; }
+.rapidos { list-style: none; margin: 40px 0 0; padding: 24px 0 0; border-top: 1px solid var(--raya); display: grid; gap: 20px; counter-reset: rapido; }
+.rapidos li { counter-increment: rapido; font-size: 15px; color: var(--tinta-suave); }
+.rapidos li::before { content: counter(rapido, decimal-leading-zero); display: block; margin-bottom: 8px; font: 500 12px var(--mono); color: var(--acento); }
+.rapidos strong { color: var(--tinta); font-weight: 600; }
 @media (min-width: 900px) {
-  .selector { display: grid; grid-template-columns: minmax(0, 1fr) 400px; gap: 48px; align-items: center; }
-  .mapa { display: block; padding-top: 24px; }
+  .selector { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); column-gap: 32px; align-items: center; }
+  .intro--portada { padding-top: 40px; }
+  .mapa { display: block; }
+  .mapa__svg { max-height: 720px; }
+  .rapidos { grid-column: 1 / -1; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 48px; }
 }
 .mapa__svg { width: 100%; height: auto; display: block; }
 .mapa__tierra { fill: var(--papel-2); stroke: var(--tinta); stroke-width: 1; stroke-linejoin: round; }
 .mapa__recuadro { fill: none; stroke: var(--raya); stroke-dasharray: 4 4; }
 .mapa__punto { fill: var(--acento); stroke: var(--papel); stroke-width: 2.5; }
 .mapa__ciudad { fill: var(--tinta); font: 500 15px var(--sans); paint-order: stroke; stroke: var(--papel); stroke-width: 4px; }
-.selector__continuar { margin-top: 20px; max-width: 280px; }
+.selector__continuar { margin-top: 8px; max-width: 280px; }
