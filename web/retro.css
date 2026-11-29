@@ -457,3 +457,9 @@
 [data-estilo="retro"] .pie__creditos strong { color: inherit; }
 [data-estilo="retro"] .pie__creditos a { color: #00e; }
 [data-estilo="retro"] .notas { font: 12px Arial, Helvetica, sans-serif; color: var(--r-texto); text-align: center; border-top: 4px double var(--r-raya); padding-top: 12px; }
+
+/* Contador de visitas: el de las páginas de los 90, con dígitos rojos sobre negro */
+[data-estilo="retro"] .contador-retro { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 4px 8px; background: var(--r-boton); border: 2px solid; border-color: #fff #808080 #808080 #fff; font: bold 11px Arial, Helvetica, sans-serif; letter-spacing: 0; color: var(--r-texto); }
+[data-estilo="retro"] .contador-retro__digits { padding: 2px; gap: 1px; background: #000; border: 2px solid; border-color: #808080 #fff #fff #808080; }
+[data-estilo="retro"] .contador-retro__digit { min-width: 0; padding: 1px 3px; background: #000; border: 0; border-radius: 0; font: bold 16px "Courier New", Courier, monospace; color: #ff3030; text-shadow: 0 0 3px #ff0000; }
+[data-estilo="retro"] .contador-retro--off { opacity: 1; color: var(--r-rojo); }
