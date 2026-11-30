@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Investigació en Cervell i Conducta (Pla de 2021)
 SBT001|1|2|Obligatòria|Anàlisi Avançada de Dades
 SBT002|1|Anual|Obligatòria|Tècniques Experimentals Avançades en Neurociència
 SBT003|1|1|Optativa|Música, Cervell i Emoció: Neurobiologia i Aplicacions Clíniques

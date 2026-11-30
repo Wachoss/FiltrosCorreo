@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Història i Identitats en el Mediterrani Occidental (segles XV-XIX) (Pla de 2014)
 SBO001|1|1|Obligatòria|Historiadors i Historiografia del Mediterrani Occidental en l'Edat Moderna
 SBO002|1|1|Obligatòria|Fonts, Paleografia i Iniciació al Treball de l'Historiador
 SBO003|1|1|Obligatòria|Institucions Polítiques i Poders Territorials

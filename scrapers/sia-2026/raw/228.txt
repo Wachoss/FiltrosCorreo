@@ -1,3 +1,4 @@
+SIA - Grau en Enginyeria Elèctrica
 EE1001|1|2|Formació bàsica|Àlgebra (Matemàtiques)
 EE1002|1|1|Formació bàsica|Càlcul I (Matemàtiques)
 EE1003|1|1|Formació bàsica|Informàtica

@@ -1,3 +1,4 @@
+SIA - Màster Universitari Erasmus Mundus en Robòtica Intel·ligent Marina i Marítima (Pla de 2024)
 SJO001|1|1|Obligatòria|UTLN - Transversal Skills 1
 SJO002|1|1|Obligatòria|UTLN - Marine Environment
 SJO003|1|1|Obligatòria|UTLN - Robotics and Control

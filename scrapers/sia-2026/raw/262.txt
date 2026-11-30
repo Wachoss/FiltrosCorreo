@@ -1,3 +1,4 @@
+SIA - Doble Grau en Mestre o Mestra en Educació Infantil i Primària
 IP0102|1|2|Obligatòria|Llengua Espanyola
 IP0104|1|2|Formació bàsica|Psicologia del Desenvolupament (0-6 anys)
 IP0105|1|1|Formació bàsica|Educació per a la Salut

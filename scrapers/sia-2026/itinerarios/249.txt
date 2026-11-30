@@ -1,3 +1,3 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/249/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/249/itinerarios, 2026-11-30)
 mencio|Estudis de Llengua i Literatura (Espanyol i Català)|HU2407,HU2426,HU2434,HU2436,HU2438,HU2440,HU2442
 mencio|Filosofia Pràctica|HU2408,HU2423,HU2435,HU2437,HU2439,HU2441,HU2443

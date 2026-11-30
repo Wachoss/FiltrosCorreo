@@ -1,3 +1,4 @@
+SIA - Doble Grau en Comunicació Audiovisual i Humanitats
 CH0101|1|1|Formació bàsica|Comunicació Oral i Escrita (Espanyol)
 CH0102|1|1|Formació bàsica|Comunicació Oral i Escrita (Català)
 CH0103|1|1|Formació bàsica|Teoria de la Imatge

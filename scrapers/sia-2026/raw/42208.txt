@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Sistemes Intel·ligents (Pla de 2023)
 SJK001|1|1|Obligatòria|Cyber-physical and Robotic Intelligent Systems
 SJK002|1|1|Obligatòria|Computer Vision
 SJK003|1|1|Obligatòria|Machine Learning

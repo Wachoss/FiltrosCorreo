@@ -1,3 +1,4 @@
+SIA - Grau en Relacions Laborals i Recursos Humans
 RL0901|1|1|Formació bàsica|Introducció a la Comptabilitat (Empresa)
 RL0902|1|1|Formació bàsica|Introducció a la Sociologia (Sociologia)
 RL0903|1|1|Formació bàsica|Introducció al Dret (Dret)

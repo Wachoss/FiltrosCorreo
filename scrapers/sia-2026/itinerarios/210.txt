@@ -1,2 +1,2 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/210/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/210/itinerarios, 2026-11-30)
 NONE

@@ -1,3 +1,4 @@
+SIA - Grau en Dret (Pla de 2024)
 DR2401|1|1|Formació bàsica|Història del Dret
 DR2402|1|1|Formació bàsica|Dret Romà
 DR2403|1|1|Formació bàsica|Teoria i Pràctica del Dret

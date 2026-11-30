@@ -1,4 +1,4 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/207/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/207/itinerarios, 2026-11-30)
 itinerari|Traducció Científica i Tècnica (Anglès - Català)|TI0925,TI0939,TI0951,TI0960,TI0961,TI0973
 itinerari|Traducció Literària (Anglès - Català)|TI0925,TI0943,TI0951,TI0960,TI0963,TI0975
 itinerari|Traducció Audiovisual (Anglès - Català)|TI0925,TI0933,TI0952,TI0960,TI0965,TI0977

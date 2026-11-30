@@ -1,3 +1,4 @@
+SIA - Grau en Matemàtica Computacional
 MT1001|1|1|Formació bàsica|Matemàtiques I
 MT1002|1|1|Formació bàsica|Informàtica Bàsica
 MT1003|1|1|Formació bàsica|Programació I
@@ -8,9 +9,9 @@ MT1008|1|2|Formació bàsica|Programació II
 MT1016|1|2|Obligatòria|Fonaments del Càlcul Diferencial
 MT1017|1|2|Obligatòria|Àlgebra Lineal
 MT1050|1|1|Formació bàsica|Estructura de Computadors
-MT1009|2|2|Formació bàsica|Organització i Gestió d'Empreses
-MT1011|2|1|Formació bàsica|Ampliació de Matemàtiques
-MT1012|2|1|Formació bàsica|Estadística i Optimització
+MT1009|2|2|Formació bàsica|Organització i Gestió d'Empreses (Empresa)
+MT1011|2|1|Formació bàsica|Ampliació de Matemàtiques (Matemàtiques)
+MT1012|2|1|Formació bàsica|Estadística i Optimització (Estadística)
 MT1013|2|1|Obligatòria|Estructures de Dades
 MT1014|2|1|Obligatòria|Sistemes Operatius
 MT1015|2|1|Obligatòria|Introducció a Xarxes

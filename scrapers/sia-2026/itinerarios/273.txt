@@ -1,2 +1,2 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/273/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/273/itinerarios, 2026-11-30)
 mencio|Filosofia Pràctica|CH0145,CH0208,CH0223,CH0235,CH0237,CH0239,CH0241

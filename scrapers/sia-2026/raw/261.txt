@@ -1,3 +1,4 @@
+SIA - Grau en Química (Pla de 2025)
 QU2501|1|1|Formació bàsica|Biologia
 QU2502|1|1|Formació bàsica|Física I
 QU2503|1|Anual|Formació bàsica|Estructura i Enllaç Químic

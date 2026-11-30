@@ -1,3 +1,4 @@
+SIA - Grau en Psicologia
 PS1001|1|2|Formació bàsica|Anàlisi de Dades en Psicologia (Estadística)
 PS1002|1|1|Formació bàsica|Tecnologies de la Informació i Fonts Documentals en Psicologia (Informàtica)
 PS1004|1|2|Formació bàsica|Fonaments de Neurociència I: Aspectes Cel·lulars (Biologia)

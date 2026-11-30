@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Química Teòrica i Modelització Computacional (Pla de 2021)
 SJJ001|1|Anual|Obligatòria|Fonaments Matemàtics de la Mecànica Quàntica
 SJJ004|1|Anual|Obligatòria|Tècniques Computacionals i Càlcul Numèric
 SJJ009|2|Anual|Optativa|Tècniques Computacionals Avançades

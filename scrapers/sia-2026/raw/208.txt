@@ -1,3 +1,4 @@
+SIA - Grau en Química
 QU0901|1|1|Formació bàsica|Biologia
 QU0902|1|1|Formació bàsica|Física I
 QU0903|1|1|Formació bàsica|Història del Pensament Científic (Història)

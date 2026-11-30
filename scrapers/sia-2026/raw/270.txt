@@ -1,3 +1,4 @@
+SIA - Grau en Matemàtica Computacional (Pla de 2026)
 MT2601|1|1|Formació bàsica|Àlgebra Lineal I
 MT2602|1|1|Formació bàsica|Eines de Programació
 MT2603|1|1|Obligatòria|Programació I

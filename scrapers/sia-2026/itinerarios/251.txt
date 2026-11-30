@@ -1,2 +1,3 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/251/itinerarios, 2026-11-05)
-NONE
+# tipo|nombre|codigos (fuente: /2026/estudio/251/itinerarios, 2026-11-30)
+mencio|Economia Internacional i Regional|EC2431,EC2433,EC2434,EC2436,EC2446,EC2447,EC2452
+mencio|Anàlisi Econòmica|EC2426,EC2429,EC2432,EC2435,EC2443,EC2444,EC2445,EC2448

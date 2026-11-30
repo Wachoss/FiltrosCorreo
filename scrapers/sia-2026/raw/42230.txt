@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Biotecnologia Aplicada a la Salut Global
 SCF001|1|1|Obligatòria|One Health: Reptes en Salut, Sostenibilitat i Societat
 SCF002|1|1|Obligatòria|Disseny i Models Experimentals en Biociències
 SCF003|1|1|Obligatòria|Eines Òmiques i Bioinformàtica

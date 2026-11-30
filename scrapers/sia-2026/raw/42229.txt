@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Enginyeria Industrial (Pla de 2026)
 SJR001|1|1|Obligatòria|Instal·lacions de Fluids i Màquines Hidràuliques
 SJR002|1|1|Obligatòria|Anàlisi i Disseny de Processos Químics
 SJR003|1|1|Obligatòria|Sistemes Integrats de Fabricació

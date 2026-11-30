@@ -1,3 +1,4 @@
+SIA - Grau en Criminologia i Seguretat (Pla de 2020)
 CS2001|1|Anual|Formació bàsica|Constitució, Sistema de Fonts i Drets Fonamentals (Dret)
 CS2003|1|Anual|Formació bàsica|Criminologia
 CS2005|1|1|Formació bàsica|Introducció a la Psicologia (Psicologia)

@@ -1,3 +1,4 @@
+SIA - Grau en Finances i Comptabilitat (Pla de 2024)
 FC2401|1|1|Formació bàsica|Introducció a la Comptabilitat
 FC2402|1|1|Formació bàsica|Fonaments de Direcció d'Empreses
 FC2403|1|1|Formació bàsica|Introducció a les Operacions Financeres

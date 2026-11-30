@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Sistema de Justícia Penal
 SRH002|1|1|Obligatòria|Delictes contra els Béns Jurídics Individuals i Col·lectius
 SRH003|1|1|Obligatòria|Processos Judicials Penals
 SRH007|1|2|Optativa|La Violència de Gènere: Tractament Jurídic

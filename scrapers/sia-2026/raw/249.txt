@@ -1,3 +1,4 @@
+SIA - Grau en Humanitats (Pla de 2024)
 HU2401|1|1|Formació bàsica|Filosofia Antiga i Medieval
 HU2402|1|1|Formació bàsica|Llengua i Cultura Clàssiques
 HU2403|1|1|Formació bàsica|Fonaments Gramaticals i Pragmàtics de la Llengua Catalana

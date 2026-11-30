@@ -1,3 +1,3 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/223/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/223/itinerarios, 2026-11-30)
 itinerari|Intensificació en Informàtica|MT1022,MT1024,MT1045,MT1046,MT1047
 itinerari|Intensificació en Matemàtiques|MT1025,MT1033,MT1036,MT1037,MT1048,MT1049

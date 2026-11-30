@@ -1,3 +1,4 @@
+SIA - Grau en Disseny i Desenvolupament de Videojocs (Pla de 2025)
 VJ2501|1|1|Formació bàsica|Programació I
 VJ2502|1|1|Formació bàsica|Cultura Visual
 VJ2503|1|1|Formació bàsica|Fonaments del Dibuix Artístic Digital

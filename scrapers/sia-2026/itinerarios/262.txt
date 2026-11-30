@@ -1,4 +1,4 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/262/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/262/itinerarios, 2026-11-30)
 mencio|Anglés|IP0116,IP0259,IP0263,IP0267,IP0271,IP0275
 mencio|Educació Fisica|IP0210,IP0249,IP0258,IP0266,IP0270,IP0272
 mencio|Música|IP0216,IP0222,IP0257,IP0265,IP0269,IP0276

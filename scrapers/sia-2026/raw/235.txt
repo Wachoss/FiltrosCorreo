@@ -1,3 +1,4 @@
+SIA - Grau en Medicina (Pla de 2017)
 MD1702|1|1|Formació bàsica|Bioquímica
 MD1703|1|1|Formació bàsica|Anatomia General, Embriologia i Histologia General (Anatomia Humana)
 MD1704|1|1|Formació bàsica|Biologia

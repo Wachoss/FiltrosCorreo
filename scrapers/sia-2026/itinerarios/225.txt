@@ -1,4 +1,4 @@
-# itinerari|nombre|codigos (fuente: /2026/estudio/225/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/225/itinerarios, 2026-11-30)
 itinerari|Enginyeria del Programari|EI1031,EI1032,EI1039,EI1040,EI1041,EI1048,EI1049,EI1050
 itinerari|Sistemes d'Informació|EI1029,EI1030,EI1036,EI1037,EI1038,EI1045,EI1046,EI1047
 itinerari|Tecnologies de la Informació|EI1033,EI1034,EI1042,EI1043,EI1044,EI1051,EI1052,EI1053

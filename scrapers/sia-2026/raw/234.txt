@@ -1,3 +1,4 @@
+SIA - Grau en Humanitats: Estudis Interculturals (Pla de 2015)
 HU1501|2|1|Formació bàsica|Llengua Catalana
 HU1502|2|1|Formació bàsica|Llengua Espanyola
 HU1503|2|2|Formació bàsica|Lingüística
