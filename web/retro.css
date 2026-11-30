@@ -56,7 +56,7 @@
 /* La "ventana" */
 [data-estilo="retro"] .marco {
   display: block;
-  max-width: 900px;
+  max-width: 1160px;
   margin: 0 auto;
   background: var(--r-ventana);
   border: 3px ridge var(--r-boton);
@@ -162,7 +162,7 @@
 
 /* Dos columnas, como la tabla de antes */
 [data-estilo="retro"] .rejilla {
-  grid-template-columns: minmax(0, 1fr) 250px;
+  grid-template-columns: minmax(0, 1fr) 310px;
   gap: 14px;
   padding-top: 12px;
   border-top: 4px double var(--r-raya);
@@ -272,11 +272,13 @@
   color: var(--r-codigo);
   transform: none;
 }
+/* El guion cuelga a la izquierda y el texto partido queda alineado, dentro de la caja */
+[data-estilo="retro"] .arbol li.arbol__hoja > span { padding-left: 2ch; text-indent: -2ch; overflow-wrap: anywhere; }
 [data-estilo="retro"] .arbol:empty::before { content: "(vacío)"; font: 13px "Courier New", monospace; color: var(--r-suave); }
 [data-estilo="retro"] .boton { display: block; width: 100%; margin: 8px 0 0; padding: 6px; font-weight: bold; font-size: 15px; }
 [data-estilo="retro"] .boton:hover { filter: none; }
 [data-estilo="retro"] .boton:disabled { color: var(--r-sombra-borde); text-shadow: 1px 1px var(--r-luz); background: var(--r-boton); }
-[data-estilo="retro"] .resultado__archivo { margin: 4px 0 0; font-size: 11px; color: var(--r-texto); }
+[data-estilo="retro"] .resultado__archivo { margin: 4px 0 0; font-size: 11px; overflow-wrap: anywhere; color: var(--r-texto); }
 
 /* Guía */
 [data-estilo="retro"] .guia { padding-left: 0; padding-right: 0; margin: 14px 0 0; padding-top: 12px; border-top: 4px double var(--r-raya); background: transparent; }
