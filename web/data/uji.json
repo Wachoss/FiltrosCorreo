@@ -5,7 +5,7 @@
   "dominioCorreo": "uji.es"
  },
  "cursoAcademico": "2026/2027",
- "actualizado": "2026-11-04",
+ "actualizado": "2026-11-30",
  "centros": {
   "ESTCE": "Escola Superior de Tecnologia i Ciències Experimentals",
   "FCHS": "Facultat de Ciències Humanes i Socials",
@@ -6395,7 +6395,28 @@
     {
      "tipo": "itinerario",
      "nombre": {
-      "va": "Applied Chemistry"
+      "va": "Dual"
+     },
+     "asignaturas": [
+      "QU0931",
+      "QU0932",
+      "QU0933",
+      "QU0934",
+      "QU0935",
+      "QU0936",
+      "QU0937",
+      "QU0938",
+      "QU0939",
+      "QU0940",
+      "QU0941",
+      "QU0942",
+      "QU0943"
+     ]
+    },
+    {
+     "tipo": "itinerario",
+     "nombre": {
+      "va": "Química Aplicada"
      },
      "asignaturas": [
       "QU0933",
@@ -6407,7 +6428,7 @@
     {
      "tipo": "itinerario",
      "nombre": {
-      "va": "Fundamental Chemistry"
+      "va": "Química Fonamental"
      },
      "asignaturas": [
       "QU0936",
@@ -8054,7 +8075,7 @@
     {
      "tipo": "mencion",
      "nombre": {
-      "va": "Scriptwriting and Directing"
+      "va": "Guió i Direcció"
      },
      "asignaturas": [
       "CA2519",
@@ -8070,7 +8091,7 @@
     {
      "tipo": "mencion",
      "nombre": {
-      "va": "New Format Design"
+      "va": "Ideació de Formats"
      },
      "asignaturas": [
       "CA2522",
@@ -14646,7 +14667,38 @@
      "tipo": "obligatoria"
     }
    ],
-   "itinerarios": []
+   "itinerarios": [
+    {
+     "tipo": "mencion",
+     "nombre": {
+      "va": "Direcció i Emprenedoria"
+     },
+     "asignaturas": [
+      "AE2430",
+      "AE2433",
+      "AE2435",
+      "AE2438",
+      "AE2439",
+      "AE2442",
+      "AE2452"
+     ]
+    },
+    {
+     "tipo": "mencion",
+     "nombre": {
+      "va": "Innovació en la Gestió"
+     },
+     "asignaturas": [
+      "AE2431",
+      "AE2432",
+      "AE2434",
+      "AE2436",
+      "AE2437",
+      "AE2441",
+      "AE2452"
+     ]
+    }
+   ]
   },
   {
    "id": "243",
@@ -16311,7 +16363,39 @@
      "tipo": "obligatoria"
     }
    ],
-   "itinerarios": []
+   "itinerarios": [
+    {
+     "tipo": "mencion",
+     "nombre": {
+      "va": "Economia Internacional i Regional"
+     },
+     "asignaturas": [
+      "EC2431",
+      "EC2433",
+      "EC2434",
+      "EC2436",
+      "EC2446",
+      "EC2447",
+      "EC2452"
+     ]
+    },
+    {
+     "tipo": "mencion",
+     "nombre": {
+      "va": "Anàlisi Econòmica"
+     },
+     "asignaturas": [
+      "EC2426",
+      "EC2429",
+      "EC2432",
+      "EC2435",
+      "EC2443",
+      "EC2444",
+      "EC2445",
+      "EC2448"
+     ]
+    }
+   ]
   },
   {
    "id": "257",
@@ -25839,15 +25923,6 @@
      "tipo": "optativa"
     },
     {
-     "codigo": "SRU022",
-     "nombre": {
-      "va": "Metodologia d'Investigació i Eixida al Terreny: Competències Transversals"
-     },
-     "curso": 1,
-     "semestre": "2",
-     "tipo": "optativa"
-    },
-    {
      "codigo": "SRU020",
      "nombre": {
       "va": "Pràctiques Acadèmiques Externes I"
@@ -25863,6 +25938,15 @@
      },
      "curso": 2,
      "semestre": "1",
+     "tipo": "optativa"
+    },
+    {
+     "codigo": "SRU022",
+     "nombre": {
+      "va": "Metodologia d'Investigació i Eixida al Terreny: Competències Transversals"
+     },
+     "curso": 1,
+     "semestre": "2",
      "tipo": "optativa"
     },
     {
@@ -26697,6 +26781,33 @@
      "tipo": "optativa"
     },
     {
+     "codigo": "SRY005",
+     "nombre": {
+      "va": "Medi Ambient"
+     },
+     "curso": 1,
+     "semestre": "1",
+     "tipo": "optativa"
+    },
+    {
+     "codigo": "SRY006",
+     "nombre": {
+      "va": "Finances Sostenibles"
+     },
+     "curso": 1,
+     "semestre": "2",
+     "tipo": "optativa"
+    },
+    {
+     "codigo": "SRY007",
+     "nombre": {
+      "va": "Gestió de la RSC"
+     },
+     "curso": 1,
+     "semestre": "2",
+     "tipo": "optativa"
+    },
+    {
      "codigo": "SRY009",
      "nombre": {
       "va": "Treball Final de Màster"
@@ -26704,6 +26815,15 @@
      "curso": 1,
      "semestre": "2",
      "tipo": "tfg"
+    },
+    {
+     "codigo": "SRY012",
+     "nombre": {
+      "va": "Dimensions de la RSC"
+     },
+     "curso": 1,
+     "semestre": "1",
+     "tipo": "obligatoria"
     },
     {
      "codigo": "SRY013",

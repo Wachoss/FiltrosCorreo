@@ -1,3 +1,4 @@
+SIA - Doble Grau en Disseny i Desenvolupament de Videojocs i Comunicació Audiovisual
 VC0101|1|1|Formació bàsica|Programació I
 VC0103|1|1|Formació bàsica|Fonaments del Dibuix Artístic Digital
 VC0105|1|1|Obligatòria|Matemàtica Discreta i Càlcul

@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Gestió Financera i Comptabilitat Avançada (Pla de 2026)
 SRW001|1|Anual|Obligatòria|Experiències Professionals en Finances i Comptabilitat
 SRW002|1|1|Obligatòria|Gestió Financera Avançada de l'Empresa
 SRW003|1|2|Obligatòria|Gestió de Carteres

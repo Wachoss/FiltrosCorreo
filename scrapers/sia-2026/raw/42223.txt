@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Psicopedagogia (Pla de 2025)
 SCC001|1|1|Obligatòria|Educació Inclusiva
 SCC002|1|1|Obligatòria|Atenció Psicopedagògica a les Dificultats Específiques d'Aprenentatge
 SCC003|1|1|Obligatòria|Avaluació i Diagnòstic Educatiu de Persones, Materials i Centres

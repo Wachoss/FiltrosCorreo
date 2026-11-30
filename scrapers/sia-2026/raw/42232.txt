@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Química Teòrica i Modelització Computacional (Pla de 2026)
 SJS001|1|Anual|Obligatòria|Mecànica Quàntica en Física i Química
 SJS002|1|Anual|Obligatòria|Mecànica Estadística en Química
 SJS003|1|Anual|Obligatòria|Programació i Tècniques Computacionals

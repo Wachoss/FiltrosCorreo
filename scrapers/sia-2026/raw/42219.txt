@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Innovació en Comunicació (Pla de 2025)
 SBY001|1|1|Obligatòria|Metodologies d'Investigació en Comunicació
 SBY002|1|1|Obligatòria|Anàlisi i Investigació de la Informació Periodística
 SBY003|1|1|Obligatòria|Tècniques Avançades de Creació Narrativa Audiovisual

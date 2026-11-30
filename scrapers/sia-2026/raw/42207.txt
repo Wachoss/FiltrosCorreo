@@ -1,3 +1,4 @@
+SIA - Màster Universitari Erasmus Mundus en Tecnologia Geoespacial (Pla de 2022)
 SJL001|1|1|Obligatòria|UJI - Programming
 SJL002|1|1|Obligatòria|UJI - Earth Observation and Remote Sensing
 SJL003|1|1|Obligatòria|UJI - Databases and Data Management

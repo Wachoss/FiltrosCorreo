@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Enginyeria Industrial
 SJA001|1|1|Obligatòria|Disseny de Màquines
 SJA002|1|1|Obligatòria|Anàlisi i Disseny de Processos Químics
 SJA003|1|1|Obligatòria|Electrònica Industrial i Instrumentació

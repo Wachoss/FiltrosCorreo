@@ -1,4 +1,4 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/275/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/275/itinerarios, 2026-11-30)
 itinerari|Estructures|EM2627,EM2634,EM2638,EM2646,EM2652
 itinerari|Instal·lacions|EM2628,EM2634,EM2643,EM2644,EM2650
 itinerari|Màquines|EM2620,EM2634,EM2641,EM2645,EM2649

@@ -1,10 +1,11 @@
+SIA - Màster Universitari en Cooperació al Desenvolupament (Pla de 2025)
 SRU001|1|1|Obligatòria|Conceptes Bàsics del Desenvolupament
 SRU002|1|1|Obligatòria|Cooperació al Desenvolupament
 SRU010|1|2|Optativa|Polítiques de Governança i Economia Sostenible
 SRU011|1|2|Optativa|Polítiques de Sostenibilitat Ambiental
 SRU012|1|2|Optativa|Polítiques de Desenvolupament Social i Humà
-SRU022|1|2|Optativa|Metodologia d'Investigació i Eixida al Terreny: Competències Transversals
 SRU020|2|1|Pràctiques|Pràctiques Acadèmiques Externes I
 SRU021|2|1|Optativa|Introducció a la Investigació
+SRU022|1|2|Optativa|Metodologia d'Investigació i Eixida al Terreny: Competències Transversals
 SRU030|2|1|Pràctiques|Pràctiques Acadèmiques Externes II
 SRU032|2|1|Projecte final|Treball de Final de Màster

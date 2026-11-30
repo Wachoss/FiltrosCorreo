@@ -1,3 +1,4 @@
+SIA - Grau en Enginyeria Informàtica (Pla de 2026)
 EI2601|1|1|Formació bàsica|Àlgebra Lineal
 EI2602|1|1|Formació bàsica|Eines de Programació
 EI2603|1|1|Formació bàsica|Programació I

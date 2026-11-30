@@ -1,3 +1,4 @@
+SIA - Grau en Infermeria
 IN1101|1|1|Formació bàsica|Bioestadística (Estadística)
 IN1102|1|1|Formació bàsica|Bioquímica
 IN1103|1|1|Formació bàsica|Anatomia Humana
@@ -8,24 +9,24 @@ IN1107|1|2|Formació bàsica|Farmacologia Bàsica i Administració de Medicament
 IN1108|1|2|Formació bàsica|Nutrició Humana
 IN1109|1|2|Formació bàsica|Ètica i Legislació (Ètica)
 IN1110|1|2|Formació bàsica|Psicologia
-IN1111|2|Anual|Obligatòria|Fonaments Teòrics i Metodològics
-IN1112|2|Anual|Obligatòria|Determinants de Salut
-IN1113|2|Anual|Obligatòria|Salut Pública
-IN1114|2|Anual|Obligatòria|Programes de Salut en Infància, Adolescència i Edat Reproductiva
-IN1115|2|Anual|Obligatòria|Programes de Salut en Adults i Persones Majors
-IN1116|2|Anual|Obligatòria|Cures Bàsiques d'Infermeria
-IN1117|2|Anual|Obligatòria|Cures d'Infermeria en Processos Osteoarticulars
-IN1118|2|Anual|Obligatòria|Cures d'Infermeria en Processos Digestius, Renals i Endocrins
-IN1119|2|Anual|Obligatòria|Cures d'Infermeria en Processos Cardiovasculars i Respiratoris
-IN1120|3|Anual|Obligatòria|Cures de la Dona
-IN1121|3|Anual|Obligatòria|Cures en la Infància i l'Adolescència
-IN1122|3|Anual|Obligatòria|Cures d'Infermeria en Persones Majors
-IN1123|3|Anual|Obligatòria|Cures de Salut Mental
-IN1124|3|Anual|Obligatòria|Processos Crònics
-IN1125|3|Anual|Obligatòria|Gestió de Cures en l'Àmbit Sociosanitari
-IN1126|3|Anual|Obligatòria|Cures en les Malalties Transmissibles
-IN1127|3|Anual|Obligatòria|Cures en les Malalties Neurològiques i Sensorials
-IN1128|3|Anual|Obligatòria|Cures Oncològiques
+IN1111|2|1,2|Obligatòria|Fonaments Teòrics i Metodològics
+IN1112|2|1,2|Obligatòria|Determinants de Salut
+IN1113|2|1,2|Obligatòria|Salut Pública
+IN1114|2|1,2|Obligatòria|Programes de Salut en Infància, Adolescència i Edat Reproductiva
+IN1115|2|1,2|Obligatòria|Programes de Salut en Adults i Persones Majors
+IN1116|2|1,2|Obligatòria|Cures Bàsiques d'Infermeria
+IN1117|2|1,2|Obligatòria|Cures d'Infermeria en Processos Osteoarticulars
+IN1118|2|1,2|Obligatòria|Cures d'Infermeria en Processos Digestius, Renals i Endocrins
+IN1119|2|1,2|Obligatòria|Cures d'Infermeria en Processos Cardiovasculars i Respiratoris
+IN1120|3|1,2|Obligatòria|Cures de la Dona
+IN1121|3|1,2|Obligatòria|Cures en la Infància i l'Adolescència
+IN1122|3|1,2|Obligatòria|Cures d'Infermeria en Persones Majors
+IN1123|3|1,2|Obligatòria|Cures de Salut Mental
+IN1124|3|1,2|Obligatòria|Processos Crònics
+IN1125|3|1,2|Obligatòria|Gestió de Cures en l'Àmbit Sociosanitari
+IN1126|3|1,2|Obligatòria|Cures en les Malalties Transmissibles
+IN1127|3|1,2|Obligatòria|Cures en les Malalties Neurològiques i Sensorials
+IN1128|3|1,2|Obligatòria|Cures Oncològiques
 IN1129|4|1|Obligatòria|Cures Pal·liatives
 IN1130|4|1|Obligatòria|Cures d'Infermeria en Urgències i Emergències
 IN1131|4|1|Obligatòria|Cures Crítiques

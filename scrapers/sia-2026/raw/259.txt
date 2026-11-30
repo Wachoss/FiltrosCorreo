@@ -1,3 +1,4 @@
+SIA - Grau en Comunicació Audiovisual (Pla de 2025)
 CA2501|1|1|Formació bàsica|Comunicació Oral i Escrita (Espanyol)
 CA2502|1|1|Formació bàsica|Comunicació Oral i Escrita (Català)
 CA2503|1|1|Formació bàsica|Teoria de la Imatge

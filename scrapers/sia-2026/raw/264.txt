@@ -1,3 +1,4 @@
+SIA - Grau en Traducció i Interpretació (Pla de 2026)
 TI2601|1|Anual|Formació bàsica|Traducció Anglès-Català I
 TI2602|1|Anual|Formació bàsica|Traducció Anglès-Espanyol I
 TI2603|1|Anual|Formació bàsica|Cultura i Societat dels Països de Parla Anglesa

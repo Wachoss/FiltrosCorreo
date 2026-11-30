@@ -1,3 +1,4 @@
+SIA - Grau en Arquitectura Tècnica (Pla de 2020)
 ED2004|1|1|Formació bàsica|Anglès (Idioma Modern)
 ED2005|1|1|Formació bàsica|Materials de Construcció I: Fonaments
 ED2010|1|2|Obligatòria|Construcció I: Fonaments

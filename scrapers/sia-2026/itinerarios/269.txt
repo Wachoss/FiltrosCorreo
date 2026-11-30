@@ -1,4 +1,4 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/269/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/269/itinerarios, 2026-11-30)
 mencio|Enginyeria de Computadors|EI2629,EI2639,EI2653,EI2654,EI2657,EI2659,EI2660,EI2662
 mencio|Enginyeria del Programari|EI2635,EI2637,EI2644,EI2649,EI2650,EI2651,EI2661,EI2663
 mencio|Intel·ligència Artificial|EI2626,EI2630,EI2633,EI2636,EI2640,EI2643,EI2648,EI2655

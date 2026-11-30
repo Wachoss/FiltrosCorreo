@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Tècniques Cromatogràfiques Aplicades (Pla de 2013)
 SIY001|1|1|Obligatòria|Cromatografia de Gasos i Espectrometria de Masses
 SIY002|1|1|Obligatòria|Cromatografia de Líquids
 SIY003|1|1|Obligatòria|Tècniques de Tractament de Mostres

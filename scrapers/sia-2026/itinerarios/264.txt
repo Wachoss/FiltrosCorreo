@@ -1,4 +1,4 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/264/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/264/itinerarios, 2026-11-30)
 itinerari|Interpretació|TI2643,TI2650,TI2656,TI2663,TI2664
 itinerari|Traducció, Accessibilitat i Localització Audiovisual|TI2634,TI2635,TI2651,TI2653,TI2660,TI2664
 itinerari|Traducció Cientificotècnica i Sanitària|TI2638,TI2639,TI2650,TI2655,TI2662,TI2664

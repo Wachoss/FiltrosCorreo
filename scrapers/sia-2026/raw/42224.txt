@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Química Aplicada i Farmacològica (Pla de 2025)
 SJQ001|1|1|Obligatòria|Tècniques de Modelització en Química Aplicada
 SJQ002|1|1|Obligatòria|Nanociència
 SJQ003|1|1|Obligatòria|Tècniques de Caracterització Estructural

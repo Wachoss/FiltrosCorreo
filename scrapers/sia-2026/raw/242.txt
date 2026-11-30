@@ -1,3 +1,4 @@
+SIA - Grau en Enginyeria en Disseny Industrial i Desenvolupament de Productes (Pla de 2020)
 DI2001|1|1|Formació bàsica|Física I
 DI2002|1|1|Formació bàsica|Matemàtiques I
 DI2003|1|1|Formació bàsica|Expressió Gràfica I

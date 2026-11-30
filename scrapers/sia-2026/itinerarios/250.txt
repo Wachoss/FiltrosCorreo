@@ -1,2 +1,3 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/250/itinerarios, 2026-11-05)
-NONE
+# tipo|nombre|codigos (fuente: /2026/estudio/250/itinerarios, 2026-11-30)
+mencio|Direcció i Emprenedoria|AE2430,AE2433,AE2435,AE2438,AE2439,AE2442,AE2452
+mencio|Innovació en la Gestió|AE2431,AE2432,AE2434,AE2436,AE2437,AE2441,AE2452

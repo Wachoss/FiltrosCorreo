@@ -1,2 +1,2 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/220/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/220/itinerarios, 2026-11-30)
 itinerari|Dual|EQ1032,EQ1033,EQ1034,EQ1036,EQ1037,EQ1038,EQ1039,EQ1040,EQ1041,EQ1042,EQ1043,EQ1044,EQ1099

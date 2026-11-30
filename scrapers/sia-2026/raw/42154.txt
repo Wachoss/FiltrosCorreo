@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Matemàtica Computacional (Pla de 2013) (Presencial)
 SIQ005|1|1|Obligatòria|Modelització de Sistemes Discrets
 SIQ006|1|1|Obligatòria|Modelització de Sistemes Continus
 SIQ007|1|1|Obligatòria|Anàlisi Estadística de Sistemes

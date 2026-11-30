@@ -73,7 +73,7 @@ for linea in (AQUI / "estudios.tsv").read_text(encoding="utf-8").splitlines():
 datos = {
     "universidad": {"id": "uji", "nombre": "Universitat Jaume I", "dominioCorreo": "uji.es"},
     "cursoAcademico": "2026/2027",
-    "actualizado": "2026-11-04",
+    "actualizado": "2026-11-30",
     "centros": CENTROS,
     "estudios": estudios,
 }

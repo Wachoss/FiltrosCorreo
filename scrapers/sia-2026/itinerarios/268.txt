@@ -1,4 +1,4 @@
-# tipo|nombre|codigos (fuente: /2026/estudio/268/itinerarios, 2026-11-05)
+# tipo|nombre|codigos (fuente: /2026/estudio/268/itinerarios, 2026-11-30)
 itinerari|Avaluació i Tractaments Psicològics|PS2630,PS2634,PS2636,PS2642,PS2646
 itinerari|Intervenció en Desenvolupament Humà i Educació|PS2616,PS2627,PS2639,PS2640,PS2643
 itinerari|Intervenció Psicosocial en les Organitzacions i la Comunitat|PS2624,PS2626,PS2635,PS2641,PS2645

@@ -1,3 +1,4 @@
+SIA - Màster Universitari en Advocacia i Procura
 SRT001|1|Anual|Obligatòria|Formació per a la Pràctica Civil
 SRT002|1|1|Obligatòria|Formació per a la Pràctica Administrativa
 SRT003|1|1|Obligatòria|Formació per a la Pràctica Constitucional i Internacional Pública

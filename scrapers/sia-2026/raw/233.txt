@@ -1,3 +1,4 @@
+SIA - Grau en Història i Patrimoni (Pla de 2015)
 HP1501|2|1|Formació bàsica|Llengua Catalana
 HP1502|2|1|Formació bàsica|Llengua Espanyola
 HP1503|2|2|Formació bàsica|Lingüística
