@@ -452,9 +452,6 @@
 [data-estilo="retro"] .rapidos li { font: 14px Arial, Helvetica, sans-serif; color: var(--r-texto); }
 [data-estilo="retro"] .rapidos li::before { font: bold 13px Arial, Helvetica, sans-serif; color: var(--r-rojo); }
 [data-estilo="retro"] .rapidos strong { color: inherit; }
-[data-estilo="retro"] .pie__creditos { font: 13px Arial, Helvetica, sans-serif; }
-[data-estilo="retro"] .pie__creditos strong { color: inherit; }
-[data-estilo="retro"] .pie__creditos a { color: #00e; }
 [data-estilo="retro"] .notas { font: 12px Arial, Helvetica, sans-serif; color: var(--r-texto); text-align: center; border-top: 4px double var(--r-raya); padding-top: 12px; }
 
 /* Contador de visitas: el de las páginas de los 90, con dígitos rojos sobre negro */
