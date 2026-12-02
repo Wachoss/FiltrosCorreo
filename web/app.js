@@ -497,7 +497,7 @@ function nombreCorto(nombres) {
 
 /**
  * Texto del plan tal y como se enseña al usuario.
- * TODO: ahora sale tal cual viene del SIA, en valenciano:
+ * TODO (Daniel): ahora sale tal cual viene del SIA, en valenciano:
  *   "Pla de 2025 · Estudiantat de 1r i 2n curs"
  * Haz que salga en castellano y más corto, por ejemplo:
  *   "Plan 2025 · 1.º y 2.º curso"

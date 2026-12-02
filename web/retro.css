@@ -297,6 +297,9 @@
 
 /* Pie */
 [data-estilo="retro"] .pie { max-width: none; margin: 0; padding: 0 28px 14px; text-align: center; font-size: 12px; color: var(--r-texto); border-top: 4px double var(--r-raya); padding-top: 12px; }
+[data-estilo="retro"] .pie__enlaces { justify-content: center; font-size: 13px; }
+[data-estilo="retro"] .pie__enlaces a { color: #0000ee; }
+[data-estilo="retro"] .pie__enlaces a:visited { color: #551a8b; }
 [data-estilo="retro"] .navegador {
   display: inline-block;
   margin-top: 6px;
@@ -452,6 +455,9 @@
 [data-estilo="retro"] .rapidos li { font: 14px Arial, Helvetica, sans-serif; color: var(--r-texto); }
 [data-estilo="retro"] .rapidos li::before { font: bold 13px Arial, Helvetica, sans-serif; color: var(--r-rojo); }
 [data-estilo="retro"] .rapidos strong { color: inherit; }
+[data-estilo="retro"] .pie__creditos { font: 13px Arial, Helvetica, sans-serif; }
+[data-estilo="retro"] .pie__creditos strong { color: inherit; }
+[data-estilo="retro"] .pie__creditos a { color: #00e; }
 [data-estilo="retro"] .notas { font: 12px Arial, Helvetica, sans-serif; color: var(--r-texto); text-align: center; border-top: 4px double var(--r-raya); padding-top: 12px; }
 
 /* Contador de visitas: el de las páginas de los 90, con dígitos rojos sobre negro */

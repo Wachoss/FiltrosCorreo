@@ -417,8 +417,14 @@ code { font-family: var(--mono); font-size: 0.92em; }
   color: var(--tinta-suave);
 }
 .pie p { margin: 0 0 4px; }
+.pie__creditos { font-size: 14px; }
+.pie__creditos strong { color: var(--tinta); font-weight: 600; }
+.pie__creditos a { color: var(--acento); text-underline-offset: 3px; }
 .notas { margin-top: 56px; font-size: 12px; color: var(--tinta-suave); }
 .notas p { margin: 0 0 4px; }
+.pie__enlaces { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 14px 0 6px; font-size: 13px; }
+.pie__enlaces a { color: var(--acento); text-underline-offset: 3px; }
+.pie__enlaces a:hover { text-decoration-thickness: 2px; }
 .pie__nota { font-size: 11px; }
 
 /* ── Móvil ──────────────────────────────────────────────── */
