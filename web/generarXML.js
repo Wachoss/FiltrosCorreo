@@ -61,9 +61,15 @@ export function parteNumerica(codigo) {
   return codigo.replace(/\D/g, "");
 }
 
-/** Texto de la etiqueta: "Programación I - 2603". */
-export function textoEtiqueta(asignatura, idioma = "es") {
-  return `${nombreEnIdioma(asignatura.nombre, idioma)} - ${parteNumerica(asignatura.codigo)}`;
+/**
+ * Texto de la etiqueta. Según el orden:
+ *   "nombre-codigo" (por defecto) → "Programación I - 2603"
+ *   "codigo-nombre"               → "2603 - Programación I"
+ */
+export function textoEtiqueta(asignatura, idioma = "es", orden = "nombre-codigo") {
+  const nombre = nombreEnIdioma(asignatura.nombre, idioma);
+  const codigo = parteNumerica(asignatura.codigo);
+  return orden === "codigo-nombre" ? `${codigo} - ${nombre}` : `${nombre} - ${codigo}`;
 }
 
 /** Fecha en el formato que usa Gmail: 2026-11-04T10:08:34Z (sin milisegundos). */
@@ -76,10 +82,10 @@ function fechaGmail(fecha) {
 /**
  * Genera el XML de filtros.
  * @param {Array} asignaturas  objetos con el formato de data/uji.json
- * @param {Object} opciones    { idioma: "es" | "va" | "en", fecha: Date }
+ * @param {Object} opciones    { idioma: "es" | "va" | "en", orden: "nombre-codigo" | "codigo-nombre", fecha: Date }
  * @returns {string} el contenido del .xml
  */
-export function generarXML(asignaturas, { idioma = "es", fecha = new Date() } = {}) {
+export function generarXML(asignaturas, { idioma = "es", orden = "nombre-codigo", fecha = new Date() } = {}) {
   const f = fechaGmail(fecha);
 
   // Una copia de PLANTILLA_ENTRY por asignatura, con sus huecos rellenos.
@@ -88,7 +94,7 @@ export function generarXML(asignaturas, { idioma = "es", fecha = new Date() } = 
       n: i + 1,
       fecha: f,
       codigo: escaparXML(asig.codigo),
-      etiqueta: escaparXML(textoEtiqueta(asig, idioma)),
+      etiqueta: escaparXML(textoEtiqueta(asig, idioma, orden)),
     })
   );
 
