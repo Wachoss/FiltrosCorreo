@@ -14,6 +14,11 @@ const IDIOMAS = [
   { id: "en", texto: "English" },
 ];
 
+const ORDENES = [
+  { id: "nombre-codigo", texto: "Nombre - Código" },
+  { id: "codigo-nombre", texto: "Código - Nombre" },
+];
+
 const CATEGORIAS = [
   { id: "grado", texto: "Grado" },
   { id: "doble-grado", texto: "Doble grado" },
@@ -39,6 +44,7 @@ const estado = {
   cursos: [],           // cursos elegidos, ordenados: [2, 3]
   itinerario: null,     // itinerario o mención elegido (null = ninguno)
   idioma: "es",         // idioma de las etiquetas
+  orden: "nombre-codigo", // orden dentro de la etiqueta: nombre-codigo o codigo-nombre
   marcadas: new Set(),  // códigos de las asignaturas marcadas
 };
 
@@ -138,6 +144,7 @@ async function elegirUniversidad(universidad) {
 
   pintarCategorias();
   pintarIdiomas();
+  pintarOrdenes();
   elegirCategoria(estado.categoria);
   mostrarPantalla("filtros");
 
@@ -231,6 +238,13 @@ function elegirItinerario(itinerario) {
   const selector = $("sel-itinerario");
   if (selector) selector.value = itinerario ? String(estado.estudio.itinerarios.indexOf(itinerario)) : "";
   pintarAsignaturas();
+  pintarResultado();
+}
+
+/** Cambia el orden de la etiqueta; solo hay que repintar la vista previa. */
+function elegirOrden(orden) {
+  estado.orden = orden;
+  marcarPastilla("opciones-orden", orden);
   pintarResultado();
 }
 
@@ -331,6 +345,11 @@ function pintarIdiomas() {
   marcarPastilla("opciones-idioma", estado.idioma);
 }
 
+function pintarOrdenes() {
+  $("opciones-orden").innerHTML = ORDENES.map((o) => pastilla(o.id, o.texto)).join("");
+  marcarPastilla("opciones-orden", estado.orden);
+}
+
 /** Lista de asignaturas: un bloque por curso elegido y, dentro, uno por semestre. */
 function pintarAsignaturas() {
   const varios = estado.cursos.length > 1;
@@ -382,14 +401,14 @@ function pintarResultado() {
   // La lista usa las mismas etiquetas que irán en el XML,
   // así la vista previa nunca puede ir por un lado y el archivo por otro.
   $("arbol").innerHTML = elegidas
-    .map((a) => `<li class="arbol__hoja"><span>${escaparHTML(textoEtiqueta(a, estado.idioma))}</span></li>`)
+    .map((a) => `<li class="arbol__hoja"><span>${escaparHTML(textoEtiqueta(a, estado.idioma, estado.orden))}</span></li>`)
     .join("");
 }
 
 // ── Descarga ────────────────────────────────────────────────────────────────
 
 function descargar() {
-  const xml = generarXML(seleccionadas(), { idioma: estado.idioma });
+  const xml = generarXML(seleccionadas(), { idioma: estado.idioma, orden: estado.orden });
 
   // Se crea un "archivo" en memoria (Blob), un enlace temporal que apunta a él
   // y se le hace clic desde código. No hace falta ningún servidor.
@@ -449,6 +468,11 @@ function conectarEventos() {
   $("opciones-idioma").addEventListener("click", (e) => {
     const boton = e.target.closest("button");
     if (boton) elegirIdioma(boton.dataset.valor);
+  });
+
+  $("opciones-orden").addEventListener("click", (e) => {
+    const boton = e.target.closest("button");
+    if (boton) elegirOrden(boton.dataset.valor);
   });
 
   // Un solo listener para toda la lista (delegación de eventos).
