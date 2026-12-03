@@ -37,13 +37,3 @@ Que el usuario pueda marcar una casilla para que los correos vayan directos a su
 3. **`app.js`**: en `descargar()`, pasa `archivar: $("chk-archivar").checked`.
 
 Para comprobarlo, descarga un archivo con la casilla marcada y otro sin marcar y compáralos (`diff a.xml b.xml`).
-
-## Versiones de diseño en un solo archivo (`disenos/`)
-
-`disenos/90s.html` y `disenos/moderno-*.html` (cinco estilos: impreso, periódico, terminal, fichero y bauhaus) se abren con doble clic. Llevan dentro el CSS, los datos y la misma lógica que la web normal. No se editan a mano:
-
-- La de los 90 sale de `disenos/plantillas/90s.html`.
-- Las modernas comparten la estructura `disenos/plantillas/moderno/base.html`; cada estilo es solo un `.css` en esa carpeta. Para añadir un sexto estilo basta con crear otro `.css`.
-- Después de cambiar algo: `python3 disenos/construir.py`.
-
-`disenos/desplegable.js` (solo para estas versiones; la web publicada no lo usa) cambia el `<select>` del navegador (cuya lista no se puede pintar con CSS) por uno propio. El `<select>` sigue ahí, oculto: app.js lo rellena y escucha su `change` como siempre, así que no ha hecho falta tocar app.js.
