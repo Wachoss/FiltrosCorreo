@@ -5,6 +5,7 @@
 import { cargarUniversidades, cargarUniversidad, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
 import { posicionEnMapa, vistaCentradaEn, VISTA_COMPLETA } from "./mapa.js";
 import { leerUniversidad, guardarUniversidad } from "./memoria.js";
+import { hashDePantalla, pantallaDeHash, reemplazarHash, apuntarHash, alNavegar } from "./navegacion.js";
 import { mejorarDesplegable } from "./desplegable.js";
 import { generarXML, textoEtiqueta, nombreEnIdioma } from "./generarXML.js";
 
@@ -64,10 +65,28 @@ async function iniciar() {
   seleccionarUniversidad(estado.universidades[0]);
   conectarEventos();
 
-  // Si ya elegiste universidad en otra visita, te lleva directo a ella.
+  alNavegar(mostrarSegunHash); // botones atrás y adelante
+
+  // Si la dirección ya dice la pantalla (recarga o enlace compartido), se respeta.
+  if (pantallaDeHash(location.hash, estado.universidades)) {
+    await mostrarSegunHash();
+    return;
+  }
+
+  // Dirección vacía. Apuntamos primero la pantalla de universidad, así "atrás"
+  // siempre llega a ella; y si ya elegiste universidad en otra visita, vas directo a sus filtros.
+  reemplazarHash(hashDePantalla("universidad"));
   const guardada = universidadPorId(estado.universidades, leerUniversidad());
-  if (guardada) await elegirUniversidad(guardada);
+  if (guardada && (await mostrarFiltros(guardada))) apuntarHash(hashDePantalla("filtros", guardada));
   else mostrarPantalla("universidad");
+}
+
+/** Pone en pantalla lo que dice la dirección actual (sin tocar el historial). */
+async function mostrarSegunHash() {
+  const destino = pantallaDeHash(location.hash, estado.universidades);
+  if (destino?.pantalla === "filtros" && (await mostrarFiltros(destino.universidad))) return;
+  seleccionarUniversidad(estado.universidad || estado.universidades[0]);
+  mostrarPantalla("universidad");
 }
 
 /** Marca una universidad en el selector, hace zoom a su zona en el mapa y pone su nombre. */
@@ -124,10 +143,16 @@ function moverVista(destino) {
 function mostrarPantalla(pantalla) {
   $("pantalla-universidad").hidden = pantalla !== "universidad";
   $("pantalla-filtros").hidden = pantalla !== "filtros";
+  window.scrollTo(0, 0);
 }
 
-/** Carga los datos de la universidad y pasa a la pantalla de filtros. */
+/** Pulsar "Continuar": enseña los filtros y apunta el paso en el historial. */
 async function elegirUniversidad(universidad) {
+  if (await mostrarFiltros(universidad)) apuntarHash(hashDePantalla("filtros", universidad));
+}
+
+/** Carga los datos de la universidad y pasa a la pantalla de filtros. Devuelve false si falla. */
+async function mostrarFiltros(universidad) {
   try {
     estado.datos = await cargarUniversidad(universidad);
   } catch (error) {
@@ -135,7 +160,7 @@ async function elegirUniversidad(universidad) {
     mostrarPantalla("universidad");
     $("opciones-universidad").insertAdjacentHTML("afterend",
       `<p class="error">No se han podido cargar los datos. ${escaparHTML(error.message)}</p>`);
-    return;
+    return false;
   }
   estado.universidad = universidad;
   guardarUniversidad(universidad.id);
@@ -151,13 +176,14 @@ async function elegirUniversidad(universidad) {
   const { cursoAcademico, actualizado } = estado.datos;
   $("pie-datos").textContent =
     `Datos del curso ${cursoAcademico}, sacados de la web pública de la universidad el ${formatearFecha(actualizado)}.`;
+  return true;
 }
 
-/** Vuelve a la pantalla de universidades y olvida la elección guardada. */
+/** Vuelve a la pantalla de universidades (con "adelante" se regresa a los filtros). */
 function cambiarUniversidad() {
-  guardarUniversidad(null);
   seleccionarUniversidad(estado.universidad);
   mostrarPantalla("universidad");
+  apuntarHash(hashDePantalla("universidad"));
 }
 
 // ── Cambios de estado ───────────────────────────────────────────────────────
