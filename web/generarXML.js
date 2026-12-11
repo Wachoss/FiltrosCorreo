@@ -30,7 +30,7 @@ const PLANTILLA_ENTRY = `  <entry>
   </entry>`;
 
 // ── Formato de las etiquetas ────────────────────────────────────────────────
-// La etiqueta es plana: "Sistemas Operativos - 1014". No lleva "/" (curso ni semestre):
+// La etiqueta es plana: "Sistemas Operativos - EI1014". No lleva "/" (curso ni semestre):
 // Gmail solo crea la etiqueta del filtro, no las carpetas padre, así que una ruta
 // "3º año/1º Semestre/..." sale en la barra lateral como un nombre larguísimo y cortado.
 
@@ -56,19 +56,14 @@ export function nombreEnIdioma(nombres, idioma) {
   return nombres[idioma] || nombres.va || Object.values(nombres)[0];
 }
 
-/** "EI2603" → "2603" */
-export function parteNumerica(codigo) {
-  return codigo.replace(/\D/g, "");
-}
-
 /**
  * Texto de la etiqueta. Según el orden:
- *   "nombre-codigo" (por defecto) → "Programación I - 2603"
- *   "codigo-nombre"               → "2603 - Programación I"
+ *   "nombre-codigo" (por defecto) → "Programación I - EI2603"
+ *   "codigo-nombre"               → "EI2603 - Programación I"
  */
 export function textoEtiqueta(asignatura, idioma = "es", orden = "nombre-codigo") {
   const nombre = nombreEnIdioma(asignatura.nombre, idioma);
-  const codigo = parteNumerica(asignatura.codigo);
+  const codigo = asignatura.codigo; // código entero, p. ej. "EI2603"
   return orden === "codigo-nombre" ? `${codigo} - ${nombre}` : `${nombre} - ${codigo}`;
 }
 
