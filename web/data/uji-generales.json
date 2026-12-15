@@ -20,5 +20,16 @@
     },
     "descripcion": "Cierres de instalaciones, reservas, competiciones y avisos del Servei d'Esports.",
     "criterio": "{from:se@uji.es from:e-UJIer@uji.es from:\"Servei d'esports\"}"
+  },
+  {
+    "id": "biblioteca",
+    "marcada": false,
+    "nombre": {
+      "va": "UJI - Biblioteca",
+      "es": "UJI - Biblioteca",
+      "en": "UJI - Library"
+    },
+    "descripcion": "Avisos de la Biblioteca: préstamos, devoluciones, reservas de salas y novedades.",
+    "criterio": "{from:biblioteca@uji.es from:\"Biblioteca UJI\" from:\"Biblioteca de la UJI\" subject:biblioteca subject:préstamo subject:préstec}"
   }
 ]
