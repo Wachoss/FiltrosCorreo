@@ -2,7 +2,7 @@
 // Interfaz: lee lo que elige el usuario, pinta la página y lanza la descarga.
 // La lógica de verdad está en datos.js (cargar/consultar) y generarXML.js (el XML).
 
-import { cargarUniversidades, cargarUniversidad, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
+import { cargarUniversidades, cargarUniversidad, cargarGenerales, universidadPorId, cursosDe, asignaturasDe, itinerariosDe, codigosPorDefecto, titulacionesDe } from "./datos.js";
 import { posicionEnMapa, vistaCentradaEn, VISTA_COMPLETA } from "./mapa.js";
 import { leerUniversidad, guardarUniversidad } from "./memoria.js";
 import { hashDePantalla, pantallaDeHash, reemplazarHash, apuntarHash, alNavegar } from "./navegacion.js";
@@ -47,6 +47,8 @@ const estado = {
   idioma: "es",         // idioma de las etiquetas
   orden: "nombre-codigo", // orden dentro de la etiqueta: nombre-codigo o codigo-nombre
   marcadas: new Set(),  // códigos de las asignaturas marcadas
+  generales: [],        // etiquetas generales de la universidad (avisos, deportes…)
+  generalesMarcadas: new Set(), // ids de las generales marcadas
 };
 
 // ── Arranque ────────────────────────────────────────────────────────────────
@@ -162,6 +164,13 @@ async function mostrarFiltros(universidad) {
       `<p class="error">No se han podido cargar los datos. ${escaparHTML(error.message)}</p>`);
     return false;
   }
+  // Las etiquetas generales son un extra: si no cargan, la web sigue funcionando sin ellas.
+  try {
+    estado.generales = await cargarGenerales(universidad);
+  } catch {
+    estado.generales = [];
+  }
+  estado.generalesMarcadas = new Set(estado.generales.filter((g) => g.marcada).map((g) => g.id));
   estado.universidad = universidad;
   guardarUniversidad(universidad.id);
   marcarPastilla("opciones-universidad", universidad.id);
@@ -171,6 +180,8 @@ async function mostrarFiltros(universidad) {
   pintarIdiomas();
   pintarOrdenes();
   elegirCategoria(estado.categoria);
+  pintarGenerales();
+  pintarResultado();
   mostrarPantalla("filtros");
 
   const { cursoAcademico, actualizado } = estado.datos;
@@ -279,6 +290,7 @@ function elegirIdioma(idioma) {
   marcarPastilla("opciones-idioma", idioma);
   pintarItinerarios();
   pintarAsignaturas();
+  pintarGenerales();
   pintarResultado();
 }
 
@@ -292,7 +304,27 @@ function seleccionadas() {
     .sort((a, b) => a.curso - b.curso || a.semestre.localeCompare(b.semestre));
 }
 
+/** Etiquetas generales marcadas, en el orden en que las define la universidad. */
+function generalesElegidas() {
+  return estado.generales.filter((g) => estado.generalesMarcadas.has(g.id));
+}
+
 // ── Pintar ──────────────────────────────────────────────────────────────────
+
+/** Casillas de las etiquetas generales. El paso se oculta si la universidad no tiene ninguna. */
+function pintarGenerales() {
+  $("paso-generales").hidden = estado.generales.length === 0;
+  $("lista-generales").innerHTML = estado.generales
+    .map((g) => `
+    <div class="asig asig--general">
+      <label class="asig__casilla">
+        <input type="checkbox" value="${escaparHTML(g.id)}" ${estado.generalesMarcadas.has(g.id) ? "checked" : ""}>
+        <span class="asig__nombre">${escaparHTML(nombreEnIdioma(g.nombre, estado.idioma))}
+          <span class="asig__detalle">${escaparHTML(g.descripcion ?? "")}</span></span>
+      </label>
+    </div>`)
+    .join("");
+}
 
 function pintarUniversidades() {
   $("opciones-universidad").innerHTML = estado.universidades
@@ -416,25 +448,31 @@ function htmlAsignatura(a) {
 /** Pinta el árbol de etiquetas, el contador y el estado del botón. */
 function pintarResultado() {
   const elegidas = seleccionadas();
+  const generales = generalesElegidas();
   const total = asignaturasDe(estado.estudio, estado.cursos).length;
+  const filtros = elegidas.length + generales.length;
 
   $("contador").textContent = `${elegidas.length} de ${total}`;
-  $("btn-descargar").disabled = elegidas.length === 0;
-  $("nombre-archivo").textContent = elegidas.length
-    ? `${nombreArchivo()} · ${elegidas.length}\u00a0filtros`
+  $("btn-descargar").disabled = filtros === 0;
+  $("nombre-archivo").textContent = filtros
+    ? `${nombreArchivo()} · ${filtros}\u00a0filtros`
     : "Marca al menos una asignatura.";
 
   // La lista usa las mismas etiquetas que irán en el XML,
   // así la vista previa nunca puede ir por un lado y el archivo por otro.
-  $("arbol").innerHTML = elegidas
-    .map((a) => `<li class="arbol__hoja"><span>${escaparHTML(textoEtiqueta(a, estado.idioma, estado.orden))}</span></li>`)
+  const etiquetas = [
+    ...elegidas.map((a) => textoEtiqueta(a, estado.idioma, estado.orden)),
+    ...generales.map((g) => nombreEnIdioma(g.nombre, estado.idioma)),
+  ];
+  $("arbol").innerHTML = etiquetas
+    .map((texto) => `<li class="arbol__hoja"><span>${escaparHTML(texto)}</span></li>`)
     .join("");
 }
 
 // ── Descarga ────────────────────────────────────────────────────────────────
 
 function descargar() {
-  const xml = generarXML(seleccionadas(), { idioma: estado.idioma, orden: estado.orden });
+  const xml = generarXML(seleccionadas(), { idioma: estado.idioma, orden: estado.orden, generales: generalesElegidas() });
 
   // Se crea un "archivo" en memoria (Blob), un enlace temporal que apunta a él
   // y se le hace clic desde código. No hace falta ningún servidor.
@@ -505,6 +543,12 @@ function conectarEventos() {
   $("lista-asignaturas").addEventListener("change", (e) => {
     if (e.target.checked) estado.marcadas.add(e.target.value);
     else estado.marcadas.delete(e.target.value);
+    pintarResultado();
+  });
+
+  $("lista-generales").addEventListener("change", (e) => {
+    if (e.target.checked) estado.generalesMarcadas.add(e.target.value);
+    else estado.generalesMarcadas.delete(e.target.value);
     pintarResultado();
   });
 

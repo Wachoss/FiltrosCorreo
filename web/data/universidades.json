@@ -3,6 +3,7 @@
     "id": "uji",
     "nombre": "Universitat Jaume I",
     "archivo": "uji.json",
+    "generales": "uji-generales.json",
     "ciudad": "Castelló de la Plana",
     "lat": 39.994,
     "lon": -0.069

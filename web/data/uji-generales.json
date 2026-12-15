@@ -1,0 +1,24 @@
+[
+  {
+    "id": "informacion",
+    "marcada": true,
+    "nombre": {
+      "va": "UJI - Informació general",
+      "es": "UJI - Información general",
+      "en": "UJI - General information"
+    },
+    "descripcion": "Avisos y boletines de la universidad: lista de correo de la UJI y del alumnado, Comunicación, Consell de l'Estudiantat, emergencias, informática (CAU)…",
+    "criterio": "{to:uji@uji.es to:alumnes@uji.es from:enviamentsuji@uji.es from:comunicacio@uji.es from:consell@uji.es from:vccsi@uji.es from:rector@uji.es from:emergencies@uji.es from:adm-si@uji.es from:cau@uji.es from:dedia@uji.es from:divulgauji@uji.es from:mecenazgo@uji.es from:protocol@uji.es}"
+  },
+  {
+    "id": "esports",
+    "marcada": false,
+    "nombre": {
+      "va": "UJI - Servei d'Esports",
+      "es": "UJI - Servicio de Deportes",
+      "en": "UJI - Sports Service"
+    },
+    "descripcion": "Cierres de instalaciones, reservas, competiciones y avisos del Servei d'Esports.",
+    "criterio": "{from:se@uji.es from:e-UJIer@uji.es from:\"Servei d'esports\"}"
+  }
+]

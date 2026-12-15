@@ -23,7 +23,7 @@ const PLANTILLA_ENTRY = `  <entry>
     <id>tag:mail.google.com,2008:filter:{{n}}</id>
     <updated>{{fecha}}</updated>
     <content></content>
-    <apps:property name='subject' value="{{codigo}}"/>
+    <apps:property name='{{propiedad}}' value="{{criterio}}"/>
     <apps:property name='label' value="{{etiqueta}}"/>
     <apps:property name='sizeOperator' value='s_sl'/>
     <apps:property name='sizeUnit' value='s_smb'/>
@@ -72,6 +72,20 @@ export function textoEtiqueta(asignatura, idioma = "es", orden = "nombre-codigo"
   return orden === "codigo-nombre" ? `${codigo} - ${nombre}` : `${nombre} - ${codigo}`;
 }
 
+/**
+ * Una entrada del feed. `propiedad` es el criterio de Gmail: "subject" (el asunto
+ * contiene el texto) o "hasTheWord" (cualquier búsqueda de Gmail, como "from:a@b.es").
+ */
+function entrada(n, fecha, propiedad, criterio, etiqueta) {
+  return rellenar(PLANTILLA_ENTRY, {
+    n,
+    fecha,
+    propiedad,
+    criterio: escaparXML(criterio),
+    etiqueta: escaparXML(etiqueta),
+  });
+}
+
 /** Fecha en el formato que usa Gmail: 2026-11-04T10:08:34Z (sin milisegundos). */
 function fechaGmail(fecha) {
   return fecha.toISOString().replace(/\.\d{3}Z$/, "Z");
@@ -81,22 +95,21 @@ function fechaGmail(fecha) {
 
 /**
  * Genera el XML de filtros.
- * @param {Array} asignaturas  objetos con el formato de data/uji.json
- * @param {Object} opciones    { idioma: "es" | "va" | "en", orden: "nombre-codigo" | "codigo-nombre", fecha: Date }
+ * @param {Array} asignaturas  objetos con el formato de data/uji.json (un filtro por asunto)
+ * @param {Object} opciones    { idioma, orden, fecha, generales }
+ *   generales: etiquetas generales { nombre, criterio } (un filtro por búsqueda de Gmail)
  * @returns {string} el contenido del .xml
  */
-export function generarXML(asignaturas, { idioma = "es", orden = "nombre-codigo", fecha = new Date() } = {}) {
+export function generarXML(
+  asignaturas,
+  { idioma = "es", orden = "nombre-codigo", fecha = new Date(), generales = [] } = {}
+) {
   const f = fechaGmail(fecha);
 
-  // Una copia de PLANTILLA_ENTRY por asignatura, con sus huecos rellenos.
-  const entradas = asignaturas.map((asig, i) =>
-    rellenar(PLANTILLA_ENTRY, {
-      n: i + 1,
-      fecha: f,
-      codigo: escaparXML(asig.codigo),
-      etiqueta: escaparXML(textoEtiqueta(asig, idioma, orden)),
-    })
-  );
+  const entradas = [
+    ...asignaturas.map((asig) => ["subject", asig.codigo, textoEtiqueta(asig, idioma, orden)]),
+    ...generales.map((gen) => ["hasTheWord", gen.criterio, nombreEnIdioma(gen.nombre, idioma)]),
+  ].map(([propiedad, criterio, etiqueta], i) => entrada(i + 1, f, propiedad, criterio, etiqueta));
 
   return rellenar(PLANTILLA_FEED, { fecha: f, entradas: entradas.join("\n") });
 }

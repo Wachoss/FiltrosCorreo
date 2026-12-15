@@ -28,6 +28,14 @@ export function cargarUniversidad(universidad) {
   return cargarJSON(universidad.archivo);
 }
 
+/**
+ * Etiquetas generales de una universidad (avisos, deportes…): [{ id, nombre, descripcion, criterio, marcada }].
+ * Si la universidad no define ninguna, devuelve una lista vacía.
+ */
+export function cargarGenerales(universidad) {
+  return universidad.generales ? cargarJSON(universidad.generales) : Promise.resolve([]);
+}
+
 /** Cursos que tienen asignaturas en un estudio, ordenados: [1, 2, ...]. */
 export function cursosDe(estudio) {
   const cursos = new Set(estudio.asignaturas.map((a) => a.curso));
