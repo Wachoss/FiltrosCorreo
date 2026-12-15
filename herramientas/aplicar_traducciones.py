@@ -40,7 +40,7 @@ def main():
                 sin_traduccion.add(va)
     datos["traduccionesPropias"] = {
         "idiomas": ["es", "en"],
-        "aviso": "Traducciones propias del proyecto, no oficiales de la UJI. Ver docs/traducciones.md",
+        "aviso": "Traducciones propias del proyecto, no oficiales de la UJI. Ver herramientas/traducciones_asignaturas.tsv",
     }
     JSON.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"Asignaturas traducidas: {traducidas}")

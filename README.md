@@ -13,7 +13,6 @@ De momento solo incluye la Universitat Jaume I (UJI), con los datos públicos de
 | `web/` | La web estática (HTML + CSS + JS puro). Es lo único que se publica. |
 | `web/data/` | Los JSON con estudios y asignaturas que carga la web. |
 | `scrapers/` | Scripts en Python y datos descargados del SIA. |
-| `docs/` | Notas de desarrollo. |
 
 ## Probarla en local
 
